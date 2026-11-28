@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-28 02:25",
+ "guncelleme": "2026-11-29 01:09",
  "kaynak": "TradingView ekonomik takvimi + TÜİK SDMX teyitli + EVDS(5) + Resmi AB/ABD(25)",
  "gostergeler": [
   {
@@ -618,6 +618,20 @@
   },
   {
    "ulke": "ABD",
+   "ad": "Cari denge",
+   "deger": -246.0,
+   "birim": "milyar $",
+   "donem": "2026-06-30",
+   "tahmin": -255.0,
+   "onceki": -212.6,
+   "kaynak_baslik": "BEA ITA cari denge",
+   "kaynak_periyot": "2026-06-30",
+   "frekans": "üç aylık",
+   "teyit": "BEA",
+   "kaynak_durumu": "BEA resmi verisi"
+  },
+  {
+   "ulke": "ABD",
    "ad": "Ticaret Dengesi",
    "deger": -92.83,
    "birim": "milyar $",
@@ -658,7 +672,7 @@
    "deger": 189.0,
    "birim": "bin kişi",
    "donem": "2026-11-21",
-   "tahmin": 208.0,
+   "tahmin": 201.0,
    "onceki": 202.0,
    "kaynak_baslik": "FRED haftalık ilk işsizlik başvurusu (SA)",
    "kaynak_periyot": "2026-11-21",
@@ -1032,20 +1046,6 @@
   },
   {
    "ulke": "ABD",
-   "ad": "Politika faizi",
-   "deger": 4.0,
-   "birim": "%",
-   "donem": "2026-11-27",
-   "tahmin": 4.0,
-   "onceki": 4.0,
-   "kaynak_baslik": "FRED Fed fon ust siniri",
-   "kaynak_periyot": "2026-11-27",
-   "frekans": "olay",
-   "teyit": "FRED",
-   "kaynak_durumu": "FRED resmi verisi"
-  },
-  {
-   "ulke": "ABD",
    "ad": "İşsizlik oranı",
    "deger": 4.1,
    "birim": "%",
@@ -1060,17 +1060,17 @@
   },
   {
    "ulke": "ABD",
-   "ad": "Cari denge",
-   "deger": -246.0,
-   "birim": "milyar $",
-   "donem": "2026-06-30",
-   "tahmin": -255.0,
-   "onceki": -212.6,
-   "kaynak_baslik": "BEA ITA cari denge",
-   "kaynak_periyot": "2026-06-30",
-   "frekans": "üç aylık",
-   "teyit": "BEA",
-   "kaynak_durumu": "BEA resmi verisi"
+   "ad": "Politika faizi",
+   "deger": 4.0,
+   "birim": "%",
+   "donem": "2026-11-28",
+   "tahmin": 4.0,
+   "onceki": 4.0,
+   "kaynak_baslik": "FRED Fed fon ust siniri",
+   "kaynak_periyot": "2026-11-28",
+   "frekans": "olay",
+   "teyit": "FRED",
+   "kaynak_durumu": "FRED resmi verisi"
   },
   {
    "ulke": "ABD",
@@ -1091,11 +1091,11 @@
    "ad": "Politika faizi",
    "deger": 2.65,
    "birim": "%",
-   "donem": "2026-11-27",
+   "donem": "2026-11-28",
    "tahmin": 2.65,
    "onceki": 2.65,
    "kaynak_baslik": "ECB MRO ana refinansman faizi",
-   "kaynak_periyot": "2026-11-27",
+   "kaynak_periyot": "2026-11-28",
    "frekans": "olay",
    "teyit": "ECB",
    "kaynak_durumu": "ECB resmi verisi"
