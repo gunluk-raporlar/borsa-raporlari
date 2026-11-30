@@ -1,17 +1,17 @@
 {
- "tarih": "2026-11-27",
+ "tarih": "2026-11-30",
  "sorgu_sayisi": 16,
  "metrikler": {
   "normal": {
-   "ndcg": 0.9544,
+   "ndcg": 0.9548,
    "mrr": 0.9141
   },
   "ham": {
-   "ndcg": 0.9546,
+   "ndcg": 0.9548,
    "mrr": 0.9141
   },
   "rerank": {
-   "ndcg": 0.9546,
+   "ndcg": 0.9548,
    "mrr": 0.9141
   }
  },
@@ -24,7 +24,7 @@
  "yargic_yok": false,
  "yargic_atlandi": "",
  "kota": {
-  "bugun": 1273.8358701870004,
+  "bugun": 0.0,
   "kaynak": "ok",
   "limit": 9000,
   "maliyet": 4000
@@ -32,9 +32,9 @@
  "karar": "olcum",
  "degisen": null,
  "geriye": {
-  "kayit_islenen": 2,
-  "parca_etiketlenen": 15,
+  "kayit_islenen": 0,
+  "parca_etiketlenen": 0,
   "yargic_hata": 0,
-  "atlandi": null
+  "atlandi": "yeni kayit yok"
  }
 }

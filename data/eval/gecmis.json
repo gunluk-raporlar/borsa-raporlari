@@ -156,6 +156,23 @@
     "genisletme": 0
    },
    "kota": 1273.8358701870004
+  },
+  {
+   "tarih": "2026-11-30",
+   "ndcg_normal": 0.9548,
+   "ndcg_ham": 0.9548,
+   "ndcg_rerank": 0.9548,
+   "mrr_normal": 0.9141,
+   "bos_normal": 0,
+   "karar": "olcum",
+   "ayarlar": {
+    "min_skor": 0.3,
+    "taze_boost": 0.12,
+    "taze_gun": 60,
+    "rerank_top_k": 0,
+    "genisletme": 0
+   },
+   "kota": 0.0
   }
  ]
 }
