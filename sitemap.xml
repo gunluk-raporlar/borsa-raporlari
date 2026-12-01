@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://borsa-raporlari.pages.dev/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/"/>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/"/>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/"/>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/"/>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/"/>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/borsapy-analiz</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/borsapy-analiz"/>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/borsapy-signals</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/borsapy-analiz"/>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/borsapy-signale</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/borsapy-analiz"/>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/borsapy-signaly</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/borsapy-analiz"/>
@@ -110,7 +110,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/borsapy-xinhao</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/borsapy-analiz"/>
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/derin-analiz</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/derin-analiz"/>
@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/deep-analysis</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/derin-analiz"/>
@@ -146,7 +146,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/tiefenanalyse</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/derin-analiz"/>
@@ -158,7 +158,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/glubokiy-analiz</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/derin-analiz"/>
@@ -170,7 +170,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/shendu-fenxi</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/derin-analiz"/>
@@ -3542,7 +3542,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/gizlilik</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/gizlilik"/>
@@ -3554,7 +3554,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/privacy</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/gizlilik"/>
@@ -3566,7 +3566,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/datenschutz</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/gizlilik"/>
@@ -3578,7 +3578,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/konfidencialnost</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/gizlilik"/>
@@ -3590,7 +3590,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/yinsi</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/gizlilik"/>
@@ -3602,7 +3602,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/haberler</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/haberler"/>
@@ -3614,7 +3614,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/news</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/haberler"/>
@@ -3626,7 +3626,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/nachrichten</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/haberler"/>
@@ -3638,7 +3638,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/novosti</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/haberler"/>
@@ -3650,7 +3650,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/xinwen</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/haberler"/>
@@ -3662,7 +3662,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/haftasonu</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/haftasonu"/>
@@ -3674,7 +3674,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/weekend</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/haftasonu"/>
@@ -3686,7 +3686,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/wochenende</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/haftasonu"/>
@@ -3698,7 +3698,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/vykhodnye</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/haftasonu"/>
@@ -3710,7 +3710,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/zhoumo</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/haftasonu"/>
@@ -6662,7 +6662,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/"/>
@@ -6674,7 +6674,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/"/>
@@ -6686,7 +6686,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/"/>
@@ -6698,7 +6698,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/"/>
@@ -6710,7 +6710,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/"/>
@@ -6722,7 +6722,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/AEFES</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/AEFES"/>
@@ -6734,7 +6734,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/AEFES</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/AEFES"/>
@@ -6746,7 +6746,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/AEFES</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/AEFES"/>
@@ -6758,7 +6758,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/AEFES</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/AEFES"/>
@@ -6770,7 +6770,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/AEFES</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/AEFES"/>
@@ -6782,7 +6782,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/AKBNK</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/AKBNK"/>
@@ -6794,7 +6794,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/AKBNK</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/AKBNK"/>
@@ -6806,7 +6806,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/AKBNK</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/AKBNK"/>
@@ -6818,7 +6818,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/AKBNK</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/AKBNK"/>
@@ -6830,7 +6830,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/AKBNK</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/AKBNK"/>
@@ -6842,7 +6842,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/ASELS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ASELS"/>
@@ -6854,7 +6854,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/ASELS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ASELS"/>
@@ -6866,7 +6866,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/ASELS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ASELS"/>
@@ -6878,7 +6878,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/ASELS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ASELS"/>
@@ -6890,7 +6890,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/ASELS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ASELS"/>
@@ -6902,7 +6902,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/ASTOR</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ASTOR"/>
@@ -6914,7 +6914,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/ASTOR</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ASTOR"/>
@@ -6926,7 +6926,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/ASTOR</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ASTOR"/>
@@ -6938,7 +6938,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/ASTOR</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ASTOR"/>
@@ -6950,7 +6950,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/ASTOR</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ASTOR"/>
@@ -6962,7 +6962,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/BIMAS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/BIMAS"/>
@@ -6974,7 +6974,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/BIMAS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/BIMAS"/>
@@ -6986,7 +6986,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/BIMAS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/BIMAS"/>
@@ -6998,7 +6998,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/BIMAS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/BIMAS"/>
@@ -7010,7 +7010,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/BIMAS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/BIMAS"/>
@@ -7022,7 +7022,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/EKGYO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/EKGYO"/>
@@ -7034,7 +7034,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/EKGYO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/EKGYO"/>
@@ -7046,7 +7046,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/EKGYO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/EKGYO"/>
@@ -7058,7 +7058,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/EKGYO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/EKGYO"/>
@@ -7070,7 +7070,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/EKGYO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/EKGYO"/>
@@ -7082,7 +7082,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/ENKAI</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ENKAI"/>
@@ -7094,7 +7094,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/ENKAI</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ENKAI"/>
@@ -7106,7 +7106,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/ENKAI</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ENKAI"/>
@@ -7118,7 +7118,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/ENKAI</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ENKAI"/>
@@ -7130,7 +7130,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/ENKAI</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ENKAI"/>
@@ -7142,7 +7142,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/EREGL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/EREGL"/>
@@ -7154,7 +7154,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/EREGL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/EREGL"/>
@@ -7166,7 +7166,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/EREGL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/EREGL"/>
@@ -7178,7 +7178,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/EREGL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/EREGL"/>
@@ -7190,7 +7190,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/EREGL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/EREGL"/>
@@ -7202,7 +7202,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/FROTO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/FROTO"/>
@@ -7214,7 +7214,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/FROTO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/FROTO"/>
@@ -7226,7 +7226,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/FROTO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/FROTO"/>
@@ -7238,7 +7238,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/FROTO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/FROTO"/>
@@ -7250,7 +7250,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/FROTO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/FROTO"/>
@@ -7262,7 +7262,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/GARAN</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/GARAN"/>
@@ -7274,7 +7274,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/GARAN</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/GARAN"/>
@@ -7286,7 +7286,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/GARAN</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/GARAN"/>
@@ -7298,7 +7298,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/GARAN</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/GARAN"/>
@@ -7310,7 +7310,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/GARAN</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/GARAN"/>
@@ -7322,7 +7322,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/GUBRF</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/GUBRF"/>
@@ -7334,7 +7334,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/GUBRF</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/GUBRF"/>
@@ -7346,7 +7346,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/GUBRF</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/GUBRF"/>
@@ -7358,7 +7358,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/GUBRF</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/GUBRF"/>
@@ -7370,7 +7370,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/GUBRF</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/GUBRF"/>
@@ -7382,7 +7382,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/ISCTR</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ISCTR"/>
@@ -7394,7 +7394,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/ISCTR</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ISCTR"/>
@@ -7406,7 +7406,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/ISCTR</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ISCTR"/>
@@ -7418,7 +7418,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/ISCTR</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ISCTR"/>
@@ -7430,7 +7430,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/ISCTR</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/ISCTR"/>
@@ -7442,7 +7442,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/KCHOL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/KCHOL"/>
@@ -7454,7 +7454,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/KCHOL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/KCHOL"/>
@@ -7466,7 +7466,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/KCHOL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/KCHOL"/>
@@ -7478,7 +7478,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/KCHOL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/KCHOL"/>
@@ -7490,7 +7490,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/KCHOL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/KCHOL"/>
@@ -7502,7 +7502,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/KRDMD</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/KRDMD"/>
@@ -7514,7 +7514,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/KRDMD</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/KRDMD"/>
@@ -7526,7 +7526,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/KRDMD</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/KRDMD"/>
@@ -7538,7 +7538,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/KRDMD</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/KRDMD"/>
@@ -7550,7 +7550,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/KRDMD</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/KRDMD"/>
@@ -7562,7 +7562,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/MGROS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/MGROS"/>
@@ -7574,7 +7574,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/MGROS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/MGROS"/>
@@ -7586,7 +7586,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/MGROS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/MGROS"/>
@@ -7598,7 +7598,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/MGROS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/MGROS"/>
@@ -7610,7 +7610,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/MGROS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/MGROS"/>
@@ -7622,7 +7622,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/PETKM</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/PETKM"/>
@@ -7634,7 +7634,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/PETKM</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/PETKM"/>
@@ -7646,7 +7646,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/PETKM</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/PETKM"/>
@@ -7658,7 +7658,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/PETKM</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/PETKM"/>
@@ -7670,7 +7670,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/PETKM</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/PETKM"/>
@@ -7682,7 +7682,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/PGSUS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/PGSUS"/>
@@ -7694,7 +7694,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/PGSUS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/PGSUS"/>
@@ -7706,7 +7706,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/PGSUS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/PGSUS"/>
@@ -7718,7 +7718,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/PGSUS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/PGSUS"/>
@@ -7730,7 +7730,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/PGSUS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/PGSUS"/>
@@ -7742,7 +7742,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/SAHOL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SAHOL"/>
@@ -7754,7 +7754,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/SAHOL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SAHOL"/>
@@ -7766,7 +7766,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/SAHOL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SAHOL"/>
@@ -7778,7 +7778,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/SAHOL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SAHOL"/>
@@ -7790,7 +7790,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/SAHOL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SAHOL"/>
@@ -7802,7 +7802,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/SASA</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SASA"/>
@@ -7814,7 +7814,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/SASA</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SASA"/>
@@ -7826,7 +7826,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/SASA</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SASA"/>
@@ -7838,7 +7838,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/SASA</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SASA"/>
@@ -7850,7 +7850,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/SASA</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SASA"/>
@@ -7862,7 +7862,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/SISE</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SISE"/>
@@ -7874,7 +7874,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/SISE</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SISE"/>
@@ -7886,7 +7886,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/SISE</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SISE"/>
@@ -7898,7 +7898,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/SISE</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SISE"/>
@@ -7910,7 +7910,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/SISE</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/SISE"/>
@@ -7922,7 +7922,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/TAVHL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TAVHL"/>
@@ -7934,7 +7934,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/TAVHL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TAVHL"/>
@@ -7946,7 +7946,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/TAVHL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TAVHL"/>
@@ -7958,7 +7958,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/TAVHL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TAVHL"/>
@@ -7970,7 +7970,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/TAVHL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TAVHL"/>
@@ -7982,7 +7982,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/TCELL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TCELL"/>
@@ -7994,7 +7994,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/TCELL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TCELL"/>
@@ -8006,7 +8006,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/TCELL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TCELL"/>
@@ -8018,7 +8018,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/TCELL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TCELL"/>
@@ -8030,7 +8030,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/TCELL</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TCELL"/>
@@ -8042,7 +8042,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/THYAO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/THYAO"/>
@@ -8054,7 +8054,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/THYAO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/THYAO"/>
@@ -8066,7 +8066,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/THYAO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/THYAO"/>
@@ -8078,7 +8078,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/THYAO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/THYAO"/>
@@ -8090,7 +8090,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/THYAO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/THYAO"/>
@@ -8102,7 +8102,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/TOASO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TOASO"/>
@@ -8114,7 +8114,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/TOASO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TOASO"/>
@@ -8126,7 +8126,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/TOASO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TOASO"/>
@@ -8138,7 +8138,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/TOASO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TOASO"/>
@@ -8150,7 +8150,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/TOASO</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TOASO"/>
@@ -8162,7 +8162,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/TRALT</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TRALT"/>
@@ -8174,7 +8174,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/TRALT</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TRALT"/>
@@ -8186,7 +8186,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/TRALT</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TRALT"/>
@@ -8198,7 +8198,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/TRALT</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TRALT"/>
@@ -8210,7 +8210,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/TRALT</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TRALT"/>
@@ -8222,7 +8222,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/TRMET</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TRMET"/>
@@ -8234,7 +8234,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/TRMET</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TRMET"/>
@@ -8246,7 +8246,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/TRMET</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TRMET"/>
@@ -8258,7 +8258,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/TRMET</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TRMET"/>
@@ -8270,7 +8270,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/TRMET</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TRMET"/>
@@ -8282,7 +8282,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/TTKOM</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TTKOM"/>
@@ -8294,7 +8294,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/TTKOM</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TTKOM"/>
@@ -8306,7 +8306,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/TTKOM</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TTKOM"/>
@@ -8318,7 +8318,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/TTKOM</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TTKOM"/>
@@ -8330,7 +8330,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/TTKOM</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TTKOM"/>
@@ -8342,7 +8342,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/TUPRS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TUPRS"/>
@@ -8354,7 +8354,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/TUPRS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TUPRS"/>
@@ -8366,7 +8366,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/TUPRS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TUPRS"/>
@@ -8378,7 +8378,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/TUPRS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TUPRS"/>
@@ -8390,7 +8390,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/TUPRS</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/TUPRS"/>
@@ -8402,7 +8402,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/VAKBN</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/VAKBN"/>
@@ -8414,7 +8414,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/VAKBN</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/VAKBN"/>
@@ -8426,7 +8426,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/VAKBN</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/VAKBN"/>
@@ -8438,7 +8438,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/VAKBN</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/VAKBN"/>
@@ -8450,7 +8450,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/VAKBN</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/VAKBN"/>
@@ -8462,7 +8462,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/hisse/YKBNK</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/YKBNK"/>
@@ -8474,7 +8474,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/stocks/YKBNK</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/YKBNK"/>
@@ -8486,7 +8486,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/aktien/YKBNK</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/YKBNK"/>
@@ -8498,7 +8498,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/aktsii/YKBNK</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/YKBNK"/>
@@ -8510,7 +8510,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gupiao/YKBNK</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/hisse/YKBNK"/>
@@ -8522,7 +8522,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/makro-analiz</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/makro-analiz"/>
@@ -8534,7 +8534,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/macro-analysis</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/makro-analiz"/>
@@ -8546,7 +8546,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/makroanalyse</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/makro-analiz"/>
@@ -8558,7 +8558,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/makroanaliz</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/makro-analiz"/>
@@ -8570,7 +8570,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/hongguan-fenxi</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/makro-analiz"/>
@@ -10202,7 +10202,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/muhasebe-terimleri"/>
@@ -10214,7 +10214,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/accounting-terms</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/muhasebe-terimleri"/>
@@ -10226,7 +10226,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/rechnungslegungsbegriffe</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/muhasebe-terimleri"/>
@@ -10238,7 +10238,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/bukhgalterskie-terminy</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/muhasebe-terimleri"/>
@@ -10250,7 +10250,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/kuaiji-shuyu</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/muhasebe-terimleri"/>
@@ -10262,115 +10262,115 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/A</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/B</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/C</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/D</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/E</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/G</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/H</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/I</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/J</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/M</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/O</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/P</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/Q</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/S</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/T</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/U</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/V</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/muhasebe-terimleri/Y</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/portfoy</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/portfoy"/>
@@ -10382,7 +10382,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/portfolio</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/portfoy"/>
@@ -10394,7 +10394,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/portfolio</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/portfoy"/>
@@ -10406,7 +10406,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/portfel</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/portfoy"/>
@@ -10418,7 +10418,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/touzizuhe</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/portfoy"/>
@@ -10430,7 +10430,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/radyo/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/radyo/"/>
@@ -10442,7 +10442,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/radio/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/radyo/"/>
@@ -10454,7 +10454,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/radio/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/radyo/"/>
@@ -10466,7 +10466,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/radio/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/radyo/"/>
@@ -10478,7 +10478,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/guangbo/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/radyo/"/>
@@ -10490,7 +10490,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/raporlar</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/raporlar"/>
@@ -10502,7 +10502,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/reports</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/raporlar"/>
@@ -10514,7 +10514,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/berichte</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/raporlar"/>
@@ -10526,7 +10526,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/otchety</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/raporlar"/>
@@ -10538,7 +10538,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/baogao</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/raporlar"/>
@@ -14449,6 +14449,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://borsa-raporlari.pages.dev/raporlar/2026-12-01"/>
   </url>
   <url>
+    <loc>https://borsa-raporlari.pages.dev/raporlar/2026-12-02</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/raporlar/2026-12-02"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://borsa-raporlari.pages.dev/raporlar/2026-12-02"/>
+  </url>
+  <url>
     <loc>https://borsa-raporlari.pages.dev/robot</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -14510,7 +14518,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/sinyal-karnesi</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sinyal-karnesi"/>
@@ -14522,7 +14530,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/signal-scorecard</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sinyal-karnesi"/>
@@ -14534,7 +14542,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/signal-bilanz</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sinyal-karnesi"/>
@@ -14546,7 +14554,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/svodka-signalov</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sinyal-karnesi"/>
@@ -14558,7 +14566,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/xinhao-jifenka</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sinyal-karnesi"/>
@@ -14570,7 +14578,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/sirket-haberleri</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sirket-haberleri"/>
@@ -14582,7 +14590,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/company-news</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sirket-haberleri"/>
@@ -14594,7 +14602,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/unternehmensnachrichten</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sirket-haberleri"/>
@@ -14606,7 +14614,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/korporativnye-novosti</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sirket-haberleri"/>
@@ -14618,7 +14626,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/gongsi-xinwen</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sirket-haberleri"/>
@@ -14630,7 +14638,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/sozluk</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sozluk"/>
@@ -14642,7 +14650,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/glossary</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sozluk"/>
@@ -14654,7 +14662,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/glossar</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sozluk"/>
@@ -14666,7 +14674,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/glossariy</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sozluk"/>
@@ -14678,7 +14686,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/cidian</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/sozluk"/>
@@ -14690,7 +14698,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/takvim</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/takvim"/>
@@ -14702,7 +14710,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/calendar</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/takvim"/>
@@ -14714,7 +14722,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/kalender</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/takvim"/>
@@ -14726,7 +14734,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/kalendar</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/takvim"/>
@@ -14738,7 +14746,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/rili</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/takvim"/>
@@ -14750,7 +14758,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/teknik-analiz</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/teknik-analiz"/>
@@ -14762,7 +14770,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/technical-scan</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/teknik-analiz"/>
@@ -14774,7 +14782,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/technischer-scan</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/teknik-analiz"/>
@@ -14786,7 +14794,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/tekhnicheskiy-analiz</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/teknik-analiz"/>
@@ -14798,7 +14806,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/jishu-saomiao</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/teknik-analiz"/>
@@ -14810,7 +14818,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/temettu</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/temettu"/>
@@ -14818,7 +14826,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/terimler</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/terimler"/>
@@ -14830,7 +14838,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/en/terms</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/terimler"/>
@@ -14842,7 +14850,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/terimler"/>
@@ -14854,7 +14862,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/ru/terminy</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/terimler"/>
@@ -14866,7 +14874,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/zh/shuyu</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/terimler"/>
@@ -14878,49 +14886,49 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/terimler/a-b</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/terimler/c-d</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/terimler/e-f</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/terimler/g-i</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/terimler/j-m</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/terimler/n-p</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/terimler/r-s</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/terimler/t-z</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
