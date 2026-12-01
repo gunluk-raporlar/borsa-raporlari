@@ -1,7 +1,7 @@
 {
  "meta": {
   "kaynak": "KAP bildirim-sorgu-sonuc (www.kap.org.tr resmi; kuresel sayfa ~son 6 gun + sirket sayfalari gecerli ay)",
-  "tarih": "30.11.2026",
+  "tarih": "01.12.2026",
   "not": "Akis sayfasi basina en fazla 15 oge; tum url'ler resmi kap.org.tr"
  },
  "hisseler": {
@@ -852,6 +852,13 @@
   "GARAN": [
    {
     "kaynak": "KAP",
+    "tarih": "30 Kasım 23:12",
+    "baslik": "Payların Geri Alınmasına İlişkin Bildirim",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1704023",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "27 Kasım 19:24",
     "baslik": "Payların Geri Alınmasına İlişkin Bildirim",
     "url": "https://www.kap.org.tr/tr/Bildirim/1703445",
@@ -946,13 +953,6 @@
     "tarih": "18 Kasım 19:03",
     "baslik": "Payların Geri Alınmasına İlişkin Bildirim",
     "url": "https://www.kap.org.tr/tr/Bildirim/1700017",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "17 Kasım 19:06",
-    "baslik": "Payların Geri Alınmasına İlişkin Bildirim",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1699270",
     "genis": false
    }
   ],
@@ -2108,6 +2108,13 @@
   "TCELL": [
    {
     "kaynak": "KAP",
+    "tarih": "30 Kasım 19:52",
+    "baslik": "İhale Süreci / Sonucu",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1704001",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "30 Kasım 13:59",
     "baslik": "İhale Süreci / Sonucu",
     "url": "https://www.kap.org.tr/tr/Bildirim/1703624",
@@ -2202,13 +2209,6 @@
     "tarih": "4 Kasım 10:37",
     "baslik": "Temerrüt İşlemi",
     "url": "https://www.kap.org.tr/tr/Bildirim/1692070",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "3 Kasım 21:17",
-    "baslik": "Şirket Genel Bilgi Formu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1691968",
     "genis": false
    }
   ],
