@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-01 22:11",
+ "guncelleme": "2026-12-02 21:14",
  "kaynak": "TradingView ekonomik takvimi + TÜİK SDMX teyitli + EVDS(5) + Resmi AB/ABD(25)",
  "gostergeler": [
   {
@@ -845,13 +845,13 @@
   {
    "ulke": "Euro Bölgesi",
    "ad": "İşsizlik oranı",
-   "deger": 6.5,
+   "deger": 6.6,
    "birim": "%",
-   "donem": "2026-09-01",
-   "tahmin": 6.4,
+   "donem": "2026-10-01",
+   "tahmin": 6.5,
    "onceki": 6.5,
    "kaynak_baslik": "Eurostat EA21 işsizlik oranı",
-   "kaynak_periyot": "2026-09-01",
+   "kaynak_periyot": "2026-10-01",
    "frekans": "aylık",
    "teyit": "Eurostat",
    "kaynak_durumu": "Eurostat resmi verisi"
@@ -1032,20 +1032,6 @@
   },
   {
    "ulke": "ABD",
-   "ad": "Büyüme (yıllık)",
-   "deger": 2.3,
-   "birim": "%",
-   "donem": "2026-09-30",
-   "kaynak_durumu": "FRED resmi verisi",
-   "tahmin": null,
-   "onceki": 2.2,
-   "kaynak_baslik": "FRED reel GSYH (yıllık)",
-   "kaynak_periyot": "2026-09-30",
-   "frekans": "üç aylık",
-   "teyit": "FRED"
-  },
-  {
-   "ulke": "ABD",
    "ad": "İşsizlik oranı",
    "deger": 4.1,
    "birim": "%",
@@ -1063,14 +1049,28 @@
    "ad": "Politika faizi",
    "deger": 4.0,
    "birim": "%",
-   "donem": "2026-12-01",
+   "donem": "2026-12-02",
    "tahmin": 4.0,
    "onceki": 4.0,
    "kaynak_baslik": "FRED Fed fon ust siniri",
-   "kaynak_periyot": "2026-12-01",
+   "kaynak_periyot": "2026-12-02",
    "frekans": "olay",
    "teyit": "FRED",
    "kaynak_durumu": "FRED resmi verisi"
+  },
+  {
+   "ulke": "ABD",
+   "ad": "Büyüme (yıllık)",
+   "deger": 2.3,
+   "birim": "%",
+   "donem": "2026-09-30",
+   "kaynak_durumu": "FRED resmi verisi",
+   "tahmin": null,
+   "onceki": 2.2,
+   "kaynak_baslik": "FRED reel GSYH (yıllık)",
+   "kaynak_periyot": "2026-09-30",
+   "frekans": "üç aylık",
+   "teyit": "FRED"
   },
   {
    "ulke": "ABD",
@@ -1091,11 +1091,11 @@
    "ad": "Politika faizi",
    "deger": 2.65,
    "birim": "%",
-   "donem": "2026-12-01",
+   "donem": "2026-12-02",
    "tahmin": 2.65,
    "onceki": 2.65,
    "kaynak_baslik": "ECB MRO ana refinansman faizi",
-   "kaynak_periyot": "2026-12-01",
+   "kaynak_periyot": "2026-12-02",
    "frekans": "olay",
    "teyit": "ECB",
    "kaynak_durumu": "ECB resmi verisi"
@@ -1115,13 +1115,13 @@
   {
    "ulke": "Türkiye",
    "ad": "Tüketici Kredisi Faizi",
-   "deger": 66.46,
+   "deger": 66.43,
    "birim": "%",
-   "donem": "2026-09-01",
+   "donem": "2026-10-01",
    "frekans": "aylık",
-   "onceki": 64.74,
+   "onceki": 66.46,
    "kaynak_baslik": "TCMB EVDS TP.FKF.TRY.15 (Tüketici Kredisi (TL, Stok, %))",
-   "kaynak_periyot": "2026-09-01",
+   "kaynak_periyot": "2026-10-01",
    "kaynak_durumu": "TCMB EVDS (akşam snapshot)"
   },
   {
