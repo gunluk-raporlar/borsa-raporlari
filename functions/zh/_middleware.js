@@ -57,6 +57,16 @@ export async function onRequest(context) {
     const yol = /\.html\/$/.test(url.pathname) ? url.pathname.slice(0, -1) : url.pathname;
     const seg = yol.split("/");
     if (seg[1] !== "zh") return context.next();
+    // Legacy duz yapi (2026-12-02, GSC "Bulunamadi (404)"): eski
+    // /zh/raporlar/<tarih>-derin-analiz adresi segment eslemesiyle
+    // /zh/baogao/<tarih>-shendu-fenxi oluyordu; oyle bir dosya yok ve
+    // hedef 404 veriyordu. Dogru hedef /zh/shendu-fenxi/<tarih>.
+    const _legacy = yol.match(/^\/zh\/raporlar\/(\d{4}-\d{2}-\d{2})-(derin|makro)-analiz(\.html)?$/);
+    if (_legacy) {
+      const _bolum = _legacy[2] === "derin" ? "shendu-fenxi" : "hongguan-fenxi";
+      return Response.redirect(
+        new URL(`/zh/${_bolum}/${_legacy[1]}${_legacy[3] || ""}${url.search}`, url.origin).toString(), 301);
+    }
     let degisti = false;
     for (let i = 2; i < seg.length; i++) {
       if (!seg[i]) continue;

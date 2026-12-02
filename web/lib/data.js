@@ -46,11 +46,19 @@ export async function raporListesi(limit = 60) {
   } catch {
     // DB'ye düşülemedi → sitemap'a geç
   }
-  const r = await fetch(`${REPO_RAW}/sitemap.xml`, { next: { revalidate: 600 } });
-  if (!r.ok) return [];
-  const xml = await r.text();
+  // 2026-12-03: sitemap ikiye bolundu; tarihli raporlar sitemap-arsiv.xml'de.
+  // Eski desen `reports/...html` idi ve gercek adreslerle (raporlar/YYYY-MM-DD,
+  // uzantisiz) hic eslesmiyordu — yedek yol her zaman bos donuyordu.
+  let xml = "";
+  for (const ad of ["sitemap-arsiv.xml", "sitemap.xml"]) {
+    const r = await fetch(`${REPO_RAW}/${ad}`, { next: { revalidate: 600 } });
+    if (!r.ok) continue;
+    xml = await r.text();
+    if (xml.includes("<urlset")) break;
+  }
+  if (!xml) return [];
   const out = [];
-  const re = /reports\/(\d{4}-\d{2}-\d{2})\.html<\/loc>/g;
+  const re = /\/raporlar\/(\d{4}-\d{2}-\d{2})<\/loc>/g;
   let m;
   while ((m = re.exec(xml))) {
     const tarih = m[1];

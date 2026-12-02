@@ -119,6 +119,19 @@ def islem_saati_mi(simdi=None):
     return 10 * 60 <= dk < 18 * 60
 
 
+def durum_yazilabilir_mi(simdi=None):
+    """Durum dosyasi ve robot.html YALNIZCA hafta ici yazilir (2026-12-02).
+
+    GitHub kuyrugu Cuma 19:15 kapanis kosusunu saatlerce geciktirip Cumartesi
+    03:04'te calistirabiliyor (kanit: 8696d2f3e, 1a5116e2c, 28d89ce3a — uc
+    Cumartesi kosusu; sayfa "Bugün (28.11.2026)" gosterdi). O kosularda gun
+    sifirlama tetiklenip `bugun_tarih` Cumartesi'ye cekiliyor, ters-repo faizi
+    isleniyor ve `gecmis/<Cumartesi>.json` yaziliyordu. Emirler zaten
+    `islem_saati_mi` ile kapaliydi; kirlenen sey durum ve sayfaydi.
+    """
+    return (simdi or _simdi()).weekday() < 5
+
+
 # ---------- 1. VERI KATMANI ----------
 def _serileri_duzelt(ham):
     """{hisse: Series} -> {hisse: (tarihler, fiyatlar)}"""
@@ -1320,6 +1333,16 @@ def main():
     acik = piyasa_acik_mi(simdi)
     bugun = simdi.strftime("%Y-%m-%d")
     log.info("[ROBOT] Basliyor %s — piyasa %s.", simdi.strftime("%d.%m %H:%M"), "ACIK (canli kontrol)" if acik else "KAPALI")
+
+    # 2026-12-02 (kullanici bulgusu): hafta sonu kosusu durumu MUTASYONA
+    # ugratmaz. Gecikmis Cuma kapanis kosusu Cumartesi'ye kaydiginda gun
+    # sifirlama, ters-repo faizi ve gecmis dosyasi uretiyordu. Erken cikis:
+    # ne durum ne sayfa yazilir. Kacirilan kapanis noktasi ve repo faizi
+    # pazartesi kosusunda `gun_farki` (en cok 4 gun) ile telafi edilir.
+    if not durum_yazilabilir_mi(simdi):
+        log.info("[ROBOT] Hafta sonu (%s) — durum ve sayfa degistirilmedi.",
+                 simdi.strftime("%d.%m %a"))
+        return
 
     seriler = gecmis_oku_ya_da_cek()
     if len(seriler) < 5:

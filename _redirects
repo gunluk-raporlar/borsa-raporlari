@@ -71,6 +71,10 @@
 /en/haberler  /en/news.html  301
 /en/haftasonu.html  /en/weekend.html  301
 /en/haftasonu  /en/weekend.html  301
+# 2026-12-02 (GSC "Bulunamadi (404)"): tarihli hafta sonu arsivi icin glob yoktu;
+# /en/haftasonu/2026-09-26 404 veriyordu (dogru hedef /en/weekend/2026-09-26).
+# de/ru/zh ayni cevirmeyi middleware'de yapar; en agacinda middleware yok.
+/en/haftasonu/*  /en/weekend/:splat  301
 /en/takvim.html  /en/calendar.html  301
 /en/takvim  /en/calendar.html  301
 /en/sozluk.html  /en/glossary.html  301

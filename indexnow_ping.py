@@ -48,8 +48,10 @@ def degisen_url_listesi(before: str, after: str):
 
 
 def sitemap_url_listesi():
-    metin = Path("sitemap.xml").read_text(encoding="utf-8")
-    return re.findall(r"<loc>([^<]+)</loc>", metin)
+    # 2026-12-03: sitemap.xml bir <sitemapindex> olabilir; ham okuma iki
+    # harita adresini sayfa sanip IndexNow'a gonderirdi.
+    import sitemap_lastmod
+    return re.findall(r"<loc>([^<]+)</loc>", sitemap_lastmod.harita_metni("."))
 
 
 def gonder(url_listesi, dry_run: bool) -> int:

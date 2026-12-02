@@ -357,40 +357,6 @@ def ders_tamamlik(metin):
 _DERS_KAYNAK = {"kaynak": None}
 
 
-def _istatistik_satiri():
-    """Sayfa sonuna yazilan uretim karnesi: hangi model, kac cagri, kac token,
-    editor kac duzeltme. Cagri sayaci bot._ZAI_KOSU_CAGRI + basari denemesi;
-    token toplami bot._LLM_KOSU_TOKEN (reddedilen denemeler dahil GERCEK
-    harcama)."""
-    tok_in = bot._LLM_KOSU_TOKEN["in"]
-    tok_out = bot._LLM_KOSU_TOKEN["out"]
-    tokenler = (f"{tok_in:,}".replace(",", ".") + " girdi + "
-                + f"{tok_out:,}".replace(",", ".") + " çıktı tokeni")
-    kaynak = _DERS_KAYNAK["kaynak"]
-    basari = bot._LLM_SON_BASARI
-    if kaynak == "ZAI":
-        yazar, cagri = str(basari.get("model", "GLM")), bot._ZAI_KOSU_CAGRI["n"]
-    elif kaynak == "YEDEK":
-        yazar = f"{basari.get('saglayici', '?')}/{basari.get('model', '?')}"
-        cagri = bot._ZAI_KOSU_CAGRI["n"] + int(basari.get("deneme", 0) or 0)
-    else:
-        yazar, cagri = "", 0
-    ed = sum(int(v or 0) for v in bot._EDITOR_SON_OZET.values())
-    if yazar:
-        editor_notu = (f"editör denetimi {ed} düzeltmeyle geçti" if ed
-                       else "editör denetimi temiz geçti")
-        yazar = _htmlesc.escape(yazar)
-        return (f'<p style="margin:18px 0 0; color:var(--muted); font-size:12px">'
-                f'Bu dersi <strong>{yazar}</strong> modeli {cagri} çağrıda yazdı '
-                f'({tokenler}); {editor_notu}.</p>')
-    if tok_in or tok_out:
-        return (f'<p style="margin:18px 0 0; color:var(--muted); font-size:12px">'
-                f'Bu ders otomatik şablonla yazıldı (LLM çıktısı tamamlanma '
-                f'denetimini geçemedi); denemelerde {tokenler} harcandı.</p>')
-    return (f'<p style="margin:18px 0 0; color:var(--muted); font-size:12px">'
-            f'Bu ders otomatik şablonla yazıldı (LLM kullanılmadı).</p>')
-
-
 def _ders_uret(konu, tanim, veri, kategori=""):
     prompt = _PROMPT.format(konu=konu, tanim=tanim, veri=veri or "(guncel veri alinamadi)")
     metin = None
@@ -509,7 +475,7 @@ def main():
 <h1>Hafta Sonu Borsa Okulu</h1>
 <div class="meta"><span class="badge">{tarih}</span><span>Ders {idx + 1}/{len(MUFREDAT)} &bull; {kategori} &bull; Yapay zekâ eğitmeni</span></div>
 </div>
-<article class="report" id="rapor-ses-metin">{figura}{bot.markdown_to_html(metin)}{_istatistik_satiri()}</article>
+<article class="report" id="rapor-ses-metin">{figura}{bot.markdown_to_html(metin)}</article>
 <p style="margin:22px 0 0; color:var(--muted); font-size:13px"><strong>Gerçek veriyle pratik:</strong> Aşağıdaki tablo bugünün teknik taramasından gelir — bir hücreye tıklayıp ad/formül çubuğunu görebilir, sütun başlıklarına tıklayarak sıralayabilirsin.</p>
 {excel_bolumu}
 {onceki}

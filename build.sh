@@ -41,6 +41,13 @@ for l in en de ru zh; do
   if [ -f "dist/style.css" ] && [ -d "dist/$l" ]; then cp dist/style.css "dist/$l/style.css"; fi
 done
 
+# Meta aciklama tekillestirme (2026-12-03, Google snippet kilavuzu): tarihli
+# arsiv sayfalari tek sablon aciklama tasiyordu (45 derin analiz sayfasi ayni
+# metni paylasiyordu). Aciklamaya sayfanin kendi tarihi dil bagimli bicimde
+# eklenir; ceviri anahtari (sablon metin) degismedigi icin LLM maliyeti yok.
+# Idempotent: tarih zaten aciklamada varsa dokunulmaz. Fail-open.
+python3 meta_tekil.py dist || echo "UYARI: meta aciklama tekillestirme atlandi"
+
 # Dil secici baglantilari (2026-10-30): bolum index'leri (hisse/, radyo/ ...)
 # ve tarihli arsiv sayfalari icin hedef cozumleyici guncellendi; dist'te daha
 # once uretilmis eski menuler yayina cikmadan tazelenir. Fail-open.
@@ -51,6 +58,13 @@ python3 dil_baglantilari_tazele.py dist || echo "UYARI: dil menusu tazeleme atla
 # agaclarinda eski TR-slug'lar yerlesik adlara eslenir. Fail-open: python
 # yoksa/basarisizsa build eskisi gibi devam eder.
 python3 baglanti_guzellestir.py dist || echo "UYARI: baglanti temizligi atlandi, dist .html linkli yayinlandi"
+
+# JS yorum temizligi (2026-12-02): <script> bloklarindaki tam-satir yorumlari
+# silinir. Sablonlarda gelistirici notlari (tarih, kullanici karari, denetim
+# kaydi, eski hata anlatimi) duruyordu ve kaynak goruntuleyen herkes okuyordu.
+# Yalnizca tam-satir yorumlar silinir; satir-sonu yorumlar korunur (JS'i bozma
+# riski). JSON-LD ve <style> dokunulmaz. Fail-open.
+python3 pipeline/js_yorum_temizle.py dist || echo "UYARI: js yorum temizligi atlandi"
 
 # Markdown aynalari (2026-11-04, ajan-okunurluk): secili sayfalarin .md kopyasi
 # — ajan "<sayfa>.md" yazarak tablo/baslik korunmus surumu ceker. Sayfa listesi
@@ -127,14 +141,81 @@ echo "raporlar.xml: $(wc -c < dist/raporlar.xml 2>/dev/null || echo 0) bayt, $(g
 
 # Dil RSS'leri (2026-11-21 denetim): arayuzdeki RSS baglantisi de/berichte.xml,
 # en/reports.xml, ru/otchety.xml, zh/baogao.xml adreslerini gosteriyordu ama
-# hicbiri uretilmiyordu (404). Kok besleme yerel adla kopyalanir.
-for _cift in "de:berichte" "en:reports" "ru:otchety" "zh:baogao"; do
-  _dil="${_cift%%:*}"
-  _ad="${_cift##*:}"
-  if [ -f "dist/raporlar.xml" ] && [ -d "dist/$_dil" ]; then
-    cp "dist/raporlar.xml" "dist/$_dil/$_ad.xml"
-  fi
-done
+# hicbiri uretilmiyordu (404). 2026-12-02 (GSC "kopya" + yanlis dil): kok
+# besleme yerel adla KOPYALANIYORDU; bes dosya birebir ayni cikiyordu —
+# <language>tr</language>, atom:link kok adresi, item linkleri /raporlar/*.md.
+# Artik her dil kendi agacindaki tarihli HTML sayfalarindan uretilir; dil
+# agaclarinda .md aynasi olmadigi icin item linkleri HTML sayfalaridir.
+python3 - <<'PY' || echo "UYARI: dil RSS'leri uretilemedi"
+import html
+import os
+import re
+from datetime import datetime
+from email.utils import format_datetime
+from xml.sax.saxutils import escape
+from zoneinfo import ZoneInfo
+
+SITE = "https://borsa-raporlari.pages.dev"
+# dil: (yerel bolum adi, <language>, kanal basligi, kanal aciklamasi)
+DILLER = {
+    "de": ("berichte", "de", "Tägliche Marktberichte — BIST 30",
+           "KI-gestützte tägliche BIST-30-Marktberichte: Tageszusammenfassung, "
+           "Indexlage, technischer Scan und Oszillator-Signale."),
+    "en": ("reports", "en", "Daily Market Reports — BIST 30",
+           "AI-assisted daily BIST 30 market reports: the day's summary, index "
+           "state, technical scan and oscillator signals."),
+    "ru": ("otchety", "ru", "Ежедневные отчёты о рынке — BIST 30",
+           "Ежедневные отчёты о рынке BIST 30 с ИИ: итоги дня, состояние "
+           "индекса, технический анализ и сигналы осцилляторов."),
+    "zh": ("baogao", "zh", "每日市场报告 — BIST 30",
+           "人工智能辅助的 BIST 30 每日市场报告：当日摘要、指数状态、"
+           "技术扫描与振荡指标信号。"),
+}
+BASLIK_RE = re.compile(r"<title>(.*?)</title>", re.S)
+
+for dil, (bolum, kod, baslik, aciklama) in DILLER.items():
+    klasor = os.path.join("dist", dil, bolum)
+    if not os.path.isdir(klasor):
+        continue
+    ogeler = []
+    for ad in os.listdir(klasor):
+        m = re.match(r"^(\d{4})-(\d{2})-(\d{2})\.html$", ad)
+        if not m:
+            continue
+        with open(os.path.join(klasor, ad), encoding="utf-8", errors="replace") as fh:
+            sayfa = fh.read(8192)
+        b = BASLIK_RE.search(sayfa)
+        ogeler.append({
+            "tarih": (int(m.group(1)), int(m.group(2)), int(m.group(3))),
+            "baslik": html.unescape(b.group(1)).strip() if b else ad[:-5],
+            "link": f"{SITE}/{dil}/{bolum}/{ad[:-5]}",
+        })
+    ogeler.sort(key=lambda o: o["tarih"], reverse=True)
+    kalemler = []
+    for o in ogeler[:50]:
+        yayin = format_datetime(datetime(*o["tarih"], tzinfo=ZoneInfo("Europe/Istanbul")))
+        kalemler.append(
+            "    <item>\n"
+            "      <title>%s</title>\n"
+            "      <link>%s</link>\n"
+            '      <guid isPermaLink="true">%s</guid>\n'
+            "      <pubDate>%s</pubDate>\n"
+            "    </item>" % (escape(o["baslik"]), o["link"], o["link"], yayin))
+    rss = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+           '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+           '<channel>\n'
+           '<title>' + escape(baslik) + '</title>\n'
+           '<link>' + SITE + "/" + dil + "/" + bolum + '</link>\n'
+           '<description>' + escape(aciklama) + '</description>\n'
+           '<language>' + kod + '</language>\n'
+           '<atom:link href="' + SITE + "/" + dil + "/" + bolum + '.xml" rel="self" '
+           'type="application/rss+xml"/>\n'
+           + "\n".join(kalemler) + "\n"
+           "</channel>\n</rss>\n")
+    with open(os.path.join("dist", dil, bolum + ".xml"), "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(rss)
+    print("[%s/%s.xml] %d item yazildi" % (dil, bolum, len(kalemler)))
+PY
 
 # MD link denetimi (2026-11-05): dist'teki .md aynalarindaki
 # https://borsa-raporlari.pages.dev/... baglantilari karsiliksiz mi diye

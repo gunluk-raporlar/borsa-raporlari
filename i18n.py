@@ -184,6 +184,27 @@ SOZLUK = {
         "ru": "Выходные уроки биржи: ИИ-преподаватель каждую субботу/воскресенье разбирает термин, индикатор или график на реальных данных BIST.",
         "zh": "周末股市学堂：人工智能讲师每周六/周日结合真实 BIST 数据讲解一个术语、指标或图表主题。",
     },
+    # 2026-12-03: bu uc hub sayfasi _sayfa()'nin varsayilan aciklamasini
+    # kullaniyordu; ayni metin 3 sayfada tekrar ediyordu (snippet kilavuzu:
+    # her sayfaya ozel aciklama). Sabit metin olduklari icin burada sabitlenir.
+    "BIST 30 şirketlerinin tamamı tek listede: güncel fiyat, teknik durum, temel rasyolar, KAP bildirimleri ve son haberler.": {
+        "en": "All BIST 30 companies in one list: current price, technical status, fundamental ratios, KAP filings and latest news.",
+        "de": "Alle BIST-30-Unternehmen in einer Liste: aktueller Kurs, technischer Status, Fundamentalkennzahlen, KAP-Meldungen und aktuelle Nachrichten.",
+        "ru": "Все компании BIST 30 в одном списке: текущая цена, технический статус, фундаментальные коэффициенты, раскрытия KAP и последние новости.",
+        "zh": "BIST 30 全部公司一览：最新价格、技术状态、基本面比率、KAP 公告与最新新闻。",
+    },
+    "Sinyal karnesi: geçmiş AL sinyallerinin gerçekleşen getirisi, isabet oranı, profit factor ve evren karşılaştırması — ham veriyle.": {
+        "en": "Signal scorecard: realised returns of past BUY signals, hit rate, profit factor and benchmark comparison — with raw data.",
+        "de": "Signal-Bilanz: realisierte Renditen früherer KAUF-Signale, Trefferquote, Profit-Faktor und Benchmark-Vergleich — mit Rohdaten.",
+        "ru": "Карточка сигналов: фактическая доходность прошлых сигналов ПОКУПКА, доля попаданий, профит-фактор и сравнение с рынком — с сырыми данными.",
+        "zh": "信号成绩单：历史买入信号的实际收益、命中率、盈利因子与基准对比——附原始数据。",
+    },
+    "Ekonomik takvim: TCMB, TÜİK ve ABD verilerinin açıklanma tarihleri, beklenti ve önceki değerler; BIST 30 için yüksek etkili günler.": {
+        "en": "Economic calendar: release dates for CBRT, TurkStat and US data with forecasts and previous values; high-impact days for BIST 30.",
+        "de": "Wirtschaftskalender: Veröffentlichungstermine für CBRT-, TÜİK- und US-Daten mit Prognosen und Vorwerten; hochrelevante Tage für BIST 30.",
+        "ru": "Экономический календарь: даты публикации данных ЦБ Турции, TÜİK и США с прогнозами и предыдущими значениями; важные дни для BIST 30.",
+        "zh": "经济日历：土耳其央行、土耳其统计局与美国数据的公布日期、预期值与前值；对 BIST 30 影响重大的日子。",
+    },
     "Temel borsa ve finans kavramlarının sade tanımları: emir tipleri, göstergeler, endeksler ve piyasa mekanizması.": {
         "en": "Plain-language definitions of core stock-market and finance terms: order types, indicators, indexes and market mechanics.",
         "de": "Verständliche Definitionen zentraler Börsen- und Finanzbegriffe: Ordertypen, Indikatoren, Indizes und Marktmechanik.",
@@ -344,6 +365,14 @@ SOZLUK = {
 TICKER_RE = re.compile(r"^[A-ZÇĞİÖŞÜ0-9]{2,6}$")
 SAYI_RE = re.compile(r"^[\s\d\.,%+\-–—()\[\]/|·•:;<>₺$€]*$")
 KISALTMA_RE = re.compile(r"^(RSI|MACD|EMA|SMA|ADX|CCI|WT|BIST|TL|USD|EUR)[\s\d%\.\-]*$", re.I)
+
+# Tarihli sayfa basligi: "<baslik> - YYYY-MM-DD" (or. "Hafta Sonu Borsa Okulu -
+# 2026-11-08"). SOZLUK tam eslesmeyle yakalamadigi icin bu basliklar LLM'e
+# gidiyordu; sonuc tarihe gore degisiyordu (2026-12-02 GSC denetimi: de'de 4
+# baslik cevrilmeden Turkce kalmis, zh'de 6 baslik "Tüpraş (图普拉什)" olmus,
+# ayni baslik 2-3 farkli ceviriyle dolasmis). Baslik koku SOZLUK'te varsa tarih
+# eklenerek deterministik ceviri uretilir.
+BASLIK_TARIH_RE = re.compile(r"^(.+?) - (\d{4}-\d{2}-\d{2})$")
 
 # Ticker filtresine ragmen MUTLAKA cevrilecek kisa islem/sinyal sozcukleri.
 ZORLA_CEVIR = {
@@ -598,6 +627,16 @@ class Cevirmen:
                 continue
             if saf in SOZLUK and dil in SOZLUK[saf]:
                 sonuc[i] = m.replace(saf, SOZLUK[saf][dil])
+                self.sozlukten += 1
+                continue
+            # Tarihli baslik: "<baslik> - YYYY-MM-DD". Baslik koku SOZLUK'te
+            # varsa ceviri deterministik uretilir; onbellege/LLM'e birakilmaz
+            # (onbellekteki kimlik ceviri gecerli sayildigi icin de'de baslik
+            # Turkce kaliyordu, zh'de sirket adina donusuyordu).
+            _bt = BASLIK_TARIH_RE.match(saf)
+            if _bt and _bt.group(1) in SOZLUK and dil in SOZLUK[_bt.group(1)]:
+                sonuc[i] = m.replace(
+                    saf, f"{SOZLUK[_bt.group(1)][dil]} - {_bt.group(2)}")
                 self.sozlukten += 1
                 continue
             k = self._anahtar(dil, saf)
@@ -1777,7 +1816,9 @@ def sitemap_dogrula(kok: Path, diller: list[str]) -> dict:
     yol = kok / "sitemap.xml"
     if not yol.exists():
         return {"durum": "sitemap.xml yok"}
-    xml = yol.read_text(encoding="utf-8")
+    # 2026-12-03: kok harita bir <sitemapindex> olabilir; ham okuma iki
+    # harita adresini "sayfa" sanip tum sayfalari eksik bildirirdi.
+    xml = sitemap_lastmod.harita_metni(kok)
     loclar = re.findall(r"<loc>([^<]+)</loc>", xml)
     kayitli = set(loclar)
 
@@ -2374,6 +2415,10 @@ def dil_sayfalari_yaz(kok: Path, diller: list[str], sayfa_listesi: list[Path] | 
 from dil_yollari import (_SLUG_ESLEME, SLUG_TANILAR, hedef_dosya, hedef_url,
                          menu_tazele, slug_degistir, tr_yolu)
 import terim_gruplari
+# sitemap lastmod hesabi (2026-12-02): dil terim grubu sayfalarinda mtime
+# yerine icerik ozeti kullanilir — CI'da actions/checkout tum dosyalarin
+# mtime'ini klon anina esitler, yani mtime derleme gunu demektir.
+import sitemap_lastmod
 
 
 def dil_yollarini_cevir(kok: Path, dil: str) -> int:
@@ -2789,14 +2834,45 @@ def _etiket(blok: str, ad: str) -> str | None:
     return m.group(1).strip() if m else None
 
 
+def _arsiv_url_mu(loc: str) -> bool:
+    """Tarihli arsiv URL'si mi? (/raporlar/2026-12-02, /en/reports/2026-12-02)
+
+    Tarihli arsivler yayindan sonra degismez; kalan her sey yerinde yazilir.
+    Ayrim URL'den yapilir cunku dosya adi kurali tum dillerde ayni.
+    """
+    return bool(re.search(r"/\d{4}-\d{2}-\d{2}$", loc))
+
+
+def _urlset(kayitlar: list[str]) -> str:
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+        + "\n".join(kayitlar)
+        + "\n</urlset>\n"
+    )
+
+
+def _sitemap_index(parcalar: list[tuple[str, str]]) -> str:
+    satirlar = []
+    for ad, lm in parcalar:
+        etiket = f"<lastmod>{lm}</lastmod>" if lm else ""
+        satirlar.append(f"  <sitemap><loc>{SITE_URL}{ad}</loc>{etiket}</sitemap>")
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "\n".join(satirlar)
+        + "\n</sitemapindex>\n"
+    )
+
+
 def _url_bloku(loc: str, attr: dict, alternatifler: list[str]) -> str:
+    # 2026-12-03: <changefreq> ve <priority> yazilmiyor. Google bu iki etiketi
+    # yok sayiyor (build-sitemap: "Google bu degerleri yok sayar"); 1.331
+    # kayitta ~%7 gereksiz bayt ve gercek olmayan bir sinyal uretiyorlardi.
     parcalar = [f"  <url>", f"    <loc>{loc}</loc>"]
     if attr.get("lastmod"):
         parcalar.append(f"    <lastmod>{attr['lastmod']}</lastmod>")
-    if attr.get("changefreq"):
-        parcalar.append(f"    <changefreq>{attr['changefreq']}</changefreq>")
-    if attr.get("priority"):
-        parcalar.append(f"    <priority>{attr['priority']}</priority>")
     parcalar.extend(alternatifler)
     parcalar.append("  </url>")
     return "\n".join(parcalar)
@@ -2805,7 +2881,7 @@ def _url_bloku(loc: str, attr: dict, alternatifler: list[str]) -> str:
 def sitemap_guncelle(kok: Path, diller: list[str]) -> dict:
     """Sitemap'i "her sayfa kayitli olsun" ilkesine gore yeniden kurar.
 
-    - Mevcut Turkce kayitlarin lastmod/changefreq/priority degerleri korunur.
+    - Mevcut Turkce kayitlarin lastmod degerleri korunur.
     - Sitemap'te OLMAYAN Turkce sayfalar eklenir (or. haftasonu-egitimi.html).
     - Her kayit icin hreflang alternatifleri + her dil icin ayri <url> blogu yazilir.
     - Islem idempotent: tekrar calistirildiginda ciktii ayni kalir.
@@ -2813,7 +2889,12 @@ def sitemap_guncelle(kok: Path, diller: list[str]) -> dict:
     yol = kok / "sitemap.xml"
     if not yol.exists():
         return {"durum": "sitemap.xml yok"}
-    xml = yol.read_text(encoding="utf-8")
+    # 2026-12-03: sitemap.xml artik bir <sitemapindex> olabilir (harita ikiye
+    # bolundu). Ham okuma, dizin dosyasindaki iki <loc>'u sayfa sanip
+    # tr_kayitlar'i bosaltirdi; 2. adim da TUM Turkce sayfalari "bugun"
+    # lastmod'uyla yeniden eklerdi. harita_metni iki bicimi birlestirir.
+    xml = sitemap_lastmod.harita_metni(kok)
+    durum = sitemap_lastmod.durum_oku()
 
     # 1) mevcut kayitlari oku
     tr_kayitlar: dict[str, dict] = {}
@@ -2822,7 +2903,7 @@ def sitemap_guncelle(kok: Path, diller: list[str]) -> dict:
         loc = _etiket(blok, "loc")
         if not loc:
             continue
-        attr = {k: _etiket(blok, k) for k in ("lastmod", "changefreq", "priority")}
+        attr = {"lastmod": _etiket(blok, "lastmod")}
         if SITE_URL in loc:
             kismi = loc.split(SITE_URL, 1)[1]
             if kismi.split("/")[0] in DILLER:
@@ -2833,20 +2914,22 @@ def sitemap_guncelle(kok: Path, diller: list[str]) -> dict:
         else:
             dis_bloklar.append(blok)
 
-    # 1b) Tarihli sayfalarda dosya adindaki tarih esastir (2026-11-15): hafta
-    # sonu bot.py kosmadigi icin statik kayitlarin lastmod'u cuma gununde
-    # kaliyor, yeni hafta sonu sayfalari da o eski degeri miras aliyordu
-    # (15.11 gundem/okul sayfalari 13.11 gorundu). Kayitli deger dosya
-    # adindaki tarihten ESKI ise dosya adi kazanir; daha yeni ise korunur
-    # (sayfa sonradan duzenlenmis olabilir).
+    # 1b) Tarihli sayfalarda dosya adindaki tarih ESASDIR (2026-12-02).
+    # Onceden yalniz "kayitli deger dosya adindan eskiyse" dosya adi kazaniyordu;
+    # daha yeni kayitli deger korunuyordu. Bu kural, bot.py'nin her gun derleme
+    # tarihini yazdigi donemde 995 tarihli URL'nin 730'unu bozdu: ornegin
+    # /derin-analiz/2026-09-09 kaydi lastmod=2026-12-01 tasiyordu. Google
+    # <lastmod>'u yalniz "tutarli ve dogrulanabilir" oldugunda kullanir
+    # (build-sitemap: "sayfanin son degisikligiyle karsilastirarak"); gercek
+    # tarihten yeni bir deger sinyali guvenilmez kilar. Tarihli arsiv yayindan
+    # sonra degismez; bu yuzden dosya adi her kosulda kazanir. i18n.yml sitemap'i
+    # bot.py'den bagimsiz yazabildigi icin duzeltme burada da sart.
     for _sy, _attr in tr_kayitlar.items():
         _m = re.search(r"(\d{4}-\d{2}-\d{2})", _sy)
-        if _m and (_attr.get("lastmod") or "") < _m.group(1):
+        if _m:
             _attr["lastmod"] = _m.group(1)
 
     # 2) eksik Turkce sayfalari ekle
-    son_lastmod = max((a.get("lastmod") or "" for a in tr_kayitlar.values()), default="") \
-        or time.strftime("%Y-%m-%d")
     bugun = time.strftime("%Y-%m-%d")
     eklenen: list[str] = []
     for rel in turkce_sayfalar(kok):
@@ -2859,7 +2942,7 @@ def sitemap_guncelle(kok: Path, diller: list[str]) -> dict:
             # kaliyor). Dosya adindaki tarih esastir; tarih yoksa bugun.
             _m = re.search(r"(\d{4}-\d{2}-\d{2})", rel.name)
             _lm = _m.group(1) if _m else bugun
-            tr_kayitlar[sy] = {"lastmod": _lm, "changefreq": "weekly", "priority": "0.6"}
+            tr_kayitlar[sy] = {"lastmod": _lm}
             eklenen.append(sy or "/")
 
     # 3) yeniden yaz
@@ -2932,28 +3015,39 @@ def sitemap_guncelle(kok: Path, diller: list[str]) -> dict:
             continue
         for dosya in sorted(grup_dizini.glob("*.html")):
             rel = dosya.relative_to(kok)
-            try:
-                lm = time.strftime("%Y-%m-%d",
-                                    time.localtime(dosya.stat().st_mtime))
-            except OSError:
-                lm = son_lastmod
+            # mtime degil icerik ozeti: CI'da actions/checkout mtime'i klon
+            # anina esitler, yani mtime "derleme gunu" demek olurdu.
+            lm = sitemap_lastmod.lastmod_hesapla(
+                durum, seo_yol(rel), str(dosya), bugun)
             _grup_blok = _url_bloku(
                 f"{SITE_URL}{seo_yol(rel)}",
-                {"lastmod": lm, "changefreq": "weekly", "priority": "0.6"}, [])
+                {"lastmod": lm}, [])
             bloklar.append(_grup_blok)
             dil_bloklari[d].append(_grup_blok)
             dil_sayisi += 1
 
     bloklar.extend("  " + b.strip() for b in dis_bloklar)
 
-    yeni = (
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
-        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-        + "\n".join(bloklar)
-        + "\n</urlset>\n"
-    )
-    yol.write_text(yeni, encoding="utf-8")
+    # 2026-12-03 (kullanici karari): harita degisebilirlik ekseninde ikiye
+    # bolunur. Tarihli arsiv yayindan sonra degismez; canli sayfalar her gun
+    # tazelenir. Tek dosyada ikisi birlikteyken Search Console'da "kesfedilen
+    # URL" tek sayi olarak gorunuyor, hangi sinifin indekslendigi ayirt
+    # edilemiyordu. Google birden fazla site haritasi ve bir dizin dosyasi
+    # kullanmayi destekliyor (build-sitemap).
+    arsiv_bloklar = [b for b in bloklar if _arsiv_url_mu(_etiket(b, "loc") or "")]
+    canli_bloklar = [b for b in bloklar if not _arsiv_url_mu(_etiket(b, "loc") or "")]
+
+    parcalar: list[tuple[str, str]] = []
+    for ad, kayitlar in (("sitemap-canli.xml", canli_bloklar),
+                         ("sitemap-arsiv.xml", arsiv_bloklar)):
+        if not kayitlar:
+            continue
+        (kok / ad).write_text(_urlset(kayitlar), encoding="utf-8")
+        parcalar.append((ad, max(_etiket(b, "lastmod") or "" for b in kayitlar)))
+
+    if parcalar:
+        yol.write_text(_sitemap_index(parcalar), encoding="utf-8")
+    sitemap_lastmod.durum_yaz(durum)
 
     # 2026-11-10: dil aynalarini yaz (kok haritayla ayni veriden; her ayna o
     # dilin <url> kayitlarini ayni hreflang alternatifleriyle listeler).

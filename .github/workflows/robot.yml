@@ -32,6 +32,10 @@ jobs:
           python-version: '3.12'
       - name: Kutuphaneleri kur (yalnizca robotun kendi bagimliliklari)
         run: pip install pandas isyatirimhisse yfinance
+      # 2026-12-02: hafta sonu kapisi regresyon testi. Gecikmis Cuma kapanis
+      # kosusu Cumartesi'ye kaydiginda durum/sayfa yazilmamali.
+      - name: Hafta sonu kapisi testleri
+        run: python -m unittest test_robot -v
       - name: Robotu calistir (paper trading)
         run: python -u robot.py
       - name: Degisiklikleri yayinla

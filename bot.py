@@ -28,6 +28,9 @@ import makro_katalog
 # Resmi tatil takvimi (2025-2028): hafta sonu kapisina ek olarak tatil
 # gunlerinde de gunluk rapor uretilmesin (2026-11-15).
 import resmi_tatil
+# sitemap lastmod hesabi: tarihli arsivde dosya adindaki tarih, statik/hisse
+# sayfalarinda icerik ozeti (bkz. sitemap_lastmod.py; test: test_sitemap_lastmod.py)
+import sitemap_lastmod
 
 # Elle eklenen hisse analiz bolumleri: aciklanan bilancolar + degerlendirmeler
 # (bkz. hisse_analiz.py; veri: data/hisse-analiz/<KOD>.json)
@@ -4820,8 +4823,6 @@ _SITE_ARAMA_KUTUSU = """
     var harita = { 'ı': 'i', 'İ': 'i', 'I': 'i', 'ğ': 'g', 'Ğ': 'g', 'ü': 'u', 'Ü': 'u',
                    'ş': 's', 'Ş': 's', 'ö': 'o', 'Ö': 'o', 'ç': 'c', 'Ç': 'c',
                    'â': 'a', 'î': 'i', 'û': 'u', 'â': 'a' };
-    // toLowerCase, 'İ' harfini 'i' + U+0307 (birlesik nokta) YAPAR ve uzunluk
-    // degisir; nokta temizlenmezse 'is yatirim' aramasi 'İş'i bulamaz (15.10 bulgusu).
     s = String(s).toLowerCase().replace(/\\u0307/g, '');
     return s.replace(/[ıİIğĞüÜşŞöÖçÇâîû]/g, function(h) { return harita[h] || h; });
   }
@@ -4843,10 +4844,6 @@ _SITE_ARAMA_KUTUSU = """
   function kac(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 
   function vurgula(metin, terimler) {
-    // Eslesen terimleri <mark> ile isaretler. Eslesme normalize kopyada bulunur,
-    // ayni indeksler orijinal dizgede dilimlenir; normalize Turkce haritasi
-    // uzunluk koruyucu oldugundan indeksler gecerlidir, degilse null doner
-    // (cagiran kac()'le kacilmis duz metne duser).
     var h = normalize(metin);
     if (h.length !== metin.length) return null;
     var aralik = [];
@@ -4875,9 +4872,6 @@ _SITE_ARAMA_KUTUSU = """
   function kacHtml(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 
   function soruMu(q) {
-    // Dogal dilde soru gorunumunde ise asistani otomatik devreye al (2026-11-01
-    // kullanici: "site ici arama kutusuna yapmistim sanmistim" — asistan arama
-    // kutusundan ulasilabilir olmali). normalize sonrasi ASCII desenler.
     if (/\\?\\s*$/.test(q)) return true;
     return /nasil|nedir|neden|ne kadar|kac|ne zaman|yukseldi|dustu|oneri|tavsiye|hangi|kartir|kimdir/i.test(normalize(q));
   }
@@ -4917,9 +4911,6 @@ _SITE_ARAMA_KUTUSU = """
     if (!q) { panel.style.display = 'none'; return; }
     panel.style.display = 'block';
     panel.innerHTML = '<span style="color:#94a3b8;font-size:13px">Aranıyor...</span>';
-    // Akıllı (anlam) arama: /api/ara pgvector vekiline paralel istek (2026-11-02).
-    // Yanıt gelirse sonuç listesinin üstüne "ANLAM ARAMASI" bloğu yerleşir;
-    // gelmezse kutu sessizce kalkar — kelime araması tek başına da çalışır.
     var akilliKutu = '<div id="akilli-blok" style="margin:0 0 10px;padding:8px 9px;background:rgba(15,118,110,0.07);border:1px solid var(--line);border-radius:8px"><span style="color:#94a3b8;font-size:12px">🧠 Anlam araması yapılıyor&hellip;</span></div>';
     var akilliIcerik = null, akilliBitti = false, yerelSon = null;
     function ciz() {
@@ -4957,9 +4948,6 @@ _SITE_ARAMA_KUTUSU = """
         var puan = 0;
         terimler.forEach(function(t) {
           puan += kacKez(s.b, t) * 8 + kacKez(s.t, t);
-          // 2026-11-04 (kullanıcı kararı): şirket adı/kodu bir hisse sayfasının
-          // BAŞLIĞINDA geçiyorsa o sayfa en başta çıksın — rapor metinlerindeki
-          // çok sayıda geçiş (×1) tek başlık eşleşmesini geçebiliyordu.
           if (kacKez(s.b, t) > 0 && (s.u + '').indexOf('hisse/') === 0) puan += 60;
         });
         return { s: s, puan: puan };
@@ -4968,13 +4956,8 @@ _SITE_ARAMA_KUTUSU = """
         .slice(0, 6);
 
       var html = '';
-      // Puter tabanli AI asistani 2026-09-21'de kaldirildi; sonuclardaki olu
-      // "BIST AI asistanina sor" baglantisi da 15.10'da cikarildi (kullanicinin
-      // yapay zeka kutusu karari sonrasi — baglanti hicbir islem yapmiyordu).
       if (!sonuc.length) {
         html += '<div style="color:#64748b;font-size:13px">Site içinde sonuç bulunamadı. Farklı bir terim veya hisse kodu deneyin.</div>';
-        // Dogal dilde sorular dizinde sonuc vermez; kullaniciyi asistana yonlendir
-        // (2026-11-01 kullanicinin "boyle mi?" ekranindaki gurultu vakasi).
         html += '<div style="margin-top:6px; font-size:13px"><a href="' + KOK + 'ara?q=' + encodeURIComponent(q) + '">🤖 Bu soruyu asistana sor &rarr;</a></div>';
       } else {
         sonuc.forEach(function(x) {
@@ -5195,7 +5178,7 @@ def _kendi_ticker2(kok=""):
     iz = (_ticker_iz_pisir("piyasa-serit.json", "piyasa")
           or '<span style="color:#94a3b8">Piyasa verileri yükleniyor...</span>')
     return f"""
-<div class="ticker-bant" id="ticker-bant2" data-kok="{kok}" style="margin-bottom:16px">
+<div class="ticker-bant" id="ticker-bant2" data-nosnippet data-kok="{kok}" style="margin-bottom:16px">
   <div class="ticker-iz" id="ticker-iz2">{iz}</div>
 </div>
 <script>
@@ -5225,7 +5208,6 @@ def _kendi_ticker2(kok=""):
       .then(function(r) {{ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }})
       .then(ciz)
       .catch(function() {{
-        // JSON yedeği yalnızca site kökünde; göreli kok alt dizinlerde 404 üretiyordu (2026-11-07 denetim)
         if (adres.indexOf('/api/') !== -1) {{ yukle('/piyasa-serit.json?t=' + Date.now()); return; }}
         if (iz) iz.innerHTML = '<span style="color:#94a3b8">Piyasa verileri geçici olarak yüklenemedi; kısa süre içinde yeniden denenecek.</span>';
       }});
@@ -5244,7 +5226,7 @@ def _kendi_ticker(kok=""):
     iz = (_ticker_iz_pisir("ticker.json", "hisse")
           or '<span style="color:#94a3b8">Fiyatlar yükleniyor...</span>')
     return f"""
-<div class="ticker-bant" id="ticker-bant" data-kok="{kok}" style="margin-bottom:16px">
+<div class="ticker-bant" id="ticker-bant" data-nosnippet data-kok="{kok}" style="margin-bottom:16px">
   <div class="ticker-iz" id="ticker-iz">{iz}</div>
 </div>
 <script>
@@ -5267,7 +5249,6 @@ def _kendi_ticker(kok=""):
       .then(function(r) {{ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }})
       .then(ciz)
       .catch(function() {{
-        // JSON yedeği yalnızca site kökünde; göreli kok alt dizinlerde 404 üretiyordu (2026-11-07 denetim)
         if (adres.indexOf('/api/') !== -1) {{ yukle('/ticker.json?t=' + Date.now()); return; }}
         var iz2 = document.getElementById('ticker-iz');
         if (iz2) iz2.innerHTML = '<span style="color:#94a3b8">Fiyatlar geçici olarak yüklenemedi; kısa süre içinde yeniden denenecek.</span>';
@@ -5289,7 +5270,6 @@ def _sesli_okuma_js():
     return r"""<script>
 (function() {
   if (!('speechSynthesis' in window)) { return; }
-  // Chrome bazi sesleri gec yukler; sayfa acilir acilmaz ses listesini isit.
   var sesleriIsit = function() { try { window.speechSynthesis.getVoices(); } catch (e) {} };
   sesleriIsit();
   if (window.speechSynthesis.onvoiceschanged === null) {
@@ -5464,11 +5444,26 @@ def _sayfa(title, icerik, aktif="raporlar", kok="", aciklama=None, yol=None, ld_
     # dusuyordu (pages.dev -> "Cloudflare"). Google WebSite'i UST DUZEY ve
     # yalnizca ana sayfada istiyor; diger sayfalar gomulu bicimde kalir.
     if not (yol or "").strip("/"):
+        # 2026-12-03: site duzeyi Organization dugumu. Google Organization
+        # kilavuzu: "Bu bilgileri ana sayfaniza veya kurulusunuzu aciklayan tek
+        # bir sayfaya yerlestirmenizi oneririz. Bunlari sitenizin her sayfasina
+        # eklemenize gerek yoktur." Once yalnizca Article icindeki author/
+        # publisher olarak ciplak {name, url} vardi; logo ve aciklama yoktu.
+        # logo 120x120 (kilavuz en az 112x112 istiyor) ve taranabilir.
         ld_json = json.dumps({
             "@context": "https://schema.org",
             "@graph": [
+                {"@type": "Organization", "@id": SITE_URL + "#organization",
+                 "name": SITE_ADI, "url": SITE_URL,
+                 "logo": {"@type": "ImageObject",
+                          "url": SITE_URL + "favicon-120.png",
+                          "width": 120, "height": 120},
+                 "description": "Yapay zekâ destekli günlük BIST 30 piyasa "
+                                "raporları, teknik tarama, makro analiz ve "
+                                "sanal portföy takibi."},
                 {"@type": "WebSite", "@id": SITE_URL + "#website",
-                 "name": SITE_ADI, "url": SITE_URL},
+                 "name": SITE_ADI, "url": SITE_URL,
+                 "publisher": {"@id": SITE_URL + "#organization"}},
                 {"@type": "WebPage", "@id": tam_url + "#webpage", "name": title,
                  "description": aciklama, "url": tam_url, "inLanguage": "tr",
                  "isPartOf": {"@id": SITE_URL + "#website"}},
@@ -5528,7 +5523,7 @@ def _sayfa(title, icerik, aktif="raporlar", kok="", aciklama=None, yol=None, ld_
 
 <main class="wrap">
     <!-- Üst Widget Alanı (Canlı Saat, İstanbul Hava Durumu ve GLM Çeviri) -->
-    <div class="site-widgets">
+    <div class="site-widgets" data-nosnippet>
         <div id="live-clock-weather" style="display: flex; gap: 15px; align-items: center; flex-wrap: wrap;">
             <span id="current-date-time">⏳ Yükleniyor...</span>
             <span id="istanbul-weather">{_hava_pisir()}</span>
@@ -5537,7 +5532,7 @@ def _sayfa(title, icerik, aktif="raporlar", kok="", aciklama=None, yol=None, ld_
     </div>
 
     <!-- Etkileşimli Araçlar (Site İçi Arama ve BIST AI Asistan) -->
-    <div class="interactive-box">
+    <div class="interactive-box" data-nosnippet>
 {_site_arama_kutusu(kok)}
 {_radyo_kutusu(kok)}
     </div>
@@ -5582,9 +5577,6 @@ function temaDegistir() {{
     setInterval(updateClock, 1000);
     updateClock();
 
-    // Hava durumu: Open-Meteo (anahtarsiz, CORS acik). 5 sn zaman asimi + 10 dk
-    // oturum onbellegi. Hata halinde "—" yazilir; 14.11'e kadar burada SAHTE
-    // "Parçalı Bulutlu" yaziyordu, yani veri alinamadiginda sayfa uyduruyordu.
     (function () {{
         var el = document.getElementById('istanbul-weather');
         if (!el) return;
@@ -7374,10 +7366,6 @@ def _teknik_canli_js():
 
   /* ---- gostergeler: bot.py'deki _ema / _wave_trend / regresyon ile birebir ---- */
   function ema(degerler, periyot) {
-    // pandas ewm(span, adjust=False) ile ayni davranis: basta kalan NaN'lar
-    // NaN kalir, ilk gecerli deger EMA'yi baslatir, sonraki NaN'lar onceki
-    // degeri tasir. (Wave Trend'de d[0]=0 oldugu icin ci[0] NaN cikar; NaN
-    // zinciri zehirlemesin diye bu kural sart.)
     var a = 2 / (periyot + 1), out = [], e = NaN, basladi = false;
     for (var i = 0; i < degerler.length; i++) {
       var v = degerler[i];
@@ -7490,8 +7478,6 @@ def _teknik_canli_js():
       var kapanis = kayit.f.slice();
       var h = harita[kod];
       var tv = h ? Number(h.f) : null;
-      // Sunucuyla ayni kural: yerel seride canli fiyat eklenmez; aksi halde
-      // son kapanistan 0.005'ten fazla farkliysa serinin sonuna eklenir.
       if (!kayit.y && tv && isFinite(tv) && Math.abs(tv - kapanis[kapanis.length - 1]) > 0.005) {
         kapanis.push(tv);
       }
@@ -7551,7 +7537,6 @@ def _teknik_canli_js():
       .then(function(r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function(v) { sonZaman = Date.now(); ciz(v); })
       .catch(function() {
-        // JSON yedegi yalnizca site kokunde; goreli kok alt dizinlerde 404 uretiyordu (2026-11-07 denetim)
         if (adres.indexOf('/api/') !== -1) { yukle('/ticker.json?t=' + Date.now()); return; }
         var d = document.getElementById('teknik-canli-durum');
         if (d) d.textContent = 'Canlı fiyat şu anda alınamıyor; son üretim değerleri gösteriliyor.';
@@ -7566,15 +7551,12 @@ def _teknik_canli_js():
         seriler = v;
         seriHata = false;
         seriDeneme = 0;
-        // Seri gunde bir kez (kapanistan sonra) degisir; 10 gunden eskiyse
-        // tarama uzun suredir calismiyor demektir.
         var t = v.guncelleme_iso ? Date.parse(v.guncelleme_iso) : NaN;
         seriBayat = isFinite(t) ? Math.floor((Date.now() - t) / 86400000) : 0;
         if (seriBayat < 10) seriBayat = 0;
         if (sonFiyat) ciz(sonFiyat);
       })
       .catch(function() {
-        // Tek denemeyle birakma: 30 sn, 60 sn, 120 sn ... en fazla 10 dk.
         seriHata = true;
         seriDeneme++;
         setTimeout(seriYukle, Math.min(30000 * Math.pow(2, seriDeneme - 1), 600000));
@@ -7769,7 +7751,6 @@ document.addEventListener('DOMContentLoaded', function() {{
         if (v <= 30) return '#047857';
         return '#94a3b8';
     }});
-    // 30/70 esik cizgileri + bar uclarina RSI degeri yazan mini eklenti
     var esikVeDegerler = {{
         id: 'esikVeDegerler',
         afterDatasetsDraw: function(chart) {{
@@ -9168,7 +9149,9 @@ def hisse_sayfalari_yaz(teknik_satirlar):
     # DİKKAT: bu sayfa hisse/ alt klasorunde — kok="../" olmazsa CSS ve
     # nav linkleri kirilir (stilsiz 'bozuk' sayfa).
     with open(os.path.join("hisse", "index.html"), "w", encoding="utf-8") as f:
-        f.write(_sayfa("BIST 30 Hisseleri", icerik, "hisseler", kok="../", yol="hisse/"))
+        f.write(_sayfa("BIST 30 Hisseleri", icerik, "hisseler", kok="../", yol="hisse/",
+                       aciklama="BIST 30 şirketlerinin tamamı tek listede: güncel fiyat, "
+                                "teknik durum, temel rasyolar, KAP bildirimleri ve son haberler."))
     logger.info("[Hisseler] %d hisse sayfasi uretildi.", len(teknik_satirlar))
 
 
@@ -9378,7 +9361,9 @@ tarih aralığında fiyat dosyasındaki tüm hisselerin (en az 20 üye) eşit a�
 (alpha) sinyal getirisinin evrenden fazlasıdır — sinyal evreni yendiyse pozitiftir. Sinyaller yatırım tavsiyesi değildir.</p>"""
     with open("sinyal-karnesi.html", "w", encoding="utf-8") as f:
         f.write(_sayfa("Sinyal Karnesi — AL Sinyalleri Backtest", icerik, "karne",
-                       yol="sinyal-karnesi.html"))
+                       yol="sinyal-karnesi.html",
+                       aciklama="Sinyal karnesi: geçmiş AL sinyallerinin gerçekleşen getirisi, "
+                                "isabet oranı, profit factor ve evren karşılaştırması — ham veriyle."))
     # Makine-okunur tam kopya: HTML son 15 kaydı gösterir; JSON tüm kayıtları,
     # yöntem sürümünü ve kuralları taşır (ajanlar için; llms.txt'te belgeli).
     _tz_k = zoneinfo.ZoneInfo("Europe/Istanbul")
@@ -9588,8 +9573,6 @@ window.asistanSor = function() {
       var puan = 0;
       terimler.forEach(function(t) {
         puan += kacKez(s.b, t) * 8 + kacKez(s.t, t);
-        // 2026-11-04 (kullanıcı kararı): şirket adı/kodu bir hisse sayfasının
-        // BAŞLIĞINDA geçiyorsa o sayfa en başta çıksın (hızlı kutuyla aynı kural).
         if (kacKez(s.b, t) > 0 && (s.u + '').indexOf('hisse/') === 0) puan += 60;
       });
       return { s: s, puan: puan };
@@ -9635,7 +9618,6 @@ window.asistanSor = function() {
       var kesit = (x.icerik || '').slice(0, 300);
       var vBaslik = vurgula(baslik, terimler);
       var vKesit = vurgula(kesit, terimler);
-      // 2026-11-04: Sayfa > Bölüm bağlam etiketi (embed Faz 6; RPC eskiyse alan yok)
       var bolumSatiri = x.bolum ? '<div style="color:#94a3b8; font-size:12px">' + kac(x.bolum) + '</div>' : '';
       cikti += '<div class="ara-sem" data-kaynak="' + kac(x.kaynak || '') + '" data-sira="' + i + '" style="margin:0 0 16px">' +
         '<div style="color:#0f766e; font-size:12.5px; font-weight:600">%' + yuzde + ' benzerlik' + (rozet ? ' · ' + kac(rozet) : '') + '</div>' +
@@ -9658,9 +9640,6 @@ window.asistanSor = function() {
     });
   };
 
-  // Anonim tıklama günlüğü: hangi arama kaydında hangi sıradaki sonuca
-  // tıklandı (kayit = arama_gunluk.kayit; kimlik verisi YOK). sendBeacon
-  // sayfa terk edilse bile gönderir; hata sessizce yutulur.
   window.araTikBagla = function(kayit) {
     if (!kayit) return;
     document.querySelectorAll('.ara-sem').forEach(function(d) {
@@ -10548,7 +10527,9 @@ def takvim_yaz():
 <h2 class="section-title">Düzenli Veri Rehberi</h2>
 {kartlar}"""
     with open("takvim.html", "w", encoding="utf-8") as f:
-        f.write(_sayfa("Ekonomik Takvim", icerik, "takvim", yol="takvim.html"))
+        f.write(_sayfa("Ekonomik Takvim", icerik, "takvim", yol="takvim.html",
+                       aciklama="Ekonomik takvim: TCMB, TÜİK ve ABD verilerinin açıklanma "
+                                "tarihleri, beklenti ve önceki değerler; BIST 30 için yüksek etkili günler."))
     logger.info("[Takvim] sayfa yazildi (%d rehber ogesi).", len(ogeler))
 
 
@@ -10809,8 +10790,8 @@ def site_arama_json_yaz(rapor_dosyalari):
 
 def sitemap_ve_robots_yaz(rapor_dosyalari):
     """Arama motorlari icin robots.txt ve sitemap.xml uretir.
-    Ana sayfalarin lastmod'u en son bot kosusunun tarihi olur; raporlarin
-    lastmod'u dosyanin son degisiklik zamanindan okunur.
+    Tarihli arsiv sayfalarinin lastmod'u dosya adindaki yayin tarihidir;
+    statik ve hisse sayfalarinda icerik ozeti degismedikce lastmod ilerlemez.
     2026-11-10 (kullanici karari: dil sayfalarini ne siliyorsa o duzeltilecek):
     kok sitemap.xml'in iki yazari var — bu islev (yalniz-TR yazan) ve i18n'in
     kataloglayicisi sitemap_guncelle (tam haritayi yazan). 22-23 Ekim'den
@@ -10821,61 +10802,61 @@ def sitemap_ve_robots_yaz(rapor_dosyalari):
     silen yazarin ciktisi tam haritaya cevrildi — haritayi tam yazmayan
     hicbir yol kalmadi."""
     statik = [
-        ("index.html", "daily"),
-        ("raporlar.html", "daily"),
-        ("derin-analiz.html", "daily"),
-        ("makro-analiz.html", "weekly"),
-        ("teknik-analiz.html", "hourly"),
-        ("borsapy-analiz.html", "hourly"),
-        ("portfoy.html", "daily"),
-        ("haftasonu.html", "weekly"),
-        ("sinyal-karnesi.html", "daily"),
-        ("haberler.html", "hourly"),
-        ("sozluk.html", "weekly"),
-        ("terimler.html", "weekly"),
+        "index.html",
+        "raporlar.html",
+        "derin-analiz.html",
+        "makro-analiz.html",
+        "teknik-analiz.html",
+        "borsapy-analiz.html",
+        "portfoy.html",
+        "haftasonu.html",
+        "sinyal-karnesi.html",
+        "haberler.html",
+        "sozluk.html",
+        "terimler.html",
         # Terim harf-grup sayfalari (bos grup uretilmez; dolu olanlar sitemap'e girer)
-        *[(f"terimler/{_g['slug']}.html", "weekly")
+        *[f"terimler/{_g['slug']}.html"
           for _g in terim_gruplari.gruplar("tr")
           if any(terim_gruplari.terim_grup_slug("tr", v["terim"]) == _g["slug"]
                  for v in _terim_yukle())],
-        ("muhasebe-terimleri.html", "weekly"),
+        "muhasebe-terimleri.html",
         # Muhasebe harf-grup sayfalari (2026-11-04 bolunme; bos grup uretilmez)
-        *[(f"muhasebe-terimleri/{(_h if (_h and _h != '#') else 'diger')}.html", "weekly")
+        *[f"muhasebe-terimleri/{(_h if (_h and _h != '#') else 'diger')}.html"
           for _h in sorted({(v["bolum"] or "#") for v in _ifrs_yukle()})],
-        ("takvim.html", "weekly"),
-        ("temettu.html", "weekly"),
-        ("hisse/", "daily"),
-        ("sirket-haberleri.html", "daily"),
-        ("radyo/index.html", "weekly"),
-        ("gizlilik.html", "monthly"),
+        "takvim.html",
+        "temettu.html",
+        "hisse/",
+        "sirket-haberleri.html",
+        "radyo/index.html",
+        "gizlilik.html",
     ]
-    # ozel oncelikler: belirtilmeyenler 0.8 kalir
-    oncelik = {"index.html": "1.0", "gizlilik.html": "0.3", "radyo/index.html": "0.7"}
     bugun = datetime.now(zoneinfo.ZoneInfo("Europe/Istanbul")).strftime("%Y-%m-%d")
+    durum = sitemap_lastmod.durum_oku()
     url_blokleri = []
-    for yol, frekans in statik:
+    for yol in statik:
+        lm = sitemap_lastmod.lastmod_hesapla(durum, _guzel_url(yol) or "/", yol, bugun)
         url_blokleri.append(
-            f"  <url><loc>{SITE_URL}{_guzel_url(yol)}</loc><lastmod>{bugun}</lastmod>"
-            f"<changefreq>{frekans}</changefreq>"
-            f"<priority>{oncelik.get(yol, '0.8')}</priority></url>"
+            f"  <url><loc>{SITE_URL}{_guzel_url(yol)}</loc><lastmod>{lm}</lastmod></url>"
         )
     for dizin in ("raporlar", "derin-analiz", "makro-analiz"):
         for fn in _html_dosyalari(dizin)[::-1]:
-            try:
-                lm = datetime.fromtimestamp(os.path.getmtime(os.path.join(dizin, fn))).strftime("%Y-%m-%d")
-            except OSError:
-                lm = bugun
+            # Tarihli arsiv: yayin tarihi dosya adindadir ve bir daha degismez.
+            # getmtime() derleme gununu veriyordu (her gun "bugun degisti").
+            lm = sitemap_lastmod.arsiv_tarihi(fn)
+            if not lm:
+                lm = sitemap_lastmod.lastmod_hesapla(durum, f"{dizin}/{_guzel_url(fn)}",
+                                                     os.path.join(dizin, fn), bugun)
             url_blokleri.append(
-                f"  <url><loc>{SITE_URL}{dizin}/{_guzel_url(fn)}</loc><lastmod>{lm}</lastmod>"
-            f"<changefreq>monthly</changefreq><priority>0.6</priority></url>"
+                f"  <url><loc>{SITE_URL}{dizin}/{_guzel_url(fn)}</loc><lastmod>{lm}</lastmod></url>"
         )
     # Hisse detay sayfalari
     try:
         for fn in sorted(os.listdir("hisse")):
             if fn.endswith(".html") and fn != "index.html":
+                lm = sitemap_lastmod.lastmod_hesapla(durum, f"hisse/{_guzel_url(fn)}",
+                                      os.path.join("hisse", fn), bugun)
                 url_blokleri.append(
-                    f"  <url><loc>{SITE_URL}hisse/{_guzel_url(fn)}</loc><lastmod>{bugun}</lastmod>"
-                    f"<changefreq>daily</changefreq><priority>0.6</priority></url>"
+                    f"  <url><loc>{SITE_URL}hisse/{_guzel_url(fn)}</loc><lastmod>{lm}</lastmod></url>"
                 )
     except OSError:
         pass
@@ -10887,11 +10868,12 @@ def sitemap_ve_robots_yaz(rapor_dosyalari):
             for fn in sorted(os.listdir(klasor)):
                 if not fn.endswith(".html"):
                     continue
-                stem = fn[:-5]
-                lm = stem if re.fullmatch(r"\d{4}-\d{2}-\d{2}", stem) else bugun
+                lm = sitemap_lastmod.arsiv_tarihi(fn)
+                if not lm:
+                    lm = sitemap_lastmod.lastmod_hesapla(durum, f"{klasor}/{_guzel_url(fn)}",
+                                                         os.path.join(klasor, fn), bugun)
                 url_blokleri.append(
-                    f"  <url><loc>{SITE_URL}{klasor}/{_guzel_url(fn)}</loc><lastmod>{lm}</lastmod>"
-                    f"<changefreq>monthly</changefreq><priority>0.6</priority></url>"
+                    f"  <url><loc>{SITE_URL}{klasor}/{_guzel_url(fn)}</loc><lastmod>{lm}</lastmod></url>"
                 )
         except OSError:
             pass
@@ -10899,6 +10881,7 @@ def sitemap_ve_robots_yaz(rapor_dosyalari):
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + "\n".join(url_blokleri) + "\n</urlset>\n")
+    sitemap_lastmod.durum_yaz(durum)
     with open("robots.txt", "w", encoding="utf-8") as f:
         # 2026-11-16: kok sitemap tum dilleri hreflang alternatifleriyle
         # tasiyor. Dil basina ayri sitemap dosyalari kokun birebir alt kumesi
@@ -11307,7 +11290,9 @@ if __name__ == "__main__":
     # sirket haberleri dahil); boylece yeni eklenen her sayfa da otomatik
     # kapsama girer. IndexNow istek basina 10.000 URL kabul eder.
     try:
-        sitemap_metni = open("sitemap.xml", encoding="utf-8").read()
+        # 2026-12-03: sitemap.xml bir <sitemapindex> olabilir; ham okuma iki
+        # harita adresini URL sanip IndexNow'a gonderirdi.
+        sitemap_metni = sitemap_lastmod.harita_metni(".")
         tum_url = re.findall(r"<loc>([^<]+)</loc>", sitemap_metni) or \
             INDEXNOW_ANA_SAYFALAR + [f"raporlar/{fn}" for fn in raporlar[:5]]
         indexnow_ping(tum_url)

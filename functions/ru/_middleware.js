@@ -57,6 +57,16 @@ export async function onRequest(context) {
     const yol = /\.html\/$/.test(url.pathname) ? url.pathname.slice(0, -1) : url.pathname;
     const seg = yol.split("/");
     if (seg[1] !== "ru") return context.next();
+    // Legacy duz yapi (2026-12-02, GSC "Bulunamadi (404)"): eski
+    // /ru/raporlar/<tarih>-derin-analiz adresi segment eslemesiyle
+    // /ru/otchety/<tarih>-glubokiy-analiz oluyordu; oyle bir dosya yok ve
+    // hedef 404 veriyordu. Dogru hedef /ru/glubokiy-analiz/<tarih>.
+    const _legacy = yol.match(/^\/ru\/raporlar\/(\d{4}-\d{2}-\d{2})-(derin|makro)-analiz(\.html)?$/);
+    if (_legacy) {
+      const _bolum = _legacy[2] === "derin" ? "glubokiy-analiz" : "makroanaliz";
+      return Response.redirect(
+        new URL(`/ru/${_bolum}/${_legacy[1]}${_legacy[3] || ""}${url.search}`, url.origin).toString(), 301);
+    }
     let degisti = false;
     for (let i = 2; i < seg.length; i++) {
       if (!seg[i]) continue;
