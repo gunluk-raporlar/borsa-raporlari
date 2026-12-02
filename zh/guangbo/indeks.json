@@ -1,6 +1,14 @@
 {
- "guncelleme": "01.12 08:37",
+ "guncelleme": "02.12 07:23",
  "bolumler": [
+  {
+   "id": "2026-12-02-acilis",
+   "tarih": "2026-12-02",
+   "bolum": "acilis",
+   "baslik": "2026-12-02 — Açılış Yayını",
+   "dosya": "radyo/2026-12-02-acilis.mp3",
+   "sure_sn": 496
+  },
   {
    "id": "2026-12-01-acilis",
    "tarih": "2026-12-01",
@@ -152,14 +160,6 @@
    "baslik": "2026-11-17 — Kapanış Yayını",
    "dosya": "radyo/2026-11-17-kapanis.mp3",
    "sure_sn": 606
-  },
-  {
-   "id": "2026-11-16-kapanis",
-   "tarih": "2026-11-16",
-   "bolum": "kapanis",
-   "baslik": "2026-11-16 — Kapanış Yayını",
-   "dosya": "radyo/2026-11-16-kapanis.mp3",
-   "sure_sn": 407
   }
  ]
 }
