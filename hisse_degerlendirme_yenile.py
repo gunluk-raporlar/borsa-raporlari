@@ -178,6 +178,27 @@ def _donem(dosya_tarih):
         return 9999
 
 
+def _metin_veriyle_uyusuyor(metin, kayitlar):
+    """bilanco_degerlendirmesi son dönemin rakamlarını taşıyor mu?
+
+    Tazeleme ölçütü yalnız 'yeni dönem' ve '100 günden eski' idi; aynı dönem
+    için veri revizyonu (düzeltilmiş tablo) metni tetiklemiyordu. 2026-12-03
+    ölçümü: 30 hissenin 9'unda metin kendi tablosuyla çelişiyordu (VAKBN
+    metinde 169,85 mlr, tabloda 178,79 mlr). Rakam tutmuyorsa metin tazelenir.
+    """
+    if not metin or not kayitlar:
+        return True
+    son = kayitlar[-1]
+    for alan in ("satis", "net_kar", "ozsermaye"):
+        try:
+            v = float(son.get(alan) or 0) / 1e9
+        except (TypeError, ValueError):
+            continue
+        if v and _tr_sayi(v) not in metin:
+            return False
+    return True
+
+
 def main():
     ap = argparse.ArgumentParser(description="Hisse değerlendirme metinlerini güncel verilerle yeniler.")
     ap.add_argument("--kodlar", default=None, help="virgülle ayrılmış kod listesi (boşsa 30 hisse)")
@@ -233,7 +254,10 @@ def main():
         yeni_donem = bool(veri.get("bilanco")) and (
             onceki_donemler.get(kod) != (veri.get("bilanco") or [{}])[-1].get("donem")
         )
-        bilanco_metni_yazilsin = yeni_donem or _donem(veri.get("guncelleme")) > BAYATLIK_SIGORTASI_GUN
+        bilanco_metni_yazilsin = (yeni_donem
+                                  or _donem(veri.get("guncelleme")) > BAYATLIK_SIGORTASI_GUN
+                                  or not _metin_veriyle_uyusuyor(veri.get("bilanco_degerlendirmesi"),
+                                                                 veri.get("bilanco") or []))
         if args.kodlar:
             # elle alt küme istendiyse bilanço metni de tazelenir (kullanıcı davranışı)
             bilanco_metni_yazilsin = True

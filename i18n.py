@@ -1836,7 +1836,7 @@ def sitemap_dogrula(kok: Path, diller: list[str]) -> dict:
     # Terim harf-grup TR dosyalari dil kopyasi beklemez: dil sayfalari DIL-YEREL
     # grup adlarindadir ve sitemap'te dil bloklari hub'lardan uretilir.
     _grup_deseni = re.compile(r"^terimler/[a-z0-9-]+\.html$")
-    _muhasebe_grup_deseni = re.compile(r"^muhasebe-terimleri/[a-z0-9-]+\.html$")
+    _muhasebe_grup_deseni = re.compile(r"^muhasebe-terimleri/[A-Za-z0-9-]+\.html$")
     for rel in turkce_sayfalar(kok):
         sy = seo_yol(rel)
         if _grup_deseni.match(rel.as_posix()) or _muhasebe_grup_deseni.match(rel.as_posix()):

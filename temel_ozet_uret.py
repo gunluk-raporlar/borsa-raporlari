@@ -71,6 +71,31 @@ def _yoy(kayitlar, alan):
     return ((yeni / eski - 1) * 100, yeni, eski)
 
 
+def _ttm(kayitlar, alan):
+    """Son 12 ay (TTM) değeri. Gelir tablosu kalemleri yıl başından itibaren
+    KÜMÜLATİF olduğu için son dört dönemi toplamak çift sayım yapar
+    (2026-12-03 bulgusu: VAKBN'de 'aktif devir hızı' 507 mlr TTM ile
+    hesaplanıyordu; doğrusu 248 mlr). TTM = son yıllık (/12) + cari YTD -
+    geçen yıl aynı YTD. Yıllık dönem yoksa None döner (madde yazılmaz)."""
+    if not kayitlar:
+        return None
+    son = kayitlar[-1]
+    try:
+        y, c = str(son.get("donem")).split("/")
+        y, c = int(y), int(c)
+    except (TypeError, ValueError):
+        return None
+    yillik = next((k for k in reversed(kayitlar) if k.get("donem") == f"{y - 1}/12"), None)
+    gecen = next((k for k in kayitlar if k.get("donem") == f"{y - 1}/{c}"), None)
+    if yillik is None or gecen is None:
+        return None
+    try:
+        return (float(yillik.get(alan) or 0) + float(son.get(alan) or 0)
+                - float(gecen.get(alan) or 0))
+    except (TypeError, ValueError):
+        return None
+
+
 def _yorum_cari(x):
     return "güçlü likidite" if x > 2 else "dengeli likidite" if x >= 1 else "kısa vadeli yükümlülük baskısı"
 
@@ -97,6 +122,7 @@ def uret(kod, temel_veri):
     if not kayitlar or not tv:
         return None
     son = kayitlar[-1]
+    banka = d.get("tip") == "banka"
     f = lambda x: f"{x:,.0f}".replace(",", ".") if x is not None else "—"
     y1 = lambda x: f"{x:.1f}".replace(".", ",") if x is not None else "—"
     madde = []
@@ -112,9 +138,10 @@ def uret(kod, temel_veri):
     if satis_son:
         marj = (float(son.get("net_kar") or 0) / satis_son) * 100
         marj_yorum = ("yüksek" if marj > 20 else "normal" if marj >= 5 else "ince" if marj > 0 else "negatif")
-        madde.append(f"Son çeyrek ({son.get('donem')}): satış {f(satis_son)} TL, "
+        gelir_ad = "net faiz geliri" if banka else "satış"
+        madde.append(f"Son çeyrek ({son.get('donem')}): {gelir_ad} {f(satis_son)} TL, "
                      f"net kâr marjı %{y1(marj)} ({marj_yorum}).")
-    for alan, ad in (("satis", "Satış"), ("net_kar", "Net kâr")):
+    for alan, ad in (("satis", "Net faiz geliri" if banka else "Satış"), ("net_kar", "Net kâr")):
         y = _yoy(kayitlar, alan)
         if y is not None:
             madde.append(f"{ad} büyümesi: {_yorum_yoy(*y)}.")
@@ -129,18 +156,33 @@ def uret(kod, temel_veri):
             except (TypeError, ValueError, ZeroDivisionError):
                 pass
 
-    # 2) Verimlilik: aktif devir hizi (TTM satis / toplam varlik)
+    # 2) Verimlilik: sanayi/ticarette aktif devir hızı, bankada net faiz marjı.
+    # Banka bilançosunda 'dönen varlık' ve 'satış' kavramı yoktur; sanayi
+    # şirketi kuralını bankaya uygulamak 'ağır varlık tabanı' gibi yanlış
+    # yorum üretiyordu (2026-12-03 bulgusu).
     try:
         toplam_varlik = float(son.get("toplam_varlik"))
-        ttm_satis = 0.0
-        for k in kayitlar[-4:]:
-            ttm_satis += float(k.get("satis") or 0)
-        if toplam_varlik > 0 and ttm_satis > 0:
-            devir = ttm_satis / toplam_varlik
-            yorum = "verimli varlık kullanımı" if devir > 0.5 else "orta varlık kullanımı" if devir > 0.2 else "ağır varlık tabanı (sermaye yoğun sektör normu olabilir)"
-            madde.append(f"Aktif devir hızı {y1(devir)} (TTM satış / toplam varlık) — {yorum}.")
+        ttm_satis = _ttm(kayitlar, "satis")
+        if toplam_varlik > 0 and ttm_satis:
+            if banka:
+                nim = ttm_satis / toplam_varlik * 100
+                madde.append(f"Net faiz marjı (TTM net faiz geliri / toplam aktif) %{y1(nim)}.")
+            else:
+                devir = ttm_satis / toplam_varlik
+                yorum = "verimli varlık kullanımı" if devir > 0.5 else "orta varlık kullanımı" if devir > 0.2 else "ağır varlık tabanı (sermaye yoğun sektör normu olabilir)"
+                madde.append(f"Aktif devir hızı {y1(devir)} (TTM satış / toplam varlık) — {yorum}.")
     except (TypeError, ValueError):
         pass
+
+    # 2b) Banka kârlılığı: özkaynak kârlılığı (TTM net kâr / özkaynak)
+    if banka:
+        try:
+            ttm_nk = _ttm(kayitlar, "net_kar")
+            oz_f = float(oz)
+            if ttm_nk is not None and oz_f > 0:
+                madde.append(f"Özkaynak kârlılığı (TTM net kâr / özkaynak) %{y1(ttm_nk / oz_f * 100)}.")
+        except (TypeError, ValueError):
+            pass
 
     # 3) Borcluluk yapis
     try:
@@ -170,12 +212,14 @@ def uret(kod, temel_veri):
 
     # 4) Likidite: Is Yatirim donen varlik / kisa borc. TradingView cari oran
     # ayni olcutu tekrarliyordu (25.10 denetim bulgusu: cift 'Cari oran'
-    # satiri); tek kaynak birakildi.
-    try:
-        cari = float(son.get("donen_varlik")) / float(son.get("kisa_borc"))
-        madde.append(f"Cari oran (dönen varlık / kısa borç) {y1(cari)} — {_yorum_cari(cari)}.")
-    except (TypeError, ValueError, ZeroDivisionError):
-        pass
+    # satiri); tek kaynak birakildi. Banka bilançosunda dönen varlık/kısa borç
+    # ayrımı yoktur — madde yalnız sanayi/ticaret şirketlerinde yazılır.
+    if not banka:
+        try:
+            cari = float(son.get("donen_varlik")) / float(son.get("kisa_borc"))
+            madde.append(f"Cari oran (dönen varlık / kısa borç) {y1(cari)} — {_yorum_cari(cari)}.")
+        except (TypeError, ValueError, ZeroDivisionError):
+            pass
 
     # 5) Carpanlar + temettu (TradingView TTM)
     carpanlar = []

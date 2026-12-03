@@ -8027,11 +8027,38 @@ def _bilanco_ozeti(kod):
                         return "&mdash;"
                     v = float(v)
                     if abs(v) >= 1e9:
-                        return f"{_ts1(v / 1e9)}".replace(",", "X").replace(".", ",").replace("X", ".") + " mlr TL"
+                        return f"{_ts1(v / 1e9)} mlr TL"
                     return f"{_ts0(v / 1e6)}".replace(",", ".") + " mln TL"
                 toplam_borc = (b.get("kisa_borc") or 0) + (b.get("uzun_borc") or 0)
-                nk = b.get("net_kar") or 0
                 donem = b.get("donem", "")
+                # Tek kaynak: ayni donem data/hisse-analiz'de (Is Yatirim/KAP,
+                # konsolide) varsa bilanco kalemleri oradan okunur. Bankalarda
+                # data/bilanco solo tabloyu tasiyor; iki kaynak ayni sayfada
+                # farkli 'Toplam Varlik' gosteriyordu (2026-12-03 bulgusu:
+                # VAKBN 6.235,1 vs 6.395,3 mlr TL).
+                banka = False
+                try:
+                    h = json.load(open(os.path.join("data", "hisse-analiz", kod + ".json"), encoding="utf-8"))
+                    banka = h.get("tip") == "banka"
+                    esles = next((x for x in (h.get("bilanco") or []) if x.get("donem") == donem), None)
+                    if esles:
+                        for alan in ("toplam_varlik", "ozsermaye", "net_kar", "satis"):
+                            if esles.get(alan):
+                                b[alan] = esles[alan]
+                except Exception:
+                    pass
+                nk = b.get("net_kar") or 0
+                if banka:
+                    # Banka bilançosunda dönen varlık / kısa borç / finansal borç
+                    # ayrımı yoktur; sanayi şirketi satırları basılmaz.
+                    return f"""
+<div style="margin:10px 0 0; padding-top:8px; border-top:1px solid var(--line)">
+<div style="color:var(--muted); font-size:12px; margin-bottom:2px">Bilanço &mdash; {donem} dönemi ({tarih} verisi)</div>
+<table style="font-size:12.5px">
+<tr><td>Toplam Aktifler</td><td><strong>{_mlr(b.get('toplam_varlik'))}</strong></td><td>Özkaynaklar</td><td><strong>{_mlr(b.get('ozsermaye'))}</strong></td></tr>
+<tr><td>Net Faiz Geliri</td><td>{_mlr(b.get('satis'))}</td><td>Net Dönem Kârı</td><td class='{_renk(nk)}'><strong>{_mlr(nk or None)}</strong></td></tr>
+</table>
+</div>"""
                 return f"""
 <div style="margin:10px 0 0; padding-top:8px; border-top:1px solid var(--line)">
 <div style="color:var(--muted); font-size:12px; margin-bottom:2px">Bilanço &mdash; {donem} dönemi ({tarih} verisi)</div>
@@ -10469,7 +10496,7 @@ def _ajanda_html(olaylar, limit=None, kok=""):
         if v in (None, "", 0):
             return "&mdash;"
         try:
-            return f"{_ts(float(v))}".replace(",", "X").replace(".", ",").replace("X", ".")
+            return _ts(float(v))
         except (TypeError, ValueError):
             return str(v)
 
