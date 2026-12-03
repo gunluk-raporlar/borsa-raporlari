@@ -154,8 +154,6 @@
     var harita = { 'ı': 'i', 'İ': 'i', 'I': 'i', 'ğ': 'g', 'Ğ': 'g', 'ü': 'u', 'Ü': 'u',
                    'ş': 's', 'Ş': 's', 'ö': 'o', 'Ö': 'o', 'ç': 'c', 'Ç': 'c',
                    'â': 'a', 'î': 'i', 'û': 'u', 'â': 'a' };
-    // toLowerCase, 'İ' harfini 'i' + U+0307 (birlesik nokta) YAPAR ve uzunluk
-    // degisir; nokta temizlenmezse 'is yatirim' aramasi 'İş'i bulamaz (15.10 bulgusu).
     s = String(s).toLowerCase().replace(/\u0307/g, '');
     return s.replace(/[ıİIğĞüÜşŞöÖçÇâîû]/g, function(h) { return harita[h] || h; });
   }
@@ -194,9 +192,6 @@
         .slice(0, 6);
 
       var html = '';
-      // Puter tabanli AI asistani 2026-09-21'de kaldirildi; sonuclardaki olu
-      // "BIST AI asistanina sor" baglantisi da 15.10'da cikarildi (kullanicinin
-      // yapay zeka kutusu karari sonrasi — baglanti hicbir islem yapmiyordu).
       if (!sonuc.length) {
         html += '<div style="color:#64748b;font-size:13px">Site içinde sonuç bulunamadı. Farklı bir terim veya hisse kodu deneyin.</div>';
       } else {
@@ -261,7 +256,7 @@
 <h1>Daily Market Report</h1>
 <div class="meta"><span class="badge">29 October 2026, Thursday</span><span class="badge">Writing Time: 07:53 (TSİ)</span><span>BIST 30 • AI-powered daily analysis</span>
 <button type="button" class="ses-btn" id="sesli-okuma-btn" onclick="sesliOkuToggle(this,'rapor-govde')" aria-label="Read report aloud">🔊 Read Aloud</button>
-<span class="paylas-kutu" style="display:inline-flex; gap:5px; align-items:center; margin-left:2px"><a class="paylas" href="https://twitter.com/intent/tweet?text=G%C3%BCnl%C3%BCk+Piyasa+Raporu+%E2%80%94+29+Ekim+2026%2C+Per%C5%9Fembe&url=https%3A%2F%2Fborsa-raporlari.pages.dev%2Fraporlar%2F2026-10-29" target="_blank" rel="noopener" title="Share on X">𝕏</a><a class="paylas" href="https://t.me/share/url?url=https%3A%2F%2Fborsa-raporlari.pages.dev%2Fraporlar%2F2026-10-29&text=G%C3%BCnl%C3%BCk+Piyasa+Raporu+%E2%80%94+29+Ekim+2026%2C+Per%C5%9Fembe" target="_blank" rel="noopener" title="Share on Telegram">✈</a><a class="paylas" href="https://wa.me/?text=G%C3%BCnl%C3%BCk+Piyasa+Raporu+%E2%80%94+29+Ekim+2026%2C+Per%C5%9Fembe%20https%3A%2F%2Fborsa-raporlari.pages.dev%2Fraporlar%2F2026-10-29" target="_blank" rel="noopener" title="Share on WhatsApp">💬</a><a class="paylas" href="javascript:void(0)" title="Copy link" onclick="if(navigator.clipboard){navigator.clipboard.writeText('https://borsa-raporlari.pages.dev/en/reports/2026-10-29');this.textContent='✓';}">🔗</a></span></div>
+<span class="paylas-kutu" style="display:inline-flex; gap:5px; align-items:center; margin-left:2px"><a class="paylas" href="https://twitter.com/intent/tweet?text=G%C3%BCnl%C3%BCk+Piyasa+Raporu+%E2%80%94+29+Ekim+2026%2C+Per%C5%9Fembe&url=https%3A%2F%2Fborsa-raporlari.pages.dev%2Fen%2Freports%2F2026-10-29" target="_blank" rel="noopener" title="Share on X">𝕏</a><a class="paylas" href="https://t.me/share/url?url=https%3A%2F%2Fborsa-raporlari.pages.dev%2Fen%2Freports%2F2026-10-29&text=G%C3%BCnl%C3%BCk+Piyasa+Raporu+%E2%80%94+29+Ekim+2026%2C+Per%C5%9Fembe" target="_blank" rel="noopener" title="Share on Telegram">✈</a><a class="paylas" href="https://wa.me/?text=G%C3%BCnl%C3%BCk+Piyasa+Raporu+%E2%80%94+29+Ekim+2026%2C+Per%C5%9Fembe%20https%3A%2F%2Fborsa-raporlari.pages.dev%2Fen%2Freports%2F2026-10-29" target="_blank" rel="noopener" title="Share on WhatsApp">💬</a><a class="paylas" href="javascript:void(0)" title="Copy link" onclick="if(navigator.clipboard){navigator.clipboard.writeText('https://borsa-raporlari.pages.dev/en/reports/2026-10-29');this.textContent='✓';}">🔗</a></span></div>
 </div>
 
 <div class="card" style="margin:0 0 18px; padding:14px 18px">
@@ -463,7 +458,6 @@
 <script>
 (function() {
   if (!('speechSynthesis' in window)) { return; }
-  // Chrome bazi sesleri gec yukler; sayfa acilir acilmaz ses listesini isit.
   var sesleriIsit = function() { try { window.speechSynthesis.getVoices(); } catch (e) {} };
   sesleriIsit();
   if (window.speechSynthesis.onvoiceschanged === null) {

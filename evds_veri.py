@@ -81,7 +81,7 @@ MACRO_HEDEFLERI = (
      "grup": r"reel efektif|real effective|reer",
      "seri": r"reel efektif|real effective|reer",
      "tercih": r"^t[u]fe bazl", "disi": r"^yi[- ]?ufe|nominal"},
-    # 2026-11-04 (kullanıcı kararı: TR'de birincil kaynak TÜİK/TCMB resmi
+    # 2026-11-04 (TR'de birincil kaynak TÜİK/TCMB resmi
     # kanallar, TradingView yedek): TÜFE genel endeksi (TÜİK verisi, TCMB
     # EVDS hattı) formulas=3 ile yıllık % değişim döndürür. Kod + formül
     # ikili kanıtla doğrulandı: borsapy README örneğinde TP.FG.J0+yoy_pct

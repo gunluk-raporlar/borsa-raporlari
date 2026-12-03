@@ -67,7 +67,6 @@
       .then(function(r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(ciz)
       .catch(function() {
-        // JSON yedeği yalnızca site kökünde; göreli kok alt dizinlerde 404 üretiyordu (2026-11-07 denetim)
         if (adres.indexOf('/api/') !== -1) { yukle('/ticker.json?t=' + Date.now()); return; }
         var iz2 = document.getElementById('ticker-iz');
         if (iz2) iz2.innerHTML = '<span style="color:#94a3b8">Цены временно недоступны; повторная попытка будет выполнена в ближайшее время.</span>';
@@ -108,7 +107,6 @@
       .then(function(r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(ciz)
       .catch(function() {
-        // JSON yedeği yalnızca site kökünde; göreli kok alt dizinlerde 404 üretiyordu (2026-11-07 denetim)
         if (adres.indexOf('/api/') !== -1) { yukle('/piyasa-serit.json?t=' + Date.now()); return; }
         if (iz) iz.innerHTML = '<span style="color:#94a3b8">Рыночные данные временно недоступны; повторная попытка будет выполнена в ближайшее время.</span>';
       });
@@ -155,8 +153,6 @@
     var harita = { 'ı': 'i', 'İ': 'i', 'I': 'i', 'ğ': 'g', 'Ğ': 'g', 'ü': 'u', 'Ü': 'u',
                    'ş': 's', 'Ş': 's', 'ö': 'o', 'Ö': 'o', 'ç': 'c', 'Ç': 'c',
                    'â': 'a', 'î': 'i', 'û': 'u', 'â': 'a' };
-    // toLowerCase, 'İ' harfini 'i' + U+0307 (birlesik nokta) YAPAR ve uzunluk
-    // degisir; nokta temizlenmezse 'is yatirim' aramasi 'İş'i bulamaz (15.10 bulgusu).
     s = String(s).toLowerCase().replace(/\u0307/g, '');
     return s.replace(/[ıİIğĞüÜşŞöÖçÇâîû]/g, function(h) { return harita[h] || h; });
   }
@@ -178,10 +174,6 @@
   function kac(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 
   function vurgula(metin, terimler) {
-    // Eslesen terimleri <mark> ile isaretler. Eslesme normalize kopyada bulunur,
-    // ayni indeksler orijinal dizgede dilimlenir; normalize Turkce haritasi
-    // uzunluk koruyucu oldugundan indeksler gecerlidir, degilse null doner
-    // (cagiran kac()'le kacilmis duz metne duser).
     var h = normalize(metin);
     if (h.length !== metin.length) return null;
     var aralik = [];
@@ -210,9 +202,6 @@
   function kacHtml(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 
   function soruMu(q) {
-    // Dogal dilde soru gorunumunde ise asistani otomatik devreye al (2026-11-01
-    // kullanici: "site ici arama kutusuna yapmistim sanmistim" — asistan arama
-    // kutusundan ulasilabilir olmali). normalize sonrasi ASCII desenler.
     if (/\?\s*$/.test(q)) return true;
     return /nasil|nedir|neden|ne kadar|kac|ne zaman|yukseldi|dustu|oneri|tavsiye|hangi|kartir|kimdir/i.test(normalize(q));
   }
@@ -252,9 +241,6 @@
     if (!q) { panel.style.display = 'none'; return; }
     panel.style.display = 'block';
     panel.innerHTML = '<span style="color:#94a3b8;font-size:13px">Aranıyor...</span>';
-    // Akıllı (anlam) arama: /api/ara pgvector vekiline paralel istek (2026-11-02).
-    // Yanıt gelirse sonuç listesinin üstüne "ANLAM ARAMASI" bloğu yerleşir;
-    // gelmezse kutu sessizce kalkar — kelime araması tek başına da çalışır.
     var akilliKutu = '<div id="akilli-blok" style="margin:0 0 10px;padding:8px 9px;background:rgba(15,118,110,0.07);border:1px solid var(--line);border-radius:8px"><span style="color:#94a3b8;font-size:12px">🧠 Anlam araması yapılıyor&hellip;</span></div>';
     var akilliIcerik = null, akilliBitti = false, yerelSon = null;
     function ciz() {
@@ -292,9 +278,6 @@
         var puan = 0;
         terimler.forEach(function(t) {
           puan += kacKez(s.b, t) * 8 + kacKez(s.t, t);
-          // 2026-11-04 (kullanıcı kararı): şirket adı/kodu bir hisse sayfasının
-          // BAŞLIĞINDA geçiyorsa o sayfa en başta çıksın — rapor metinlerindeki
-          // çok sayıda geçiş (×1) tek başlık eşleşmesini geçebiliyordu.
           if (kacKez(s.b, t) > 0 && (s.u + '').indexOf('hisse/') === 0) puan += 60;
         });
         return { s: s, puan: puan };
@@ -303,13 +286,8 @@
         .slice(0, 6);
 
       var html = '';
-      // Puter tabanli AI asistani 2026-09-21'de kaldirildi; sonuclardaki olu
-      // "BIST AI asistanina sor" baglantisi da 15.10'da cikarildi (kullanicinin
-      // yapay zeka kutusu karari sonrasi — baglanti hicbir islem yapmiyordu).
       if (!sonuc.length) {
         html += '<div style="color:#64748b;font-size:13px">Site içinde sonuç bulunamadı. Farklı bir terim veya hisse kodu deneyin.</div>';
-        // Dogal dilde sorular dizinde sonuc vermez; kullaniciyi asistana yonlendir
-        // (2026-11-01 kullanicinin "boyle mi?" ekranindaki gurultu vakasi).
         html += '<div style="margin-top:6px; font-size:13px"><a href="' + KOK + 'ara?q=' + encodeURIComponent(q) + '">🤖 Bu soruyu asistana sor &rarr;</a></div>';
       } else {
         sonuc.forEach(function(x) {
@@ -378,7 +356,7 @@
 <h1>Макроэкономическая оценка</h1>
 <div class="meta hero-meta"><span class="badge">2 декабря 2026, среда</span><span class="badge">Время публикации: 03:21 (TSİ)</span><span>Макроэкономическая ситуация в Турции и в мире • Глубокий анализ с поддержкой искусственного интеллекта</span>
 <button type="button" class="ses-btn" id="sesli-okuma-btn" onclick="sesliOkuToggle(this,'rapor-govde')" aria-label="Прослушать отчет">🔊 Озвучить</button>
-<span class="paylas-kutu" style="display:inline-flex; gap:5px; align-items:center; margin-left:2px"><a class="paylas" href="https://twitter.com/intent/tweet?text=Makroekonomik+De%C4%9Ferlendirme+%E2%80%94+2+Aral%C4%B1k+2026%2C+%C3%87ar%C5%9Famba&url=https%3A%2F%2Fborsa-raporlari.pages.dev%2Fmakro-analiz%2F2026-12-02" target="_blank" rel="noopener" title="Поделиться в X">𝕏</a><a class="paylas" href="https://t.me/share/url?url=https%3A%2F%2Fborsa-raporlari.pages.dev%2Fmakro-analiz%2F2026-12-02&text=Makroekonomik+De%C4%9Ferlendirme+%E2%80%94+2+Aral%C4%B1k+2026%2C+%C3%87ar%C5%9Famba" target="_blank" rel="noopener" title="Поделиться в Telegram">✈</a><a class="paylas" href="https://wa.me/?text=Makroekonomik+De%C4%9Ferlendirme+%E2%80%94+2+Aral%C4%B1k+2026%2C+%C3%87ar%C5%9Famba%20https%3A%2F%2Fborsa-raporlari.pages.dev%2Fmakro-analiz%2F2026-12-02" target="_blank" rel="noopener" title="Поделиться в WhatsApp">💬</a><a class="paylas" href="javascript:void(0)" title="Копировать ссылку" onclick="if(navigator.clipboard){navigator.clipboard.writeText('https://borsa-raporlari.pages.dev/ru/makroanaliz/2026-12-02');this.textContent='✓';}">🔗</a><span style="color:var(--muted)">|</span><a class="paylas" href="https://borsa-raporlari.pages.dev/ru/makroanaliz/2026-12-02.md" target="_blank" rel="noopener" aria-label="Открыть версию Markdown" title="LLM/агенты для Markdown версии">MD</a></span></div>
+<span class="paylas-kutu" style="display:inline-flex; gap:5px; align-items:center; margin-left:2px"><a class="paylas" href="https://twitter.com/intent/tweet?text=Makroekonomik+De%C4%9Ferlendirme+%E2%80%94+2+Aral%C4%B1k+2026%2C+%C3%87ar%C5%9Famba&url=https%3A%2F%2Fborsa-raporlari.pages.dev%2Fru%2Fmakroanaliz%2F2026-12-02" target="_blank" rel="noopener" title="Поделиться в X">𝕏</a><a class="paylas" href="https://t.me/share/url?url=https%3A%2F%2Fborsa-raporlari.pages.dev%2Fru%2Fmakroanaliz%2F2026-12-02&text=Makroekonomik+De%C4%9Ferlendirme+%E2%80%94+2+Aral%C4%B1k+2026%2C+%C3%87ar%C5%9Famba" target="_blank" rel="noopener" title="Поделиться в Telegram">✈</a><a class="paylas" href="https://wa.me/?text=Makroekonomik+De%C4%9Ferlendirme+%E2%80%94+2+Aral%C4%B1k+2026%2C+%C3%87ar%C5%9Famba%20https%3A%2F%2Fborsa-raporlari.pages.dev%2Fru%2Fmakroanaliz%2F2026-12-02" target="_blank" rel="noopener" title="Поделиться в WhatsApp">💬</a><a class="paylas" href="javascript:void(0)" title="Копировать ссылку" onclick="if(navigator.clipboard){navigator.clipboard.writeText('https://borsa-raporlari.pages.dev/ru/makroanaliz/2026-12-02');this.textContent='✓';}">🔗</a><span style="color:var(--muted)">|</span><a class="paylas" href="https://borsa-raporlari.pages.dev/ru/makroanaliz/2026-12-02.md" target="_blank" rel="noopener" aria-label="Открыть версию Markdown" title="LLM/агенты для Markdown версии">MD</a></span></div>
 </div>
 
 <div class="card sepet-grafik" style="margin:0 0 18px; padding:14px 18px">
@@ -471,7 +449,6 @@
 <script>
 (function() {
   if (!('speechSynthesis' in window)) { return; }
-  // Chrome bazi sesleri gec yukler; sayfa acilir acilmaz ses listesini isit.
   var sesleriIsit = function() { try { window.speechSynthesis.getVoices(); } catch (e) {} };
   sesleriIsit();
   if (window.speechSynthesis.onvoiceschanged === null) {
@@ -539,9 +516,6 @@ function temaDegistir() {
     setInterval(updateClock, 1000);
     updateClock();
 
-    // Hava durumu: Open-Meteo (anahtarsiz, CORS acik). 5 sn zaman asimi + 10 dk
-    // oturum onbellegi. Hata halinde "—" yazilir; 14.11'e kadar burada SAHTE
-    // "Parçalı Bulutlu" yaziyordu, yani veri alinamadiginda sayfa uyduruyordu.
     (function () {
         var el = document.getElementById('istanbul-weather');
         if (!el) return;
@@ -580,8 +554,6 @@ function temaDegistir() {
   var isaretli = null, bekleyen = null, planlandi = false;
   var onbellek = new WeakMap();
 
-  /* En yakin yatay kaydirilabilir ust oge. Sonuc WeakMap'te tutulur: fare bir
-     tablonun uzerinde gezerken her karede yeniden yerlesim olcumu yapilmasin. */
   function kaydirilabilir(el) {
     var yol = [], bulunan = null;
     while (el && el.nodeType === 1 && el !== document.body && el !== document.documentElement) {
@@ -597,8 +569,6 @@ function temaDegistir() {
     return bulunan;
   }
 
-  /* Imlec ipucu: fare kaydirilabilir bir alana girdiginde grab imleci.
-     Kare basina en fazla bir tarama yapilir. */
   function imlec(e) {
     bekleyen = e.target;
     if (planlandi) return;
@@ -653,7 +623,6 @@ function temaDegistir() {
   document.addEventListener('pointerup', bitir);
   document.addEventListener('pointercancel', bitir);
 
-  /* Surukleme sonrasi baglanti tiklamasi sayilmasin. */
   document.addEventListener('click', function (e) {
     if (!yut) return;
     yut = false;
@@ -661,14 +630,12 @@ function temaDegistir() {
     e.stopPropagation();
   }, true);
 
-  /* Baglantinin native suruklenmesi (hayalet gorsel) tut-sur'u bozmasin. */
   document.addEventListener('dragstart', function (e) {
     if (k) e.preventDefault();
   });
 
   document.addEventListener('pointerover', imlec);
 
-  /* Yerlesim degisince olcum onbellegi gecersiz. */
   function tazele() { onbellek = new WeakMap(); }
   window.addEventListener('resize', tazele);
   window.addEventListener('load', tazele);
@@ -688,7 +655,6 @@ function temaDegistir() {
     if (!iz) return null;
     kilit++;   // kendi DOM yazimlarimiz gozcuya yakalanmasin
     try {
-      // Onceki cogaltmalarimizi at; periyot her zaman sunucudan gelen icerik olsun.
       var ekler = iz.querySelectorAll('.ticker-ek');
       for (var i = 0; i < ekler.length; i++) ekler[i].parentNode.removeChild(ekler[i]);
       var tek = iz.innerHTML;
@@ -746,8 +712,6 @@ function temaDegistir() {
     requestAnimationFrame(adim);
   }
 
-  // Guvenlik agi: konum her karede yazildigi icin normalde tetiklenmez. Yine de
-  // serit bandi kapatmiyorsa (tarayici kaymasi) yeniden kurulur.
   var sonKur = 0;
   function denetle() {
     for (var i = 0; i < kayitlar.length; i++) {
@@ -771,8 +735,6 @@ function temaDegistir() {
   window.addEventListener('orientationchange', yeniden);
   window.addEventListener('load', yeniden);
 
-  // Serit icerigi fetch ile sonradan yenileniyor (5 dk). Icerik degisince
-  // periyot yeniden olculmeli.
   if (window.MutationObserver) {
     var gozcu = new window.MutationObserver(function () {
       if (kilit) return;

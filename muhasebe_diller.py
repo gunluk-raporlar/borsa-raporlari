@@ -81,7 +81,7 @@ DIL_CFG = {
                    "user is responsible for any decisions that may arise from the content.<br>"
                    "Data sources: İş Yatırım, RSS news feeds &bull; Analysis: artificial "
                    "intelligence (multi-agent system)<br>"
-                   "<a href=\"https://borsa-raporlari.pages.dev/gizlilik.html\" style=\"color:inherit\">Privacy &amp; Data "
+                   "<a href=\"https://borsa-raporlari.pages.dev/gizlilik\" style=\"color:inherit\">Privacy &amp; Data "
                    "Protection</a>"),
         "lower": "en",
     },
@@ -110,7 +110,7 @@ DIL_CFG = {
                    "entstehen könnte, liegt beim Nutzer.<br>Datenquellen: İş Yatırım, "
                    "RSS-Nachrichtenströme &bull; Analyse: künstliche Intelligenz "
                    "(Multi-Agenten-System)<br>"
-                   "<a href=\"https://borsa-raporlari.pages.dev/gizlilik.html\" style=\"color:inherit\">Datenschutz</a>"),
+                   "<a href=\"https://borsa-raporlari.pages.dev/gizlilik\" style=\"color:inherit\">Datenschutz</a>"),
         "lower": "de",
     },
     "ru": {
@@ -138,7 +138,7 @@ DIL_CFG = {
                    "содержания, лежит на пользователе.<br>Источники данных: İş Yatırım, "
                    "RSS-ленты новостей &bull; Анализ: искусственный интеллект (мультиагентная "
                    "система)<br>"
-                   "<a href=\"https://borsa-raporlari.pages.dev/gizlilik.html\" style=\"color:inherit\">Конфиденциальность</a>"),
+                   "<a href=\"https://borsa-raporlari.pages.dev/gizlilik\" style=\"color:inherit\">Конфиденциальность</a>"),
         "lower": "ru",
     },
     "zh": {
@@ -158,7 +158,7 @@ DIL_CFG = {
         "footer": ("此处所含的信息、评论和建议仅供参考；不属于投资顾问服务，不构成投资建议。无法保证数据的准确性，"
                    "因内容而产生的任何决定，责任均由用户自行承担。<br>数据来源：İş Yatırım、RSS 新闻源 "
                    "&bull; 分析：人工智能（多智能体系统）<br>"
-                   "<a href=\"https://borsa-raporlari.pages.dev/gizlilik.html\" style=\"color:inherit\">隐私与数据保护</a>"),
+                   "<a href=\"https://borsa-raporlari.pages.dev/gizlilik\" style=\"color:inherit\">隐私与数据保护</a>"),
         "lower": "zh",
     },
 }

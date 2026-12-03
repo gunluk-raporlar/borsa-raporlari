@@ -44,7 +44,7 @@ from typing import Any, Dict, TypedDict
 
 import requests
 
-# Kota denetimi (kullanıcı kararı 2026-11-05): yargıç öncesi Workers AI
+# Kota denetimi (2026-11-05): yargıç öncesi Workers AI
 # günlük neuron tüketimini oku; eşik aşılırsa puanlamayı atla. Paylaşılan
 # yardımcı pipeline/cf_kota.py'de; dongu eval/ içinden çalıştığı için repo
 # kökü sys.path'e eklenir. Modül bulunamazsa denetim sessizce devre dışı.
@@ -359,7 +359,7 @@ GERIYE_KAYIT_SINIRI = 25   # koşu başına işlenen en fazla arama kaydı
 def geriye_etiketle(durum):
     """arama_gunluk'taki gerçek aramaları 70B yargıçla geriye dönük etiketler.
 
-    Fine-tune veri hattının hızlandırıcısı (kullanıcı kararı 2026-11-03):
+    Fine-tune veri hattının hızlandırıcısı (2026-11-03):
     tohum sorgular yetmeyince sitenin gerçek kullanımından eğitim örneği
     üretilir. Her arama kaydı bir kez işlenir (data/eval/geriye_durum.json);
     parça metinleri arama_gunluk'ta bulunmadığından belgeler tablosundan id
@@ -495,7 +495,7 @@ def yaz(durum):
     with open(os.path.join(DATA_KOK, "latest.json"), "w", encoding="utf-8") as fh:
         json.dump(kayit, fh, ensure_ascii=False, indent=1)
 
-    # Fine-tune hammaddesi: parça-bazlı yargıç etiketleri (kullanıcı kararı
+    # Fine-tune hammaddesi: parça-bazlı yargıç etiketleri (
     # 2026-11-03: (sorgu, parça, puan) üçlüleri etiketler.jsonl'de biriktirilir;
     # terim+sayaç gibi kimlik verisi YOK — yalnız model etiketi ve içerik).
     etiket_yol = os.path.join(DATA_KOK, "etiketler.jsonl")

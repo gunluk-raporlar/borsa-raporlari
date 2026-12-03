@@ -7,7 +7,7 @@
  *    sinyalini (s alani: AL/SAT/NÖTR/GÜÇLÜ AL/GÜÇLÜ SAT) hero rozetine yansitir;
  *    dil sayfalarinda rozet sayfanin dilinde guncellenir (ROZET tablosu,
  *    i18n SOZLUK girdileriyle ayni).
- * 3) GUNLUK TEKNIK INCELEME (v3, kullanici karari: "baslik 'Günlük Teknik
+ * 3) GUNLUK TEKNIK INCELEME (v3, "baslik 'Günlük Teknik
  *    <KOD> – <Şirket> İncelemesi', yaninda tarih-saat, piyasa acilmadan
  *    uretilsin ~09:00"): /seri/<KOD>.json (bot'un gunluk 08:30 koşusunun
  *    yazdigi kapanis serisi — BIST 10:00'de acilir) hesaplanir; SMA20/SMA50,

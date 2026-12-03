@@ -154,8 +154,6 @@
     var harita = { 'ı': 'i', 'İ': 'i', 'I': 'i', 'ğ': 'g', 'Ğ': 'g', 'ü': 'u', 'Ü': 'u',
                    'ş': 's', 'Ş': 's', 'ö': 'o', 'Ö': 'o', 'ç': 'c', 'Ç': 'c',
                    'â': 'a', 'î': 'i', 'û': 'u', 'â': 'a' };
-    // toLowerCase, 'İ' harfini 'i' + U+0307 (birlesik nokta) YAPAR ve uzunluk
-    // degisir; nokta temizlenmezse 'is yatirim' aramasi 'İş'i bulamaz (15.10 bulgusu).
     s = String(s).toLowerCase().replace(/\u0307/g, '');
     return s.replace(/[ıİIğĞüÜşŞöÖçÇâîû]/g, function(h) { return harita[h] || h; });
   }
@@ -177,10 +175,6 @@
   function kac(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 
   function vurgula(metin, terimler) {
-    // Eslesen terimleri <mark> ile isaretler. Eslesme normalize kopyada bulunur,
-    // ayni indeksler orijinal dizgede dilimlenir; normalize Turkce haritasi
-    // uzunluk koruyucu oldugundan indeksler gecerlidir, degilse null doner
-    // (cagiran kac()'le kacilmis duz metne duser).
     var h = normalize(metin);
     if (h.length !== metin.length) return null;
     var aralik = [];
@@ -209,9 +203,6 @@
   function kacHtml(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 
   function soruMu(q) {
-    // Dogal dilde soru gorunumunde ise asistani otomatik devreye al (2026-11-01
-    // kullanici: "site ici arama kutusuna yapmistim sanmistim" — asistan arama
-    // kutusundan ulasilabilir olmali). normalize sonrasi ASCII desenler.
     if (/\?\s*$/.test(q)) return true;
     return /nasil|nedir|neden|ne kadar|kac|ne zaman|yukseldi|dustu|oneri|tavsiye|hangi|kartir|kimdir/i.test(normalize(q));
   }
@@ -264,13 +255,8 @@
         .slice(0, 6);
 
       var html = '';
-      // Puter tabanli AI asistani 2026-09-21'de kaldirildi; sonuclardaki olu
-      // "BIST AI asistanina sor" baglantisi da 15.10'da cikarildi (kullanicinin
-      // yapay zeka kutusu karari sonrasi — baglanti hicbir islem yapmiyordu).
       if (!sonuc.length) {
         html += '<div style="color:#64748b;font-size:13px">Site içinde sonuç bulunamadı. Farklı bir terim veya hisse kodu deneyin.</div>';
-        // Dogal dilde sorular dizinde sonuc vermez; kullaniciyi asistana yonlendir
-        // (2026-11-01 kullanicinin "boyle mi?" ekranindaki gurultu vakasi).
         html += '<div style="margin-top:6px; font-size:13px"><a href="' + KOK + 'ara?q=' + encodeURIComponent(q) + '">🤖 Bu soruyu asistana sor &rarr;</a></div>';
       } else {
         sonuc.forEach(function(x) {
@@ -338,7 +324,7 @@
 <h1>Macroeconomic Evaluation</h1>
 <div class="meta"><span class="badge">November 2, 2026, Monday</span><span class="badge">Writing time: 04:21 (TSİ)</span><span>Turkey and global macro outlook • AI-supported in-depth analysis</span>
 <button type="button" class="ses-btn" id="sesli-okuma-btn" onclick="sesliOkuToggle(this,'rapor-govde')" aria-label="Read report aloud">🔊 Read Aloud</button>
-<span class="paylas-kutu" style="display:inline-flex; gap:5px; align-items:center; margin-left:2px"><a class="paylas" href="https://twitter.com/intent/tweet?text=Makroekonomik+De%C4%9Ferlendirme+%E2%80%94+2+Kas%C4%B1m+2026%2C+Pazartesi&url=https%3A%2F%2Fborsa-raporlari.pages.dev%2Fmakro-analiz%2F2026-11-02" target="_blank" rel="noopener" title="Share on X">𝕏</a><a class="paylas" href="https://t.me/share/url?url=https%3A%2F%2Fborsa-raporlari.pages.dev%2Fmakro-analiz%2F2026-11-02&text=Makroekonomik+De%C4%9Ferlendirme+%E2%80%94+2+Kas%C4%B1m+2026%2C+Pazartesi" target="_blank" rel="noopener" title="Share on Telegram">✈</a><a class="paylas" href="https://wa.me/?text=Makroekonomik+De%C4%9Ferlendirme+%E2%80%94+2+Kas%C4%B1m+2026%2C+Pazartesi%20https%3A%2F%2Fborsa-raporlari.pages.dev%2Fmakro-analiz%2F2026-11-02" target="_blank" rel="noopener" title="Share on WhatsApp">💬</a><a class="paylas" href="javascript:void(0)" title="Copy link" onclick="if(navigator.clipboard){navigator.clipboard.writeText('https://borsa-raporlari.pages.dev/en/macro-analysis/2026-11-02');this.textContent='✓';}">🔗</a></span></div>
+<span class="paylas-kutu" style="display:inline-flex; gap:5px; align-items:center; margin-left:2px"><a class="paylas" href="https://twitter.com/intent/tweet?text=Makroekonomik+De%C4%9Ferlendirme+%E2%80%94+2+Kas%C4%B1m+2026%2C+Pazartesi&url=https%3A%2F%2Fborsa-raporlari.pages.dev%2Fen%2Fmacro-analysis%2F2026-11-02" target="_blank" rel="noopener" title="Share on X">𝕏</a><a class="paylas" href="https://t.me/share/url?url=https%3A%2F%2Fborsa-raporlari.pages.dev%2Fen%2Fmacro-analysis%2F2026-11-02&text=Makroekonomik+De%C4%9Ferlendirme+%E2%80%94+2+Kas%C4%B1m+2026%2C+Pazartesi" target="_blank" rel="noopener" title="Share on Telegram">✈</a><a class="paylas" href="https://wa.me/?text=Makroekonomik+De%C4%9Ferlendirme+%E2%80%94+2+Kas%C4%B1m+2026%2C+Pazartesi%20https%3A%2F%2Fborsa-raporlari.pages.dev%2Fen%2Fmacro-analysis%2F2026-11-02" target="_blank" rel="noopener" title="Share on WhatsApp">💬</a><a class="paylas" href="javascript:void(0)" title="Copy link" onclick="if(navigator.clipboard){navigator.clipboard.writeText('https://borsa-raporlari.pages.dev/en/macro-analysis/2026-11-02');this.textContent='✓';}">🔗</a></span></div>
 </div>
 
 <div class="card" style="margin:0 0 18px; padding:14px 18px">
@@ -409,7 +395,6 @@
 <script>
 (function() {
   if (!('speechSynthesis' in window)) { return; }
-  // Chrome bazi sesleri gec yukler; sayfa acilir acilmaz ses listesini isit.
   var sesleriIsit = function() { try { window.speechSynthesis.getVoices(); } catch (e) {} };
   sesleriIsit();
   if (window.speechSynthesis.onvoiceschanged === null) {

@@ -29,7 +29,7 @@ cp *.html *.css *.js *.json *.png *.svg *.xml *.txt _headers _redirects dist/ 2>
 # Site disi metin dosyalari
 rm -f dist/joblog.txt dist/requirements.txt
 
-# 2026-11-08 (kullanıcı kararı): llms.txt'ye derleme zamanı damgası — ajanlar
+# 2026-11-08: llms.txt'ye derleme zamanı damgası — ajanlar
 # dosyanın ne kadar taze olduğunu görür; sayfa verisi damgaları
 # ticker.json / piyasa-serit.json "guncelleme" alanlarındadır.
 printf '\nson_derleme: %s (UTC) — içerik güncellik damgaları ticker.json ve piyasa-serit.json dosyalarının "guncelleme" alanlarındadır.\n' "$(date -u '+%Y-%m-%d %H:%M')" >> dist/llms.txt 2>/dev/null || true
@@ -59,8 +59,14 @@ python3 dil_baglantilari_tazele.py dist || echo "UYARI: dil menusu tazeleme atla
 # yoksa/basarisizsa build eskisi gibi devam eder.
 python3 baglanti_guzellestir.py dist || echo "UYARI: baglanti temizligi atlandi, dist .html linkli yayinlandi"
 
+# Paylas/kopyala adresleri (2026-12-03, GSC 'Yonlendirmeli sayfa'): arsiv
+# sayfalari 2026-11 slug gocu oncesi sablondan kalma /reports/<tarih>.html
+# adresini paylasiyordu — dil agacinda yanlis dil + .html, her paylasimda iki
+# yonlendirme. Gomulu adres sayfanin canonical'ina esitlenir. Fail-open.
+python3 paylas_baglantisi.py dist || echo "UYARI: paylas adresi temizligi atlandi"
+
 # JS yorum temizligi (2026-12-02): <script> bloklarindaki tam-satir yorumlari
-# silinir. Sablonlarda gelistirici notlari (tarih, kullanici karari, denetim
+# silinir. Sablonlarda gelistirici notlari (tarih, denetim
 # kaydi, eski hata anlatimi) duruyordu ve kaynak goruntuleyen herkes okuyordu.
 # Yalnizca tam-satir yorumlar silinir; satir-sonu yorumlar korunur (JS'i bozma
 # riski). JSON-LD ve <style> dokunulmaz. Fail-open.

@@ -263,7 +263,7 @@ async function aramaYap(soru, secenek = {}) {
     }));
     // (Anonim arama kaydı vekilde yapılır: functions/api/ara.js her aramaya
     // kayit kimliği üretip sonucu arka plana loglar; IP/kimlik/oturum YOK —
-    // kullanıcı kararı 2026-11-03. Terim istatistiği arama_gunluk'tan türetilir.)
+    // 2026-11-03. Terim istatistiği arama_gunluk'tan türetilir.)
 
     return { status: 200, body: { sonuc: temiz, genisletilen, ayar: { min_skor: ayar.min_skor } } };
   } catch (e) {

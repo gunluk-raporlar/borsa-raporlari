@@ -7,7 +7,7 @@ betigi iki yerde kopyalamak yerine buradan aliyorlar.
 
 # Yatay kaydirilabilir alanlar icin "tut-sur" (drag-to-pan) betigi.
 #
-# Kullanici bildirimi (2026-11-17): gunluk rapordaki genis tablolar masaustunde
+# (2026-11-17): gunluk rapordaki genis tablolar masaustunde
 # fare ile kullanissizdi — kaydirma cubugu alanin en altinda oldugu icin once
 # asagi inmek, sonra cubugu tutup suruklemek gerekiyordu. Artik alan uzerinde
 # basili tutup suruklemek yeterli.

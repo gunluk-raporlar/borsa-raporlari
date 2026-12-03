@@ -1,7 +1,7 @@
 // /api/ara — Akıllı (anlam-düzeyi) arama vekili (Cloudflare Pages Function).
 // Arka uç: borsa-raporlari-web.pages.dev üzerindeki pgvector araması
 // (POST /api/ara, {"q": ...} → {"sonuc": [{tarih, baslik, kaynak,
-// benzerlik, icerik}]}). Kullanıcı kararı 2026-11-01: sitedeki /ara sayfası
+// benzerlik, icerik}]}). 2026-11-01: sitedeki /ara sayfası
 // arka planda bu arama servisine bağlanır; sonuçlar artık arka ucun
 // /rapor/<tarih> görüntüleyicisine DEĞİL kendi sayfalarımıza yönlendirilir
 // (kaynak: gunluk-rapor → /raporlar/<tarih>, derin-analiz →

@@ -6,8 +6,7 @@ cagrilir. Akis:
   1. GUNUN VERISI: data/news, data/teknik (son tarama), portfolio.json, data/prices
   2. SOHRET: LLM (varsa Z.ai, degilse bot.llm_call zinciri) iki sunucu arasinda
      dogal bir sohbet yazar; LLM erisilemezse veriden sablon sohbet uretilir.
-  3. SESLENDIRME: Ela = EMA Lightning (yerel, TEK SESLI KADIN; 23.10 kullanici
-     karari: "kadının sesi EMA olsun"). Mert = edge-tts AhmetNeural (erkek);
+  3. SESLENDIRME: Ela = EMA Lightning (yerel, TEK SESLI KADIN; 23.10: "kadının sesi EMA olsun"). Mert = edge-tts AhmetNeural (erkek);
      duserse Qwen3-TTS-Tiny-TR voice-02 (erkek). EMA erkek icin HICBIR
      kosulda kullanilmaz — son care de degil (23.10, baglayici). Ela'da EMA
      atarsa edge-tts EmelNeural -> Qwen3 voice-01 ile devam eder. Her replik
@@ -18,7 +17,7 @@ cagrilir. Akis:
 
 ONEMLI NOT: Ela ve Mert gercek kisi degil, yapay zekâ sunucularidir. "kurgusal"
 ifadesi kullanıcıya dönük metinlerde kullanılmaz — profesyonel dil tercihi
-(2026-11-08 kullanıcı kararı); kimlik dürüstlüğü etiket/açıklamayla verilir.
+(2026-11-08); kimlik dürüstlüğü etiket/açıklamayla verilir.
 Icerik bilgilendirme amaclidir, yatirim tavsiyesi degildir.
 """
 import os
@@ -185,7 +184,7 @@ def _transkript_kaydet(veri, satirlar):
 def _genis_haberler(kategori_basina=4):
     """Sadece TR finans degil: ticaret, para/doviz, jeopolitik, dunya ekonomisi
     ve emlak basliklarini da toplar (haftasonu ajaninin kaynak havuzundan).
-    Kullanici istegi: yayin sadece TR hisse haberi degil, genis ekonomi sohbeti
+    yayin sadece TR hisse haberi degil, genis ekonomi sohbeti
     olsun. Hata/gecikme radyoyu bloklamaz; toplanamazsa bos doner."""
     try:
         import feedparser
@@ -547,7 +546,7 @@ def _qwen_seslendir(metin, konusan, cikti_yolu):
 def _yedek_seslendir(metin, konusan, cikti_yolu):
     """Yedek zinciri: Qwen3 (cinsiyetli iki ses) -> [YALNIZ Ela] EMA.
 
-    23.10 kullanici karari (baglayici): EMA TEK SESLI KADINDIR; MERT icin
+    23.10 (baglayici): EMA TEK SESLI KADINDIR; MERT icin
     HICBIR kosulda kullanilmaz — son care diye de yok. Mert'in edge-tts ve
     Qwen3'u birden duserse replik basarisiz olur; erkek replik kadina
     okunmaz.
@@ -568,7 +567,7 @@ def _yedek_seslendir(metin, konusan, cikti_yolu):
 async def _replik_seslendir(replik, konusan, cikti_yolu):
     metin = _tl_konusma_metni(replik)
     metin = bot._konusma_metni_normalize(metin)
-    # 23.10 kullanici karari: Ela'nin sesi EMA Lightning (yerel motor) —
+    # 23.10: Ela'nin sesi EMA Lightning (yerel motor) —
     # edge-tts EmelNeural degil. EMA kurulamazsa/atarlarsa asagidaki eski
     # zincir (edge-tts -> Qwen3 -> EMA) yayini kurtarir.
     if konusan == "ELA":

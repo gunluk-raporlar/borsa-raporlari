@@ -228,7 +228,6 @@ function temaDegistir() {
         arsiv.innerHTML = '<p style="color:var(--muted); font-size:13.5px">Arşiv boş.</p>';
         return;
       }
-      // Siralama: en yeni gun once; gun icinde acilis -> ogle -> kapanis.
       var sira = { acilis: 0, ogle: 1, kapanis: 2 };
       bolumler.sort(function(a, b) {
         if (a.tarih !== b.tarih) return a.tarih < b.tarih ? 1 : -1;
@@ -248,7 +247,6 @@ function temaDegistir() {
         seciliEl = btn;
       };
 
-      // Gunlere gore grupla
       var html = '', sonGun = null;
       bolumler.forEach(function(b, ix) {
         if (b.tarih !== sonGun) {
@@ -265,7 +263,6 @@ function temaDegistir() {
       if (sonGun !== null) html += '</div>';
       arsiv.innerHTML = html;
 
-      // En yeni bolum oynaticiya yuklenir (otomatik calinmaz)
       ses.src = kok + bolumler[0].dosya;
       simdi.innerHTML = '▶ <strong>' + bolumler[0].baslik + '</strong>' + (sureMetni(bolumler[0].sure_sn) ? ' (' + sureMetni(bolumler[0].sure_sn) + ')' : '') + ' — oynatmak için üstteki düğmeye basın.';
     })
@@ -274,7 +271,6 @@ function temaDegistir() {
     });
 })();
 
-// Günlük Rapor Sesli Bülteni (ayrı podcast akışı): radyo/podcast-raporlar.xml
 (function() {
   var liste = document.getElementById('rapor-bulten-liste');
   if (!liste) return;

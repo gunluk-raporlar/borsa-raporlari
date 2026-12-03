@@ -1,5 +1,5 @@
 // Asistan grafiği (LangGraph.js) — yönlendirici → veri toplama → üretim →
-// doğrulama döngüsü. Kullanıcı kararı 2026-11-01: LangGraph.js ile gerçek
+// doğrulama döngüsü. 2026-11-01: LangGraph.js ile gerçek
 // düğümlü graf (Cloudflare edge/next-on-pages üzerinde; architect ONAY).
 // Kurallar: sayısal doğrulama çift taraflı TR normalizasyonu + ~%0,5
 // yuvarlama toleransıyla; en fazla 2 LLM turu (3. tur yerine uyarılı geçiş);

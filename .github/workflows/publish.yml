@@ -115,6 +115,21 @@ jobs:
           # repo agaci temizlenir; degisen sayfalar yayin commit'ine girer.
           # Fail-open: betik basarisizsa yayin eskisi gibi devam eder.
           python3 baglanti_guzellestir.py . || echo "UYARI: baglanti temizligi atlandi"
+          # Paylas/kopyala bloklarindaki gomulu adres sayfanin canonical'ina
+          # cevrilir (2026-12-03): arsiv sayfalari eski sablondan kalma
+          # /reports/<tarih>.html adresini paylasiyordu. Fail-open.
+          python3 paylas_baglantisi.py . || echo "UYARI: paylas adresi temizligi atlandi"
+          # <script> bloklarindaki tam-satir gelistirici notlari yayin agacindan
+          # silinir (2026-12-03). Bu adim simdiye kadar yalnizca build.sh icinde
+          # dist/ uzerinde calisiyordu; yayina giden agac hic temizlenmedigi icin
+          # 646 sayfada 647 not satiri gorunur durumdaydi. Fail-open.
+          python3 pipeline/js_yorum_temizle.py . || echo "UYARI: js yorum temizligi atlandi"
+          # Ic not kapisi (2026-12-03): temizlikten SONRA ham HTML yeniden taranir.
+          # Temizleyici fail-open oldugu icin tek guvence burada: atif, tarihli
+          # yorum veya yorum icinde model adi kalirsa yayin DURUR (git add'e
+          # gelinmez). Bilinen icerik notlari ("uydurma riski yok" gibi) su an
+          # yalnizca sayilir, bloklamaz.
+          python3 sayfa_denetle.py --sadece-ic-not
           git add -A
           git commit --allow-empty -m "Site yayini (ic baglanti guzel-URL temizligi dahil)"
           git push origin main

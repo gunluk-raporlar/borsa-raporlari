@@ -45,11 +45,11 @@ KAYNAKLAR = [
     ("egitim", "haftasonu-egitimi", re.compile(r"^\d{4}-\d{2}-\d{2}\.html$")),
 ]
 
-# Kök dizindeki tarihsiz sözlük sayfaları (kullanıcı kararı 2026-11-01:
+# Kök dizindeki tarihsiz sözlük sayfaları (2026-11-01:
 # sözlükler pgvector'a eklensin). Adlarında tarih olmadığından tarih = dosya
 # mtime'ı alınır ve 10 günlük tazelik süzgecine takılmazlar; içerik
 # değişmedikçe hash aynı kaldığından embedding maliyeti çıkmaz.
-# 2026-11-02 (kullanıcı kararı): temettü merkezi de anlam aramasında çıksın —
+# 2026-11-02: temettü merkezi de anlam aramasında çıksın —
 # takvim/verim içerikleri sunucuda üretilip HTML'e yazılır (metne çıkar);
 # hesaplayıcı istemci JS olduğundan indekse girmez.
 KOK_SAYFALAR = [
@@ -62,7 +62,7 @@ KOK_SAYFALAR = [
 # Tarihsiz harf-grup klasörleri (2026-11-04 Faz 1a/6): muhasebe-terimleri/
 # 2,16 MB'lık tek sayfadan harf-grup sayfalarına bölündü; indeksin ~%27'si tek
 # sayfadan geliyordu. Tarih = dosya mtime'ı (KOK_SAYFALAR kuralı).
-# 2026-11-04 (kullanıcı kararı): hisse detay sayfaları da anlam aramasına
+# 2026-11-04: hisse detay sayfaları da anlam aramasına
 # girdi — "kullanıcı önce hisseyi merak eder" (site-arama.json'da zaten
 # vardı; pgvector'da yoktu). Maliyet notu: hisse sayfaları CI'da her gün
 # yeniden üretildiğinden fiyat/teknik/haber parçaları GÜNLÜK yeniden embed
@@ -573,7 +573,7 @@ def metrik_yaz(belge_sayisi, embed_edilen, sure_sn):
         with open(latest_yol, "w", encoding="utf-8") as fh:
             json.dump(latest, fh, ensure_ascii=False, indent=1)
         tarih = datetime.now().strftime("%Y-%m-%d")
-        # Kota notu (kullanıcı kararı 2026-11-05): her koşu günün Workers AI
+        # Kota notu (2026-11-05): her koşu günün Workers AI
         # neuron tüketimini metrics'e işler; okunamadıysa alan kayıtsız kalır.
         try:
             from cf_kota import bugun_neuron

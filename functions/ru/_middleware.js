@@ -61,7 +61,10 @@ export async function onRequest(context) {
     // /ru/raporlar/<tarih>-derin-analiz adresi segment eslemesiyle
     // /ru/otchety/<tarih>-glubokiy-analiz oluyordu; oyle bir dosya yok ve
     // hedef 404 veriyordu. Dogru hedef /ru/glubokiy-analiz/<tarih>.
-    const _legacy = yol.match(/^\/ru\/raporlar\/(\d{4}-\d{2}-\d{2})-(derin|makro)-analiz(\.html)?$/);
+    // `reports` de kabul edilir: Ingilizce agac adiyla gelen ayni yol segment
+    // eslemesinde "<tarih>-glubokiy-analiz" olup /ru/otchety altina dusuyor ve
+    // 404 veriyordu (2026-12-03 GSC: /zh/reports/2026-09-28-derin-analiz).
+    const _legacy = yol.match(/^\/ru\/(?:raporlar|reports)\/(\d{4}-\d{2}-\d{2})-(derin|makro)-analiz(\.html)?$/);
     if (_legacy) {
       const _bolum = _legacy[2] === "derin" ? "glubokiy-analiz" : "makroanaliz";
       return Response.redirect(

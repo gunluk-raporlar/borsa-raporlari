@@ -3,8 +3,9 @@
 
 data/hisse-analiz/<KOD>.json içindeki üç metin (teknik_analiz,
 makro_degerlendirme, bilanco_degerlendirmesi) elle hazırlanır ve zamanla
-bayatlar (2026-11-01 itibarıyla 30 hissenin tamamı 23.09'da kalmıştı —
-kullanıcı bildirimi). Bu araç haftalık workflow'dan çağrılır:
+bayatlar (2026-11-01 itibarıyla 30 hissenin tamamı 23.09'da kalmıştı).
+
+Bu araç haftalık workflow'dan çağrılır:
 
   1) hisse_analiz.bilanco_cek() ile İş Yatırım'dan mali tabloları tazeler
      (fail-open: çekim başarısızsa mevcut tabloyla devam eder);
@@ -12,7 +13,7 @@ kullanıcı bildirimi). Bu araç haftalık workflow'dan çağrılır:
      verilerle yeniden yazar (bot.llm_call);
   3) bilanco_degerlendirmesi'ni yalnız YENİ DÖNEM geldiğinde yeniler —
      şirket bilanço açıklamaları duyurulan takvimde gelir, haftalık takvimle
-     değil yeni dönemle tetiklenir (kullanıcı kararı 2026-11-01); 100 günden
+     değil yeni dönemle tetiklenir (2026-11-01); 100 günden
      eski metinler yine de tazelenir (bayatlık sigortası);
   4) temettü/bölünme/birleşme gibi sermaye kararları bu sürümde takip
      EDİLMEZ — KAP akışından takvim üretimi ayrı bir iş (bkz. DURUM).

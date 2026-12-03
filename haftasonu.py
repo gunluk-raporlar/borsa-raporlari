@@ -276,7 +276,7 @@ def main():
     )
     with open(os.path.join(arsiv_dir, f"{tarih}.html"), "w", encoding="utf-8") as f:
         f.write(alt_html)
-    # 17.10 kullanici karari: kok haftasonu.html 'guncel bulten' DEGIL, tum
+    # 17.10: kok haftasonu.html 'guncel bulten' DEGIL, tum
     # sayilarin kart listesi (hub) — raporlar/derin/makro hub'lariyla ayni
     # desen. Bot her gun tazeler; hafta sonu yayini de hub'i burada tazeler.
     bot.build_hub_sayfalari()

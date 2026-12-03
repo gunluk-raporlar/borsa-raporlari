@@ -16,6 +16,7 @@ Kullanim:
     python sayfa_denetle.py                 # tum dizinler, tolerans 0
     python sayfa_denetle.py --tolerans 3    # en fazla 3 bulguya izin ver
     python sayfa_denetle.py --dizin raporlar,makro-analiz
+    python sayfa_denetle.py --sadece-ic-not   # ic not taramasi (ham HTML)
 
 Cikis kodu: 0 = temiz (veya tolerans icinde), 1 = bulgu var.
 """
@@ -36,6 +37,28 @@ DIZINLER = ["derin-analiz", "raporlar", "makro-analiz", "haftasonu",
 # degildir. Diger yuzde kurallari (aralikta tek '%', kaymis '%') hucrede de
 # gecerlidir.
 HUCRE_HARIC = "sayının başında"
+
+# Ic not kaliplari: yayina cikmis HTML'de hic gecmemeli. _metinler() script ve
+# style govdesini attigi icin JS/CSS yorumlari ona gorunmez; bu kural HAM
+# dosyayi okur (2026-12-03: 646 sayfada gorunen gelistirici notlari ancak
+# boyle yakalandi).
+IC_NOT_BLOK = (
+    (re.compile(r"kullan[ıi]c[ıi]\s*(?:karar|iste|onay|bildir|tercih|dedi)", re.I),
+     "ic not: gelistirici atfi"),
+    (re.compile(r"geli[şs]tirici notu", re.I), "ic not: gelistirici notu"),
+    (re.compile(r"denetim kayd[ıi]", re.I), "ic not: denetim kaydi"),
+    (re.compile(r"(?:^|[\s>])(?://|/\*|\*)\s*[^\n]*\b(?:deepseek|glm-\d|nemotron|qwen|kimi|claude|gpt-[45])\b",
+                re.I | re.M), "ic not: model adi (yorum)"),
+    (re.compile(r"(?:^|[\s>])(?://|/\*)\s*(?:----\s*)?20\d\d-\d\d-\d\d"
+                r"|^\s*\*\s+(?:----\s*)?20\d\d-\d\d-\d\d", re.I | re.M),
+     "ic not: tarihli yorum satiri"),
+)
+
+# Yayinda duran ama henuz metne cevrilmemis ic notlar: bloklamaz, sayilir.
+IC_NOT_UYARI = (
+    (re.compile(r"uydurma riski yok", re.I), "ic not (uyari): guven cumlesi"),
+    (re.compile(r"elle\s+(?:eklenen|hazırlan|hazirlan)", re.I), "ic not (uyari): elle hazirlik"),
+)
 
 ATLA = ("script", "style", "nav", "header", "footer", "svg")
 # Veri/serit bolgeleri: fiyat seridi ("▼ -0.79%") bir veri bicimidir, imla
@@ -136,6 +159,36 @@ def tara(dizinler, tolerans=0, ayrinti=3):
     return 0 if toplam <= tolerans else 1
 
 
+def ic_not_bulgulari(ham: str):
+    """Ham HTML'de bloklayici ic not kalibi arar; [(aciklama, ornek)] dondurur."""
+    return [(aciklama, m.group(0)) for kalip, aciklama in IC_NOT_BLOK
+            for m in [kalip.search(ham)] if m]
+
+
+def ic_not_tara(kok: str = KOK) -> int:
+    """Tum HTML agacini HAM metin uzerinden tarar (script/style dahil)."""
+    blok = 0
+    uyari = 0
+    for kkd, alt, adlar in os.walk(kok):
+        alt[:] = [a for a in alt if a not in ("node_modules", "dist", ".git")]
+        for ad in sorted(adlar):
+            if not ad.endswith(".html"):
+                continue
+            yol = os.path.join(kkd, ad)
+            try:
+                with open(yol, encoding="utf-8", errors="replace") as fh:
+                    ham = fh.read()
+            except OSError:
+                continue
+            for aciklama, ornek in ic_not_bulgulari(ham):
+                blok += 1
+                print(f"  {os.path.relpath(yol, kok)}: {aciklama}: ...{ornek.strip()[:90]}...")
+            uyari += sum(len(kalip.findall(ham)) for kalip, _ in IC_NOT_UYARI)
+    print(f"\nIC NOT: {blok} bloklayici bulgu, {uyari} uyari "
+          f"({', '.join(a for _, a in IC_NOT_UYARI)})")
+    return 0 if blok == 0 else 1
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--tolerans", type=int, default=0,
@@ -144,9 +197,14 @@ def main(argv=None):
                     help="virgulle ayrilmis dizin listesi (varsayilan: hepsi)")
     ap.add_argument("--ayrinti", type=int, default=3,
                     help="sayfa basina gosterilecek bulgu sayisi")
+    ap.add_argument("--sadece-ic-not", action="store_true",
+                    help="yalnizca ic not taramasi (ham HTML, script/style dahil)")
     a = ap.parse_args(argv)
+    if a.sadece_ic_not:
+        return ic_not_tara()
     dizinler = [d.strip() for d in a.dizin.split(",") if d.strip()] or DIZINLER
-    return tara(dizinler, a.tolerans, a.ayrinti)
+    tara_sonuc = tara(dizinler, a.tolerans, a.ayrinti)
+    return max(tara_sonuc, ic_not_tara())
 
 
 if __name__ == "__main__":

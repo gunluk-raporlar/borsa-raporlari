@@ -1,7 +1,7 @@
 name: Makro Akşam Snapshot
 on:
   schedule:
-    # 18:05 Türkiye saati (UTC+3) = 15:05 UTC — kullanici karari (2026-10-06):
+    # 18:05 Türkiye saati (UTC+3) = 15:05 UTC — (2026-10-06):
     # aksam 18:00 slotu. Eski 20:30 TSİ ayari GitHub gecikmelerinde gece
     # yarısına sarkiyor ve 18:00 kapısına takılıyordu; 18:05'te gece yarısına
     # ~6 saat pay kalır. 5 dakikalık pay, checkout+pip kurulumunun 18:00

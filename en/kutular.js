@@ -8,7 +8,7 @@
  * i18n faz-3 slug yazicisi dil agaclarinda src yolunu degistiremez, mutlak
  * /kutular.js her agactan kok dosyaya ulasir.
  *
- * 2026-11-17 (kullanici bildirimi: "renkler degisiyor ama yerler degismiyor"):
+ * 2026-11-17 ("renkler degisiyor ama yerler degismiyor"):
  * kutular artik canli veriye gore de SIRALANIR — gunluk degisim yuksekten alcaga,
  * verisi olmayanlar sonda. Statik HTML zaten bu sirada uretiliyor (bot.py
  * _d_anahtar); boylece ilk boyamadan sonra renk ile konum tutarli kalir.

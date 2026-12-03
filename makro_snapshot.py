@@ -28,7 +28,7 @@ def main():
     tz = zoneinfo.ZoneInfo("Europe/Istanbul")
     now = datetime.now(tz)
     # Veri gunu siniri: 00:00-05:59 arasindaki gecikmis kosular bir onceki
-    # gunun aksamina DAHILDIR (2026-10-06 kullanici karari) — snapshot tarihi
+    # gunun aksamina DAHILDIR (2026-10-06) — snapshot tarihi
     # onceki gune alinir, captured_at nominal slota (18:05 TSİ) normalize
     # edilir. Ust sinir 06:00 cunku 07:05'teki gunluk rapor arsivi o zamana
     # okumus oluyor; 06:00-17:59 arasi kosular kapıya takilir (gun ici veri

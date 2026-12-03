@@ -61,7 +61,10 @@ export async function onRequest(context) {
     // /de/raporlar/<tarih>-derin-analiz adresi segment eslemesiyle
     // /de/berichte/<tarih>-tiefenanalyse oluyordu; oyle bir dosya yok ve
     // hedef 404 veriyordu. Dogru hedef /de/tiefenanalyse/<tarih>.
-    const _legacy = yol.match(/^\/de\/raporlar\/(\d{4}-\d{2}-\d{2})-(derin|makro)-analiz(\.html)?$/);
+    // `reports` de kabul edilir: Ingilizce agac adiyla gelen ayni yol segment
+    // eslemesinde "<tarih>-tiefenanalyse" olup /de/berichte altina dusuyor ve
+    // 404 veriyordu (2026-12-03 GSC: /zh/reports/2026-09-28-derin-analiz).
+    const _legacy = yol.match(/^\/de\/(?:raporlar|reports)\/(\d{4}-\d{2}-\d{2})-(derin|makro)-analiz(\.html)?$/);
     if (_legacy) {
       const _bolum = _legacy[2] === "derin" ? "tiefenanalyse" : "makroanalyse";
       return Response.redirect(

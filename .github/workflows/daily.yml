@@ -58,7 +58,7 @@ jobs:
         env:
           PYTHONIOENCODING: utf-8
         run: python dogrulama.py
-      # EMA Lightning kur (23.10 kullanici karari: rapor sesli bulteni EMA
+      # EMA Lightning kur (23.10: rapor sesli bulteni EMA
       # sesiyle okunur; bot.rapor_sesi_uret EMA'yi birincil, Edge-TTS'i yedek
       # kullanir). pip'in varsayilan torch'u CUDA paketi (~2 GB); runner
       # GPU'suz, CPU wheel'i yeterli. Kurulum patlarsa akis olmesin:

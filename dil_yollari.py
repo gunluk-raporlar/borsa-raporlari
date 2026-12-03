@@ -5,11 +5,11 @@ muhasebe_diller.py (secici) ve robot.py (secici) ayni tabloyu kullanir; boylece
 dil secici hicbir zaman var olmayan bir adrese baglanti uretmez (18.10 kullanici
 talebi: /en/muhasebe-terimleri 404'i ve benzerleri).
 
-2026-10-07 kullanici karari: dil agaclarinda URL adlari dile gore degisir
+2026-10-07: dil agaclarinda URL adlari dile gore degisir
 (/en/reports.html gibi). Tablo NAV etiketlerinden turetilmistir; UZUNLUGA GORE
 TERSTEN SIRALI olmali (muhasebe-terimleri, terimler'den once).
 
-2026-10-22 kullanici karari: ayni yerellestirme de/ru/zh agaclarina da uygulanir.
+2026-10-22: ayni yerellestirme de/ru/zh agaclarina da uygulanir.
 Yazim bicimi kullanici secimidir (mekanik SOZLUK turevi degildir): de=Almanca
 (ASCII guvenli yazim: ae/oe/ue), ru=transliterasyon (Kiril URL degil), zh=pinyin
 (Baidu/Google uygulamasinda onerilen Latin yazim). Tum hedefler ASCII'dir.
@@ -37,7 +37,7 @@ EN_SLUG_ESLEME = [
     ("radyo", "radio"),
     ("hisse", "stocks"),
     ("robot", "trading-robot"),
-    # 2026-11-07 slug göçü: TR "portfolio" -> "portfoy" (kullanıcı kararı; eski
+    # 2026-11-07 slug göçü: TR "portfolio" -> "portfoy" (eski
     # adresler _redirects'te 301). en/de "portfolio" adını korur — zaten o
     # dillerin kelimesi; ru/zh çeviri ad alır (portfel / touzizuhe).
     ("portfoy", "portfolio"),
@@ -66,7 +66,7 @@ DE_SLUG_ESLEME = [
     ("portfoy", "portfolio"),
 ]
 
-# ru: transliterasyon (Kiril URL degil — ASCII mimari guvenligi; kullanici karari)
+# ru: transliterasyon (Kiril URL degil — ASCII mimari guvenligi;)
 RU_SLUG_ESLEME = [
     ("muhasebe-terimleri", "bukhgalterskie-terminy"),
     ("sirket-haberleri", "korporativnye-novosti"),
@@ -89,7 +89,7 @@ RU_SLUG_ESLEME = [
     ("portfoy", "portfel"),
 ]
 
-# zh: pinyin (kullanici karari; Baidu/Google uygulamasinda onerilen Latin yazim)
+# zh: pinyin (Baidu/Google uygulamasinda onerilen Latin yazim)
 ZH_SLUG_ESLEME = [
     ("muhasebe-terimleri", "kuaiji-shuyu"),
     ("sirket-haberleri", "gongsi-xinwen"),
@@ -124,7 +124,7 @@ _SLUG_ESLEME = {
 for _tablo in (EN_SLUG_ESLEME, DE_SLUG_ESLEME, RU_SLUG_ESLEME, ZH_SLUG_ESLEME):
     _tablo.sort(key=lambda cift: len(cift[0]), reverse=True)
 
-# KALICI KATMAN (2026-10-22 kullanici karari): tablolardaki hedef slug'lar
+# KALICI KATMAN (2026-10-22): tablolardaki hedef slug'lar
 # (trading-robot, torgovyy-robot, handelsroboter...) yerlesmistir; HICBIR dil
 # gecisi, baska bir dilin yerlestirdigi slug'in eski parcasina bir daha
 # dokunamaz. Boylece zincirleme gecis (orn. once en sonra de) "trading-
@@ -170,7 +170,7 @@ def slug_degistir(deger, dil):
 # ---------------------------------------------------------------------------
 # Sayfa hedefi cozumleme (dil secici + menu tazeleme)
 # ---------------------------------------------------------------------------
-# 30.10.2026 kullanici bildirimi: /hisse/ sayfasinda dil secilince ana sayfa
+# 30.10.2026: /hisse/ sayfasinda dil secilince ana sayfa
 # aciliyordu. Kok neden: bolum index'leri (hisse/index.html, radyo/index.html)
 # icin hedef "{dil}/{yol}.html" diye araniyor, "{dil}/{yol}/index.html" hic
 # denenmiyordu; hedef bulunamayinca dil ana sayfasina dusuluyordu. Asagidaki

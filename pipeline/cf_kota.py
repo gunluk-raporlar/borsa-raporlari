@@ -8,7 +8,7 @@ sayaç 00:00 UTC'de (03:00 TSİ) sıfırlanır.
 Her hata adımında (None, açıklama) döner — çağıran taraf fail-open karar
 verir; bu modül görevi asla bloklamaz.
 
-Kullanıcı kararı 2026-11-05: eval yargıcı öncesi kota kontrolü ve günlük
+2026-11-05: eval yargıcı öncesi kota kontrolü ve günlük
 kota notu. Gerekçe: 2026-11-03'te aynı gün 6 eval koşusu kotayı tüketip
 sitenin anlam aramasını reset'e kadar 429'a düşürmüştü (commit 9eab270be).
 """

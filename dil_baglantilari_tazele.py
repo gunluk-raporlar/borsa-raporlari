@@ -7,7 +7,7 @@ Kullanim:
     python dil_baglantilari_tazele.py dist         # yayin agacinda duzelt
     python dil_baglantilari_tazele.py . --denetle  # yazmadan raporla (CI kapisi)
 
-30.10.2026 kullanici bildirimi: /hisse/ sayfasinda dil secilince ana sayfa
+30.10.2026: /hisse/ sayfasinda dil secilince ana sayfa
 aciliyordu. Kok neden bolum index'lerinin ({dil}/{yol}/index.html) hedef
 cozumleyicisinde taninmamasiydi. Bu betik mevcut sayfalari da onarir; boylece
 yeniden uretilmesini beklemeden yayindaki menu duzelir.

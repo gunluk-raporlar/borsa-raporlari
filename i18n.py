@@ -134,16 +134,16 @@ SOZLUK = {
     "Hafta Sonu": {"en": "Weekend", "de": "Wochenende", "ru": "Выходные", "zh": "周末"},
     "Borsa Okulu": {"en": "Market School", "de": "Börsenschule", "ru": "Школа рынка", "zh": "股市学堂"},
     "Takvim": {"en": "Calendar", "de": "Kalender", "ru": "Календарь", "zh": "日历"},
-    # KALICI KATMAN (2026-10-22 kullanici karari): menu/altbar etiketleri dahil
+    # KALICI KATMAN (2026-10-22): menu/altbar etiketleri dahil
     # degismeyecek UI kelimeleri burada yasir — LLM/önbellegi beklemez, degismez.
     "Ana Sayfa": {"en": "Home Page", "de": "Startseite", "ru": "Главная страница", "zh": "首页"},
     "📅 Takvim": {"en": "📅 Calendar", "de": "📅 Kalender", "ru": "📅 Календарь", "zh": "📅 日历"},
     "Robot": {"en": "Robot", "de": "Robot", "ru": "Робот", "zh": "机器人"},
-    # Bing SEO kalite kurallari (23.10 kullanici bildirimi): ana sayfa aciklamasi
+    # Bing SEO kalite kurallari (23.10): ana sayfa aciklamasi
     # en/de/ru'da 160 karakteri asiydi — yeni TR kaynagina gore boylanmis degerler
     # burada sabitlenir (LLM'e birakilmaz). Baslik zh duzeltmesi asagida
     # mevcut "BIST 30 Günlük Raporlar" girişlerinde yapilir (tek anahtar kurali).
-    # 2026-11-08 (Search Console verisi, kullanici karari "duzelt"): ana sayfa
+    # 2026-11-08 (Search Console verisi, "duzelt"): ana sayfa
     # 110 gosterim / konum 3,4 / TO %0,91 — baslikta "borsa" kelimesi yoktu.
     # Yeni baslik + aciklama sorgu kelimeleri tasir; Bing kurali (<=160) korunur.
     # Eski ana sayfa aciklama/baslik anahtarlari bu degisiklikle oksuz kalinca
@@ -163,7 +163,7 @@ SOZLUK = {
     # Sabit SEO aciklamalari (2026-10-31): sozluk + robot sayfalarinin meta
     # aciklamalari LLM kuyrugunda sure bütcesine takilip Turkce kaliyordu
     # (8 sayfa, 4 dil). Sabit metin olduklari icin burada sabitlenir.
-    # 2026-11-08 (kullanıcı kararı): "kurgusal" ifadesi kullanıcıya dönük
+    # 2026-11-08: "kurgusal" ifadesi kullanıcıya dönük
     # metinlerden kaldırıldı (profesyonel dil); kimlik dürüstlüğü "yapay zekâ"
     # etiketiyle korunur. Ela & Mert kişilikleri ve 23.10 ses kararları aynen durur.
     "Yalnızca dinlemek içindir • Yapay zekâ sunuculu bülten • Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir.": {
@@ -440,7 +440,7 @@ PENCERE_ASIMI_TAVAN = float(os.environ.get("I18N_PENCERE_TAVAN", "150"))
 BOS_PENCERE_ESIGI = int(os.environ.get("I18N_BOS_PENCERE", "3"))
 BOS_SURE_ESIGI_SN = float(os.environ.get("I18N_BOS_SURE_SN", "90"))
 
-# --- intern-ai discovery: DERIN DUSUNMEYI KAPATMA (2026-10-15, kullanici karari) ---
+# --- intern-ai discovery: DERIN DUSUNMEYI KAPATMA (2026-10-15) ---
 # Katalogdaki 5 metin modelinin tamami "derin dusunme / akil yurutme" sinifi; dusunme
 # acikken 20 dizelik parti 30-90 sn surebiliyor ve hizli zaman asimina (30 sn)
 # takiliyor. Kapatma parametresi servisin kamuya kapali dokumanlarinda aciklanmadigi
@@ -486,7 +486,7 @@ def _disc_dusunme_kapat(istek_govdesi: dict, model: str) -> str | None:
     return None
 
 
-# --- 15.10.2026 KULLANICI KARARI: Turkce proper noun ceviri politikasi ---
+# --- 15.10.2026: Turkce proper noun ceviri politikasi ---
 # Turkce sirket/marka/kisi adlari HICBIR dile cevrilmez. en/de: Turkce yazimi aynen
 # kalir. ru/zh: Turkce yazim aynen kalir + parantez icinde o dilin okunusu eklenir.
 # DIKKAT: kural bilincli olarak KARAKTER bazli degil ANLAM bazli — "turkce karakter
@@ -697,7 +697,7 @@ class Cevirmen:
           devre disi olurdu. Anahtar benzersiz `ad` etiketidir.
         - `url`: gercek uc (rapor/teshis icin).
 
-        SIRALAMA (2026-10-21 gece kullanici karari — 39663928877 kosusunun dersi):
+        SIRALAMA (2026-10-21 gece — 39663928877 kosusunun dersi):
         NVIDIA ailesi ZINCIRIN BASINA alindi. Onceki duzende (11191aae4) NVIDIA
         yalnizca "son pencere"de izinliydi; AMD timeout'a digince hicbir tasiyici
         kalmiyor, NVIDIA'ya siraya gelmeden kosu cokuyordu. OpenRouter ise zincirin
@@ -709,9 +709,9 @@ class Cevirmen:
         aktif uc yavas uc (NVIDIA ailesi) ise "son pencere" modu yine calisir.
         """
         uclar = []
-        # ZINCIRIN BASI (2026-11-12 kullanici karari): Mistral — kullanicinin
+        # ZINCIRIN BASI (2026-11-12): Mistral — kullanicinin
         # ucretli aboneligi (aylik kredi), stabil. TEK MODEL DeepSeek V4.1 Flash:
-        # GLM 5.3 Flash listeden cikarildi (2026-11-12 kullanici karari —
+        # GLM 5.3 Flash listeden cikarildi (2026-11-12 —
         # "cift para oduyoruz"): multimodal content + read-timeout denemeleri
         # basarisiz de olsa faturalaniyordu; DeepSeek i18n'de saglam kanitli
         # (0.9-1.3 sn / 20 dize). Secret 2026-11-12 gecesi "MISRAL_API_KEY"
@@ -806,7 +806,7 @@ class Cevirmen:
             disc_modeller = [m.strip() for m in os.environ.get(
                 "DISCOVERY_MODELS",
                 # 2026-10-31: deepseek-v4-flash-0731 kalkti, yerine
-                # deepseek-v4.1-flash-1017 (kullanici bildirimi — model yenilendi).
+                # deepseek-v4.1-flash-1017 (model yenilendi).
                 "deepseek-v4.1-flash-1017,glm-5.3,minimax-m3,"
                 "deepseek-v4-pro-0813").split(",") if m.strip()]
             # atria-dawn 15.10'da cikarildi: bu planda 404 "not supported by
@@ -942,7 +942,7 @@ class Cevirmen:
             # atlandi"). Kaydirma ile bos pencereler sirayla farkli uclari dener;
             # basari elde edilince tercih sirasi geri gelir.
             sira = (uclar[self._kaydirma:] + uclar[:self._kaydirma]) if self._kaydirma else uclar
-            # SON PENCERE (2026-10-21 kullanici karari): "nvidia anahtarlari son
+            # SON PENCERE (2026-10-21): "nvidia anahtarlari son
             # pencerede calissin". Canli log 21.10: NVIDIA/NVIDIA2 45 sn'lik paya
             # takilip ceviremedi; kosuyu tek basina Gemini tasidi (ayni gun cikarildi).
             # Zincirdeki SON AKTIF uc yavas uc (NVIDIA ailesi) ise: pay kirpilmasi ve
@@ -2079,7 +2079,7 @@ def baglantilari_onar(html: str, rel: Path, agac: set[str], medya: set[str] | No
     return re.sub(r"(href|src)=([\"'])([^\"']+)\2", onar, html), sayac["n"], sayac["medya"]
 
 
-# 2026-11-08 kullanıcı kararı: Temettü sayfası diğer dillerde OLUŞTURULMAZ.
+# 2026-11-08: Temettü sayfası diğer dillerde OLUŞTURULMAZ.
 # temettu.html zaten HARIC_DOSYALAR'da (dil ağacına kopyalanmaz); bu filtre de
 # dil sayfalarındaki menü öğesini çıkarır ve gövdede kalan temettu
 # bağlantılarını Türkçe sayfaya bağlar — /{dil}/temettu 404'ü hiç oluşmaz.
@@ -2368,7 +2368,7 @@ def dil_sayfalari_yaz(kok: Path, diller: list[str], sayfa_listesi: list[Path] | 
                 yeni, onarilan, medya_n = baglantilari_onar(yeni, rel, agac, medya)
                 ozet["onarilan_baglanti"] += onarilan
                 ozet["medya_baglantisi"] += medya_n
-            # Temettü filtresi onarim bayrağından bağımsız uygulanır (kullanıcı kararı).
+            # Temettü filtresi onarim bayrağından bağımsız uygulanır.
             yeni = _temettuyu_dil_sayfasindan_cikar(yeni)
             yeni = _hisse_canli_scriptleri(yeni, rel)
             # 2026-11-10: hedef ad KAYNAKTA yerellesir (dil_yollari.slug_degistir).
@@ -2401,7 +2401,7 @@ def dil_sayfalari_yaz(kok: Path, diller: list[str], sayfa_listesi: list[Path] | 
 
 
 # ----------------------------------------------------------------------------
-# 5.5) INGILIZCE YOL ESLEME (2026-10-07 kullanici karari)
+# 5.5) INGILIZCE YOL ESLEME (2026-10-07)
 # ----------------------------------------------------------------------------
 # Site Turkce; diger diller eklenirken URL adlari da dile gore degisir:
 # /en/reports.html, /en/deep-analysis.html, /en/macro-analysis/ ... (2026-10-07)
@@ -2410,7 +2410,7 @@ def dil_sayfalari_yaz(kok: Path, diller: list[str], sayfa_listesi: list[Path] | 
 # Slug tablosu tek kaynaktan (dil_yollari.py): bot.py'nin dil secicisi ayni
 # tabloyu kullanir — secici ile sitemap/dosya adlari asla ayrismaz (18.10).
 # 2026-10-22: en'e ozel gecis tum dil agaclarina genellesti (de/ru/zh tablolari
-# kullanici karariyla eklendi); _en_slug_degistir kopyasi kaldirildi — tek
+# yla eklendi); _en_slug_degistir kopyasi kaldirildi — tek
 # mantik dil_yollari.slug_degistir'de.
 from dil_yollari import (_SLUG_ESLEME, SLUG_TANILAR, hedef_dosya, hedef_url,
                          menu_tazele, slug_degistir, tr_yolu)
@@ -3028,9 +3028,8 @@ def sitemap_guncelle(kok: Path, diller: list[str]) -> dict:
 
     bloklar.extend("  " + b.strip() for b in dis_bloklar)
 
-    # 2026-12-03 (kullanici karari): harita degisebilirlik ekseninde ikiye
-    # bolunur. Tarihli arsiv yayindan sonra degismez; canli sayfalar her gun
-    # tazelenir. Tek dosyada ikisi birlikteyken Search Console'da "kesfedilen
+    # 2026-12-03: harita degisebilirlik ekseninde ikiye bolunur.
+    # Tarihli arsiv yayindan sonra degismez; canli sayfalar her gun tazelenir. Tek dosyada ikisi birlikteyken Search Console'da "kesfedilen
     # URL" tek sayi olarak gorunuyor, hangi sinifin indekslendigi ayirt
     # edilemiyordu. Google birden fazla site haritasi ve bir dizin dosyasi
     # kullanmayi destekliyor (build-sitemap).

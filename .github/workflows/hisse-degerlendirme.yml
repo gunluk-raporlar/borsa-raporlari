@@ -1,7 +1,7 @@
 name: Hisse degerlendirme yenileme (haftalik)
 on:
   schedule:
-    # Pazar 08:30 TSİ — piyasa kapalı, haftalık periyot (kullanıcı kararı
+    # Pazar 08:30 TSİ — piyasa kapalı, haftalık periyot (
     # 2026-11-01: "hisseleri güncelle, sonra haftalık güncellensin").
     # bilanco_degerlendirmesi bu koşuda YALNIZ yeni dönem gelen hissede
     # yenilenir (şirket açıklama takvimi); teknik/makro metni her koşuda.

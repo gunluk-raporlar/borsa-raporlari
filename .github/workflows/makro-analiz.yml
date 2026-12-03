@@ -29,7 +29,7 @@ concurrency:
 jobs:
   analiz:
     runs-on: ubuntu-latest
-    # "Uretene kadar denesin" (kullanici karari, 2026-10-01): 3 deneme x
+    # "Uretene kadar denesin" (2026-10-01): 3 deneme x
     # ~50 dk + aralarda 2x10 dk bekleme ~170 dk edebilir; 180 dk sinir.
     # Denemeler arasindaki beklemeler gecici saglayici kesintilerinin
     # (orn. AMD gunluk timeout'lari) selfServle duzelmesine izin verir.

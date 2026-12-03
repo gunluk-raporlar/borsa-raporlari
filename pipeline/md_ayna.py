@@ -711,7 +711,7 @@ def html_md(yol, rel=None, dil="tr", kok=None, planli=None):
     if dil == "tr" and "/" in rel_temiz and rel_temiz.split("/")[0] == "hisse":
         semboller.add(rel_temiz.split("/")[1])
     semboller = sorted(semboller)[:40]
-    # 2026-11-08 (ajan-katman denetimi, kullanıcı kararı): tazelik alanları —
+    # 2026-11-08 (ajan-katman denetimi,): tazelik alanları —
     # generated_at gerçek üretim anı (TRT, ISO 8601); data_as_of gövdedeki en
     # yeni ISO tarih (yaklaşık değerdir; canlı fiyat damgası ticker.json'da).
     _simdi = datetime.now(timezone(timedelta(hours=3)))
@@ -743,7 +743,7 @@ def html_md(yol, rel=None, dil="tr", kok=None, planli=None):
     if dil != "tr":
         fm.append("machine_translated: true")
     fm.append("---")
-    # 2026-11-08 (kullanıcı kararı): index.md (yalnız TR kolu) not satırından
+    # 2026-11-08: index.md (yalnız TR kolu) not satırından
     # hemen sonra tam site haritasını taşır — ajanın ilk bakışta menünün
     # tamamını görmesi için. Dili kolu md'lerine Türkçe harita enjekte edilmez.
     if rel_temiz == "index" and dil == "tr":
@@ -752,7 +752,7 @@ def html_md(yol, rel=None, dil="tr", kok=None, planli=None):
     return "\n".join(fm) + "\n\n" + not_satiri + "\n\n" + govde + kapanis
 
 
-# 2026-11-08 (kullanıcı kararı): index.md TAM site haritası taşır — ana menüdeki
+# 2026-11-08: index.md TAM site haritası taşır — ana menüdeki
 # her başlığın bağlantısı ve kısa açıklaması; sözlük/haber gibi arama ilgisinin
 # en yüksek olduğu bölümler (GSC verisi) böylece ajanlara ilk bakışta görünür.
 # bot.py ana menüsü (bot.py ~5025) ile SENKRON tutulmalı: menüye girdi eklenirse

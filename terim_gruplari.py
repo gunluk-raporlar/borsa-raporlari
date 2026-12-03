@@ -1,4 +1,4 @@
-"""Terim sözlüğü harf-grup tablosu — TEK KAYNAK (2026-10-27 kullanıcı kararı).
+"""Terim sözlüğü harf-grup tablosu — TEK KAYNAK (2026-10-27).
 
 bot.py (TR hub + TR grup sayfaları) ve i18n.py (çeviri sonrası dil-yerel
 yeniden harflendirme) aynı tabloyu kullanır. Sözlük 1 MB'lık tek sayfa
@@ -12,8 +12,7 @@ değişmez, sayfa içi denge hafif oynar. Hiçbir grubun harf kümesine sığmay
 terimler (Latin akronim, simge vb.) DIGER grubuna düşer; DIGER boşsa sayfa
 üretilmez. Örn. ru'da "LIBOR", "SWOT-анализ" gibi Latin başlıklı terimler.
 
-Zenginleşen harfler için aralıklar genişletilmez; denge bozulursa KULLANICI
-kararıyla aralık seçimi yeniden yapılır (URL'ler 301'siz değişmez).
+Zenginleşen harfler için aralıklar genişletilmez; denge bozulursa aralık seçimi yeniden yapılır (URL'ler 301'siz değişmez).
 """
 
 import re

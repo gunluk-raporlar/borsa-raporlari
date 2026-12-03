@@ -206,7 +206,7 @@ jobs:
             gh workflow run "$WF" --repo "$GITHUB_REPOSITORY" --ref main
             echo "$WF tetiklendi ($HEDEF yayini eksikti)."
           done
-      # 2026-11-10 (kullanici karari): islem robotu seans icinde kendiliginden
+      # 2026-11-10: islem robotu seans icinde kendiliginden
       # islem yapabilsin — GitHub seans-saati cron slotlarini dusurdugu icin
       # robot gunlerdir seans icinde hic kosmadi, rejim karari donuk kaldi.
       # Nobetci hafta ici 08:23-17:23 TSİ arasi guvenilir kostugunden robotu

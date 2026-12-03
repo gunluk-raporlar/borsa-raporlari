@@ -585,7 +585,7 @@ GORSEL_ESLEME = [
     ("Çeşitlendirme", lambda k, g=None: pasta_gorsel(k, [("Hisse", 40), ("Altın", 15), ("Döviz", 10), ("Mevduat", 15), ("Fon", 10), ("Nakit", 10)], "Çeşitlendirme — varlık dağılımı")),
     ("Enflasyon", lambda k, g=None: pasta_gorsel(k, [("Mevduat", 25), ("Altın", 25), ("Hisse", 30), ("Döviz", 20)], "Enflasyona karşı varlıklar (kavramsal)")),
     # 17.10: tabloda olmayan konulara rastlayan dersler resimsiz kaliyordu
-    # (kullanici bildirimi: "Trend çizgisi nasıl çizilir?" resimsiz yayinlandi).
+    # ("Trend çizgisi nasıl çizilir?" resimsiz yayinlandi).
     ("Trend çizgisi", lambda k, g=None: trend_cizgisi_gorsel(k, g=g)),
     ("Tavan ve taban", lambda k, g=None: destek_gorsel(k, "Tavan ve Taban — fiyat sınırları (kavramsal)", g=g)),
     ("Açığa satış", lambda k, g=None: cizgi_gorsel(k, baslik="Açığa Satış — önce yüksekten sat, düşüşte geri al", egim=-0.9, g=g)),

@@ -7,7 +7,7 @@ Başka hiçbir dosyaya bağımlılığı yoktur.
 Calisma duzeni:
   - Kron hafta ici 10:00-18:45 TSİ arasinda (plus 19:15 kapanis ozeti) ~30 dakikada bir kosar
     (2026-11-07: cron düşmelerine karşı oturum içi kendini-tetikleme zinciri; robot.yml).
-  - SAAT KURALI (22.10.2026 kullanici karari): emirler yalnizca BIST sürekli işlem
+  - SAAT KURALI (22.10.2026): emirler yalnizca BIST sürekli işlem
     oturumunda yürütülür — hafta içi 10:00-18:00 TSİ, resmi tatiller hariç
     (islem_saati_mi). Seans dışı koşular (GitHub gecikmesi, elle tetikleme,
     tatil günleri) hiçbir emir açmaz; sinyaller sonraki seansı bekler.
@@ -61,7 +61,7 @@ ISLEM_YOL = "data/robot/islemler.jsonl"
 GECMIS_DIR = "data/robot/gecmis"
 SAYFA_YOL = "robot.html"
 
-# Yayin politikasi (2026-10-06 kullanici karari) — bot.py KARA_LISTE kopyasi;
+# Yayin politikasi (2026-10-06) — bot.py KARA_LISTE kopyasi;
 # degisiklikte ikisi de guncellenmeli. Bu hisseler AL adayi olarak alinmaz ve
 # AL sinyalleri BEKLE'ye dusurulur.
 KARA_LISTE = {"DSTKF"}
@@ -108,7 +108,7 @@ def piyasa_acik_mi(simdi=None):
 
 
 def islem_saati_mi(simdi=None):
-    """Emir kuralı (22.10.2026 kullanıcı kararı): simüle emirler YALNIZCA BIST
+    """Emir kuralı (22.10.2026): simüle emirler YALNIZCA BIST
     sürekli işlem oturumunda yürütülür — hafta içi 10:00-18:00 TSİ, resmi tatil
     hariç. piyasa_acik_mi'den farkı: tampon yoktur; açılış arzı, kapanış seansı
     ve seans dışı koşularda (GitHub gecikmesi, elle tetikleme) emir açılmaz."""
@@ -532,7 +532,7 @@ def risk_ve_oms(durum, sinyaller):
     # 2026-11-10: rejim oturum kapisindan BAGIMSIZ hesaplanir. Eski sira seans-
     # disi kosularda erken dondugunden durum dosyasinda rejim donuk kaliyordu
     # (9 Kas BOGA donusu gunlerce hesaplanmadi; kullanici bulgusu). Emir acma
-    # yine yalnizca BIST oturumunda (22.10 kullanici karari).
+    # yine yalnizca BIST oturumunda (22.10).
     rejim = rejim_oku()
     durum["rejim"] = rejim or "belirsiz"
     notlar = []
@@ -907,7 +907,7 @@ _DIL_BLOK_STIL = (
 def _dil_blok_html():
     """Dil secici: ad eslemeli (en/trading-robot) ve varlik kontrollu — hedef dosya
     yoksa dil ana sayfasina duser; 404 baglantisi uretmez (18.10 kullanici talebi).
-    TR baglantisi BU SAYFAYI gosterir (22.10 kullanici bildirimi: diger dilden
+    TR baglantisi BU SAYFAYI gosterir (22.10: diger dilden
     Turkce'ye gecis ana sayfaya atiyordu)."""
     parca = [_DIL_BLOK_STIL, '<nav class="dil-linkler" aria-label="Sayfa dili seçin">',
              '<span aria-hidden="true">🌐</span>']
@@ -1371,7 +1371,7 @@ def main():
         durum["bugun_satilan"] = []
         durum["kontrol_sayisi"] = 0
         durum["onceki_kapanis_ozkaynak"] = onceki[1] if onceki else durum.get("kapital0", KAPITAL0)
-        # 17.10 kullanici karari: bosta nakit her yeni islem gununde gecelik
+        # 17.10: bosta nakit her yeni islem gununde gecelik
         # ters repoda degerlenir (araci kurumlarin otomatik ters-repo
         # uygulamasinin simulasyonu). Yillik oran son aciklanan mevduat
         # faizinden (data/makro-gecmis) gelir; hafta sonu en cok 4 gun isler.

@@ -115,9 +115,9 @@ GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 GEMINI_MODELS = [m.strip() for m in os.environ.get("GEMINI_MODELS", "gemini-3.8-flash").split(",") if m.strip()]
 
 # Dokuzuncu saglayici: Mistral API (kullanicinin aboneligi, aylik kredi;
-# 2026-11-12 kullanici karari: ZAI haftalik kota tukenirken guvenilir ucretli
+# 2026-11-12: ZAI haftalik kota tukenirken guvenilir ucretli
 # yedek olarak eklendi). TEK MODEL DeepSeek V4.1 Flash: GLM 5.3 Flash listeden
-# cikarildi (2026-11-12 kullanici karari — "cift para oduyoruz"; i18n
+# cikarildi (2026-11-12 — "cift para oduyoruz"; i18n
 # kosularinda basarisiz GLM denemeleri de faturalanmisti). ZAI/Discovery'deki
 # ayni modellerden bagimsiz faturalanir.
 # NOT: Secret 2026-11-12 gecesi "MISRAL_API_KEY" (yazim hatasi) adiyla da
@@ -128,11 +128,11 @@ MISTRAL_BASE_URL = os.environ.get("MISTRAL_BASE_URL", "https://api.mistral.ai/v1
 MISTRAL_MODEL_TERCIH = [m.strip() for m in os.environ.get(
     "MISTRAL_MODELS", "deepseek-v4-1-flash-1017").split(",") if m.strip()]
 
-# intern-ai discovery servisi (2026-10-15, kullanici karari): ceviri hattindaki
+# intern-ai discovery servisi (2026-10-15): ceviri hattindaki
 # DISCOVERY hesabi bot'un icerik ureticilerine de baglandi. deepseek-v4-flash-0731
-# 2026-10-31'de kalkti; yerine deepseek-v4.1-flash-1017 geldi (kullanici bildirimi).
+# 2026-10-31'de kalkti; yerine deepseek-v4.1-flash-1017 geldi.
 # atria-dawn bu planda YOK (404 "not supported by TokenPlan") — listede yok.
-# NOT: tokenplan hesabi bilincli olarak BOT'A BAGLANMADI (kullanici karari —
+# NOT: tokenplan hesabi bilincli olarak BOT'A BAGLANMADI (
 # hesap kullanimlarini panelinden takip edip optimizasyonu kendisi yapiyor).
 DISC_API_KEY = os.environ.get("DISCOVERY_API_KEY", "")
 DISC_BASE_URL = os.environ.get("DISCOVERY_BASE_URL",
@@ -150,13 +150,13 @@ NVID_MODEL_TERCIH = [
     # Sira CANLI test ile dogrulandi (2026-09-25): once hizli+calisan modeller.
     # Kalite politikasi (2026-09): dusuk parametreli modeller (gemma-4-31b,
     # gpt-oss-20b) uydurma yaptigi icin cikarildi; yalnizca buyuk modeller.
-    # 2026-09-29 kullanici karari: glm-5.3 ailesi EN ONE — diger modeller
+    # 2026-09-29: glm-5.3 ailesi EN ONE — diger modeller
     # makro/derin raporlarda asiri sayi uyduruyor (34 duzeltme). NVIDIA
     # uzerindeki z-ai/glm-5.3(+flash) NIM kredisiyle ucretsiz; ZAI haftalik
     # kota paylasimi harcanmaz.
     "glm-5.3",                        # OK, 4.7 sn (alt dize eslesmesi glm-5.3-flash'i da yakalar — istenen)
     "nemotron-3-ultra-550b-a55b",     # ~550B MoE  (OK, 0.9 sn)
-    # 2026-10-21 kullanici istegi; NIM'deki tam kimlik nvidia/nemotron-3.5-super-vl-120b-a12b
+    # 2026-10-21; NIM'deki tam kimlik nvidia/nemotron-3.5-super-vl-120b-a12b
     # — alt dize eslesmesiyle yakalanir (VL ama metin istegi de kabul eder).
     "nemotron-3.5-super-vl",
     "nemotron-3-super-120b-a12b",     # 120B MoE   (OK, 7.5 sn)
@@ -166,18 +166,18 @@ NVID_MODEL_TERCIH = [
 
 # Model emekleme durumlarina karsi otomatik secim icin tercih siralari
 # (icerik eslesmesiyle bulunur; saglayici tam adlandirmayi degistirse de calisir).
-# Kalite politikasi (2026-09 kullanici karari): dusuk parametreli modeller
+# Kalite politikasi (2026-09): dusuk parametreli modeller
 # uydurma yaptigi icin TUM havuzlarda cikarildi; yalnizca buyuk modeller.
 GROQ_MODEL_TERCIH = ["gpt-oss-120b", "llama-4-maverick", "llama-3.3-70b-versatile"]
 CF_MODEL_TERCIH = ["llama-3.3-70b-instruct-fp8-fast", "llama-4-scout", "llama-3.3-70b-instruct", "llama-3.1-8b-instruct"]
 OR_MODEL_TERCIH = [
     "glm-5.2",                      # Z.ai GLM-5.2 (ucretsiz) — 2026-09-29: glm ailesi once
     "nemotron-3-ultra-550b-a55b",   # ~550B MoE (en buyuk ucretsiz)
-    "nemotron-3.5-super-vl",        # 2026-10-21 kullanici istegi (nvidia/nemotron-3.5-super-vl:free)
+    "nemotron-3.5-super-vl",        # 2026-10-21 (nvidia/nemotron-3.5-super-vl:free)
     "nemotron-3-super-120b-a12b",   # ~120B MoE
     "nemotron-3.5-lightning",       # 1M baglam
     "nex-n2.5-pro",
-    # 2026-10-21 kullanici istegiyle GERI eklendi (thinkingmachines/inkling:free).
+    # 2026-10-21 GERI eklendi (thinkingmachines/inkling:free).
     # ":free" suzgesi inkling-small'i dusurur. 2 Ekim'de 403 (agentic harness)
     # verip cikarilmisti; 403 tekrarlarsa bu satir yine cikarilir.
     "inkling",
@@ -188,18 +188,18 @@ OR_MODEL_TERCIH = [
    # istegiyle geri eklendi.)
 
 # Z.ai (GLM) model tercih sirasi — bot.py'deki tum Z.ai cagrilari bunu kullanir.
-# YALNIZCA glm-5.3-flash: kullanici karari (2026-09) — buyuk glm-5.3, ZCode'la
+# YALNIZCA glm-5.3-flash: (2026-09) — buyuk glm-5.3, ZCode'la
 # paylasilan haftalik kotayi hizla tukettigi icin kullanilmaz; 4.5/4.7 de
 # uydurma yaptigi icin cikarildi. ZAI_MODEL env ile override hala mumkun.
 ZAI_MODEL_TERCIH = ["glm-5.3-flash"]
 
-# Uydurma esigi (2026-09-29 kullanici karari): glm-5.3 ailesi disi modeller
+# Uydurma esigi (2026-09-29): glm-5.3 ailesi disi modeller
 # raporlarda asiri sayi uyduruyor (29.09 makro: 34 duzeltme). Derin/makro
 # analiz yollarinda dogrulama bu kadar duzeltme yapmak zorunda kalirsa yanit
 # reddedilip siradaki (GLM-oncelikli) model denenir.
 UYDURMA_ESIGI = int(os.environ.get("UYDURMA_ESIGI", "10"))
 
-# Yayin politikasi (2026-10-06 kullanici karari): bu hisseler sitede asla
+# Yayin politikasi (2026-10-06): bu hisseler sitede asla
 # olumlu degerlendirilmez / AL sinyali uretilmez. Teknik tarama puani ne
 # olursa olsun "genel" degerlendirme NÖTR'e cekilir; robot da AL adayi olarak
 # almaz (robot.py'deki KARA_LISTE kopyasi ile senkron tutulmali).
@@ -240,7 +240,7 @@ def _is_vlm_model(name: str) -> bool:
 AMD_MODEL_LIST = [AMD_MODEL] + [m for m in AMD_FALLBACK_MODELS if m != AMD_MODEL]
 if not AMD_INCLUDE_VLM:
     AMD_MODEL_LIST = [m for m in AMD_MODEL_LIST if not _is_vlm_model(m)]
-# 2026-10-06 kullanici karari: AMD havuzunda DeepSeek-V4-Flash (AMD_MODEL)
+# 2026-10-06: AMD havuzunda DeepSeek-V4-Flash (AMD_MODEL)
 # one gecsin. 2026-09-29'daki "GLM-5.3 once" siralamasi kaldirildi: AMD
 # galerisindeki GLM-5.3-Flash yogunluk limitine takiliyor (429, concurrency
 # 16; 2026-10-06 yoklamasi) ve zincir butcesini yiyor. Liste artik env
@@ -1259,7 +1259,7 @@ def _llm_call_ic(prompt, max_deneme=6, fallback_on_fail=True, sirasi=None, dogru
             logger.info("LLM cagrisi: %s model=%s deneme=%d/%d", etiket, model, deneme, max_deneme)
 
             # Z.ai glm-5.3-flash varsayilan olarak dusunur; bilincli olarak
-            # sinirlamiyoruz (kullanici tercihi: kalite once, "profesör modu").
+            # sinirlamiyoruz (kalite once, "profesör modu").
             # NOT: thinking "disabled" gondermek 400/1210 verir; coding ucu
             # parametresiz cagriyi dusunerek yanitlar.
             # intern-ai discovery'de ise tersi: deepseek ailesi "disabled"i kabul
@@ -3553,7 +3553,7 @@ def derin_analiz_yap(rapor_state, teknik_satirlar, borsapy_satirlar):
     uzun ve derinlemesine gunluk analizi uretir; sonunda onerilen hisseler
     tablosu (markdown) icerir. Anahtar SADECE sunucuda kalir, sayfaya
     gomulmez. Anahtar yoksa None doner."""
-    # 15.10 kullanici karari: discovery servisi (bol kotali hesap) oncelikli;
+    # 15.10: discovery servisi (bol kotali hesap) oncelikli;
     # anahtar yoksa eski Z.ai glm-5.3-flash yolu. Dusunme bu yolda bilincli
     # ACIK kalir (rapor kalitesi once; 600 sn butce zaten dusunmeye gore).
     anahtar = os.environ.get("DISCOVERY_API_KEY", "") or os.environ.get("ZAI_API_KEY", "")
@@ -3790,7 +3790,7 @@ def makro_analiz_yap(yedek_amd=False, snapshot=None):
     kisa = os.environ.get("STORM") == "1"
     if kisa:
         logger.info("[Makro Analiz] STORM modu: sayi alani daraltilmis prompt (uzunluk korunur).")
-    # 15.10 kullanici karari: discovery once (bol kotali hesap); yoksa eski
+    # 15.10: discovery once (bol kotali hesap); yoksa eski
     # Z.ai glm-5.3-flash yolu. Dusunme burada da ACIK (rapor kalitesi).
     anahtar = os.environ.get("DISCOVERY_API_KEY", "") or os.environ.get("ZAI_API_KEY", "")
     disc_mi = bool(os.environ.get("DISCOVERY_API_KEY", ""))
@@ -4252,7 +4252,7 @@ HISSE_ADLARI = {
 }
 
 
-# Sesli okunusu yazilisindan farkli olan kelimeler (kullanici karari 23.10:
+# Sesli okunusu yazilisindan farkli olan kelimeler (23.10:
 # "TCELL'i Türksel diye okusun"). Yayin HTML'i ve LLM istemleri resmi adi
 # kullanmaya devam eder; yalnizca _konusma_metni_normalize bu sozlugu uygular.
 _TTS_OKUNUS = {"TCELL": "Türksel", "Turkcell": "Türksel"}
@@ -4371,7 +4371,7 @@ def _metin_dogrula_ve_kaydet(metin, etiket="", snapshot=None, uydurma_esigi=None
     zorunda kaldigi sayi/isim sayisi esigi asarsa yanit REDDEDILIR (None
     doner) ve cagiran taraf siradaki modele gecer. Cerceve disindaki
     rakamlarin da uydurulmus olacagi varsayimiyla hareket edilir
-    (2026-09-29 kullanici karari: glm-5.3 disi modeller asiri uyduruyor;
+    (2026-09-29: glm-5.3 disi modeller asiri uyduruyor;
     ayni gunun makro analizinde 34 duzeltme yapilmak zorunda kalindi).
     """
     snapshot = snapshot or makro_snapshot_cek()
@@ -4606,7 +4606,7 @@ def _ses_metni_hazirla(html):
 
 def rapor_sesi_uret(html, date_str):
     """Raporu raporlar/{tarih}.mp3 olarak okur: EMA Lightning (yerel motor;
-    23.10 kullanici karari "raporlari okuyan da EMA olsun"), atarsa Edge-TTS
+    23.10 "raporlari okuyan da EMA olsun"), atarsa Edge-TTS
     (TTS_SESI). Basarisizlik rapor uretimini ASLA etkilemez (False doner)."""
     metin = _ses_metni_hazirla(html)
     if len(metin) < 200:
@@ -5475,7 +5475,7 @@ def _sayfa(title, icerik, aktif="raporlar", kok="", aciklama=None, yol=None, ld_
             "description": aciklama, "url": tam_url, "inLanguage": "tr",
             "isPartOf": {"@type": "WebSite", "name": SITE_ADI, "url": SITE_URL},
         }, ensure_ascii=False)
-    # 2026-11-04 (kullanici istegi): md aynasi kapsamindaki sayfalarda
+    # 2026-11-04: md aynasi kapsamindaki sayfalarda
     # footer'da LLM/ajanlar icin .md baglantisi gorunur olsun.
     md_footer = ""
     if yol and _md_ayna_mi(yol):
@@ -5654,7 +5654,7 @@ def paylas_html(metin, url):
     """Rapor/hisse sayfalarina kucuk sosyal paylasim rozetleri
     (X, Telegram, WhatsApp + baglanti kopyala). md aynasi kapsamindaki
     sayfalarda ayrica LLM/ajanlar icin .md baglantisi gosterilir
-    (2026-11-04 kullanici istegi: "llm ve md icin ayri baglanti")."""
+    (2026-11-04: "llm ve md icin ayri baglanti")."""
     import urllib.parse
     m = urllib.parse.quote_plus(metin)
     u = urllib.parse.quote_plus(url)
@@ -6081,7 +6081,7 @@ def rapor_sayfasi(html_icerik, date_str, baslik="Günlük Piyasa Raporu",
                   donus_etiket="Tüm raporlara dön"):
     if kok_yol is None:
         kok_yol = f"raporlar/{date_str}.html"
-    # Gorunur tarihler Turkce (kullanici karari, 2026-10-06); dosya adlari ve
+    # Gorunur tarihler Turkce (2026-10-06); dosya adlari ve
     # JSON-LD/makine alanlari ISO kalir (siralanabilir + schema.org zorunlusu).
     tr_tarih = _tr_tarih(date_str)
     if aciklama is None:
@@ -6484,7 +6484,7 @@ def _hub_kartlari(dosyalar, alt_etiket, suffix="", href_on="raporlar/"):
 
 
 def build_hub_sayfalari():
-    """Rapor turu basina arsiv-hub sayfalari yazar (2026-10-06 kullanici karari).
+    """Rapor turu basina arsiv-hub sayfalari yazar (2026-10-06).
 
     kok derin-analiz.html / makro-analiz.html artik 'en son raporun tam sayfasi'
     DEGIL; o ture ait tum raporlarin kart listesi (hub). En son raporun tam
@@ -6511,7 +6511,7 @@ def build_hub_sayfalari():
         ("makro-analiz.html", "makro", "Makro Analiz Arşivi", "Makro Analizler",
          "Haftalık makroekonomik değerlendirmelerin tamamı.",
          makro, "Makro analizi aç", "", "makro-analiz/"),
-        # 17.10 kullanici karari: haftasonu gundemi de digerleri gibi kendi
+        # 17.10: haftasonu gundemi de digerleri gibi kendi
         # hub'ina kavustu (kok haftasonu.html artik son bulten degil, arsiv listesi).
         ("haftasonu.html", "haftasonu", "Hafta Sonu Gündem Arşivi", "Hafta Sonu Gündemi",
          "Hafta sonu haberlerinden üretilen gündem değerlendirmeleri ve yeni hafta ajandalarının tamamı.",
@@ -6527,7 +6527,7 @@ def build_hub_sayfalari():
         with open(yol, "w", encoding="utf-8") as f:
             f.write(_sayfa(title, icerik, aktif, yol=yol, aciklama=aciklama))
 
-    # (2026-10-07 kullanici karari): /raporlar/ ara yolu KALDIRILDI — gunluk
+    # (2026-10-07): /raporlar/ ara yolu KALDIRILDI — gunluk
     # raporlar diger turler gibi kendi adiyla agac kurar: /raporlar (hub,
     # kok raporlar.html) + /raporlar/<tarih>.html. Eski /raporlar/* URL'leri
     # _redirects ile /raporlar tarafina 301'lenir.
@@ -6644,7 +6644,7 @@ def build_index_html(p, rapor_dosyalari, teknik_oneriler=None):
     derin_dosyalari = _html_dosyalari("derin-analiz")
     makro_dosyalari = _html_dosyalari("makro-analiz")
 
-    # 17.10 kullanici karari: tum bolumler 4 kart — 3 icerik + 1 HUB karti.
+    # 17.10: tum bolumler 4 kart — 3 icerik + 1 HUB karti.
     # "Daha fazla goster" dugmesi ve gizli grid kaldirildi; 4. kart dogrudan
     # hub sayfasina yonlendirir (raporlar.html), simetri bozulmaz.
     arsiv_bolumu = ""
@@ -6703,7 +6703,7 @@ def build_index_html(p, rapor_dosyalari, teknik_oneriler=None):
 
     # Derin analiz bolumu: guncel sayfa + arsivdeki son 3 analiz
     # (Aciklama tarihe referanslidir: "2 Ekim 2026 gununun derin analizi".)
-    # Guncel kart (2026-10-06 kullanici karari): "Guncel" yazar + tarih gosterir
+    # Guncel kart (2026-10-06): "Guncel" yazar + tarih gosterir
     # ve TikLANDIGINDA o tarihin TAM SAYFASINI acar (raporlar/...); kok
     # derin-analiz.html artik hub oldugu icin buraya baglanmaz.
     derin_bolumu = ""
@@ -6723,7 +6723,7 @@ def build_index_html(p, rapor_dosyalari, teknik_oneriler=None):
 <span class="sub">Piyasanın detaylı değerlendirmesi &rarr;</span></a>{derin_eski}</div>"""
 
     # Makro analiz bolumu: haftalik makro analizi — guncel sayfa + son 3 arsiv.
-    # Guncel kart (2026-10-06 kullanici karari): tarihli tam sayfaya gider; kok
+    # Guncel kart (2026-10-06): tarihli tam sayfaya gider; kok
     # makro-analiz.html hub oldugundan yalnizca arsiv HIC yoksa hub'a baglanir
     # (o durumda kart "Arsiv olusuyor" notu tasir).
     makro_eski = "".join(
@@ -6777,7 +6777,7 @@ def build_index_html(p, rapor_dosyalari, teknik_oneriler=None):
 <p style="margin:0 0 6px; color:var(--muted); font-size:12.5px">{PORTFOY_NOTU}</p>
 </div>"""
 
-    # 2026-11-08 (kullanıcı kararı): BIST 30 kapsam dizini — 30 hissenin adı
+    # 2026-11-08: BIST 30 kapsam dizini — 30 hissenin adı
     # ve bağlantısı ana sayfada; md aynasına ve ajan katmanına (llms.txt) taşınır.
     # 2026-11-11 (kullanıcı talebi): düz metin liste yerine tıklanabilir kutular —
     # statik fiyat/günlük % ticker.json'dan (JS'siz okuyucu için), canlıyı
@@ -8523,7 +8523,7 @@ def _temel_analiz_oto_html(kod):
     return (f"""<div class="card" style="margin:0 0 18px">
 <h3 style="margin:0 0 8px">🔎 Temel Analiz Özeti <span style="font-weight:400;color:var(--muted);font-size:12.5px">&middot; otomatik</span></h3>
 <ul style="margin:0; padding-left:18px; font-size:13.5px">{ogeler}</ul>
-<p style="margin:8px 0 0; color:var(--muted); font-size:11.5px">Kural tabanlı özet: İş Yatırım mali tabloları (TTM) ve TradingView temel verisinden sabit eşiklerle üretilir; LLM yok, uydurma riski yok. Yatırım tavsiyesi değildir.</p>
+<p style="margin:8px 0 0; color:var(--muted); font-size:11.5px">Kural tabanlı özet: İş Yatırım mali tabloları (TTM) ve TradingView temel verisinden sabit eşiklerle üretilir. Yatırım tavsiyesi değildir.</p>
 </div>""")
 
 
@@ -8852,7 +8852,7 @@ def build_hisse_html(kod, satir, haberler, sirket_haberleri=None, kap_uyarlari=N
 <p style="margin:6px 0 0"><a href="../raporlar.html">Günlük rapor arşivi &rarr;</a></p>
 <p style="margin:6px 0 0"><a href="../hisse/">📊 BIST 30 hisse merkezi — tüm hisseler, teknik sinyaller ve grafikler &rarr;</a></p>
 </div>"""
-    # 2026-11-08 (kullanıcı kararı): <title> şirket adını (unvan) taşır — GSC'de
+    # 2026-11-08: <title> şirket adını (unvan) taşır — GSC'de
     # "garanti bankası hisse" gibi ad-sorguları gerçek ve zayıf sıralıydı.
     # ≤60 kr guard: uzun unvanlarda (ör. TRMET) başlıkta yalnız kod kalır.
     _unvan = (_sirket_profilleri().get(kod) or {}).get("unvan") or ""
@@ -8893,7 +8893,7 @@ def _spor_haberi_mi(baslik):
 
 
 # Sirket adi gecse bile sirketle ILGISIZ yasam/gundem haberleri (25.10
-# kullanici bildirimi): olum haberi, cekilis sonuclari, voleybol ligi ve
+#): olum haberi, cekilis sonuclari, voleybol ligi ve
 # futbolcu gundemi, is ilani kalibi, magazin.
 _ALAKASIZ_HABER_DESENI = re.compile(
     r"\b(vefat\w*|cenaze\w*|merhum\w*|ba[şs] sa[ğg]l[ıi]ğ[ıi]|"
@@ -9026,7 +9026,7 @@ def _sirket_haberleri_yukle():
         return {}
     harita = {}
     # Ayni haber birkac sirketin anahtar kelimesine birden uyanabiliyor
-    # (or. 'Yapı Kredi ASELS ve BIMAS aldı' — 25.10 kullanici bildirimi):
+    # (or. 'Yapı Kredi ASELS ve BIMAS aldı' — 25.10):
     # haber yalnizca EN YENI eslesen sirkete konur, diger kartlardan dusurulur.
     gorulen = set()
     for k in sorted(kayitlar, key=lambda x: x.get("ts", 0), reverse=True):
@@ -9082,7 +9082,7 @@ def build_sirket_haberleri_html(haber_map, teknik_satirlar=None):
 
 def hisse_seri_jsonlari_yaz(teknik_satirlar):
     """Her hisse icin /seri/<KOD>.json yazar — fiyat-canli.js'in "Günlük Teknik
-    <KOD> – <Şirket> İncelemesi" bloğunun kaynağı (2026-11-11 kullanıcı kararı:
+    <KOD> – <Şirket> İncelemesi" bloğunun kaynağı (2026-11-11: 
     dil hisse sayfalarında günlük kısa teknik inceleme; blok piyasa açılmadan
     üretilmiş kapanış serisinden hesaplanır ve gün boyu sabit kalır).
 
@@ -9999,7 +9999,7 @@ function terimSuz() {{
         return f"<div class='card terim-oge' data-ara='{anahtar}' style='margin:10px 0; padding:12px 16px'>{govde}</div>"
 
     # --- 1) Terimler ve Tanımlar (genel ekonomi sözlüğü) ---
-    # 2026-10-27 kullanıcı kararı: 1 MB'lık tek sayfa harf-grubu sayfalarına
+    # 2026-10-27: 1 MB'lık tek sayfa harf-grubu sayfalarına
     # bölünür — hub (terimler.html: tanıtım + grup çubuğu + aramalı terim adı
     # indisi) + terimler/<slug>.html (tablo: terim_gruplari.py). Kart anchor
     # id'leri TR veri sırasından üretilir; i18n çevirisi id'ye dokunmaz, dil
@@ -10183,7 +10183,7 @@ yatırım tavsiyesi değildir.</p>
                           + (f" <span style='color:var(--muted)'>({v['ornek_en']})</span>" if v.get("ornek_en") else "")
                           + "</p>")
             # Diger dillerdeki tanimlar (kaynak: denetlenmis autoclaw setleri).
-            # 25.10'da agirlik nedeniyle cikarilmisti; kullanici karariyla
+            # 25.10'da agirlik nedeniyle cikarilmisti; yla
             # GERI getirildi — icerik silinmez, ayri sayfaya tasınmaz.
             for dil_kod, dil_etiket in (("de", "DE"), ("ru", "RU"), ("zh", "中文")):
                 if v.get(dil_kod):
@@ -10785,8 +10785,8 @@ def site_arama_json_yaz(rapor_dosyalari):
     # etiketi unvan ile zenginlestirilir ("ASELS — Aselsan — Hisse Yorumu ve
     # Teknik Analizi") + dizinSonuclari hisse baslik primi (+60). Sayfa
     # <title>'i O GUN bilinçli degistirilmedi ("istenirse ayrı is"); unvan
-    # kurali diye bir kullanıcı kararı kaydi YOK (2026-11-08 duzeltme: eski
-    # yorum bunu "kullanici karari" diye yanlis etiketlemisti).
+    # kurali diye bir kaydi YOK (2026-11-08 duzeltme: eski
+    # yorum bunu "" diye yanlis etiketlemisti).
     # URL bilinçli olarak 'hisse/...' yazilir: os.path.join Windows'ta ters bolu
     # uretir ve JSON'a boyle sinir (yerel kosta bozuk baglanti, CI'da dogru).
     _profiller = _sirket_profilleri()
@@ -10819,7 +10819,7 @@ def sitemap_ve_robots_yaz(rapor_dosyalari):
     """Arama motorlari icin robots.txt ve sitemap.xml uretir.
     Tarihli arsiv sayfalarinin lastmod'u dosya adindaki yayin tarihidir;
     statik ve hisse sayfalarinda icerik ozeti degismedikce lastmod ilerlemez.
-    2026-11-10 (kullanici karari: dil sayfalarini ne siliyorsa o duzeltilecek):
+    2026-11-10 (dil sayfalarini ne siliyorsa o duzeltilecek):
     kok sitemap.xml'in iki yazari var — bu islev (yalniz-TR yazan) ve i18n'in
     kataloglayicisi sitemap_guncelle (tam haritayi yazan). 22-23 Ekim'den
     beri her sabah BU ISLEVIN yalniz-TR yazimi, gece eklenen ~800 dil
@@ -10917,7 +10917,7 @@ def sitemap_ve_robots_yaz(rapor_dosyalari):
         f.write("User-agent: *\nAllow: /\n\n"
                 f"Sitemap: {SITE_URL}sitemap.xml\n")
     logger.info("[SEO] sitemap.xml (%d URL) ve robots.txt yazildi", len(url_blokleri))
-    # 2026-11-10 (kullanici karari: tum sayfalar sitemapte olmali): yalniz-TR
+    # 2026-11-10 (tum sayfalar sitemapte olmali): yalniz-TR
     # yaziminin ardindan i18n'in kataloglayicisi calisir; kok sitemap'e dil
     # <url> bloklari + hreflang alternatifleri EKLENIR. 22-23 Ekim'den beri her
     # sabah gunluk kosu bu katmani siliyordu (flip-flop); artik her koşuda
@@ -11101,7 +11101,7 @@ if __name__ == "__main__":
     tz = zoneinfo.ZoneInfo("Europe/Istanbul")
     date_str = datetime.now(tz).strftime('%Y-%m-%d')
 
-    # Hafta sonu kapisi (2026-11-01 kullanici karari): 1 Kasim Pazar raporu,
+    # Hafta sonu kapisi (2026-11-01): 1 Kasim Pazar raporu,
     # daily.yml'deki force denetimi hafta-sonu denetiminden once geldigi icin
     # elle tetiklemeyle uretildi. Kapinin gercek yeri uretimin kendisidir:
     # Cmt/Paz gunlerinde gunluk rapor (LangGraph LLM zinciri + TTS) hic

@@ -16,7 +16,7 @@ Kaynak veriler: bot._LLM_SON_BASARI (basarili cagri kimligi),
 bot._LLM_TOKEN_SAYAC (kosu toplami), bot.DOGRULAMA_IST (dogrulama
 duzeltme sayilari).
 
-KAPSAM (2026-11-12, kullanici istegi: tum LLM harcamalari deftere yazsin):
+KAPSAM (2026-11-12: tum LLM harcamalari deftere yazsin):
 gunluk, derin, makro, egitim, haftasonu, radyo, hisse-degerlendirme ve
 ceviri (i18n'in bot.llm_call disindaki kendi zinciri) satirlari yazilir.
 Bilincli kapsam disi: i18n_kalite_testi.py + nvidia_hiz_testi.py

@@ -441,7 +441,6 @@ document.addEventListener('keydown', function(e) { if (e.key === 'Escape') tvKap
   var seriBayat = 0;     // seri kac gun eski (0 = taze)
   var seriDeneme = 0;    // artan bekleme icin deneme sayaci
 
-  /* ---- gostergeler: bot.py'deki _ema / _wave_trend / regresyon ile birebir ---- */
   function ema(degerler, periyot) {
     var a = 2 / (periyot + 1), out = [], e = NaN, basladi = false;
     for (var i = 0; i < degerler.length; i++) {
@@ -514,7 +513,6 @@ document.addEventListener('keydown', function(e) { if (e.key === 'Escape') tvKap
             wt: wt, konum: konum, r: r, genel: genel};
   }
 
-  /* ---- bicimlendirme: _ts / _ty / _ts0 ile ayni ---- */
   function sayi(x, hane) {
     return x.toLocaleString('tr-TR', {minimumFractionDigits: hane, maximumFractionDigits: hane});
   }
@@ -527,7 +525,6 @@ document.addEventListener('keydown', function(e) { if (e.key === 'Escape') tvKap
          : (s === 'SAT' || s === 'GÜÇLÜ SAT' || s === 'TEPEDE SAT') ? 'neg' : '';
   }
 
-  /* ---- isi haritasi + sektor ---- */
   function hucreRengi(d) {
     var a = Math.min(0.15 + Math.abs(d) / 3.0 * 0.80, 0.92);
     return 'rgba(' + (d >= 0 ? '4,120,87' : '185,28,28') + ',' + a.toFixed(2) + ')';
@@ -759,8 +756,6 @@ function temaDegistir() {
   var isaretli = null, bekleyen = null, planlandi = false;
   var onbellek = new WeakMap();
 
-  /* En yakin yatay kaydirilabilir ust oge. Sonuc WeakMap'te tutulur: fare bir
-     tablonun uzerinde gezerken her karede yeniden yerlesim olcumu yapilmasin. */
   function kaydirilabilir(el) {
     var yol = [], bulunan = null;
     while (el && el.nodeType === 1 && el !== document.body && el !== document.documentElement) {
@@ -776,8 +771,6 @@ function temaDegistir() {
     return bulunan;
   }
 
-  /* Imlec ipucu: fare kaydirilabilir bir alana girdiginde grab imleci.
-     Kare basina en fazla bir tarama yapilir. */
   function imlec(e) {
     bekleyen = e.target;
     if (planlandi) return;
@@ -832,7 +825,6 @@ function temaDegistir() {
   document.addEventListener('pointerup', bitir);
   document.addEventListener('pointercancel', bitir);
 
-  /* Surukleme sonrasi baglanti tiklamasi sayilmasin. */
   document.addEventListener('click', function (e) {
     if (!yut) return;
     yut = false;
@@ -840,14 +832,12 @@ function temaDegistir() {
     e.stopPropagation();
   }, true);
 
-  /* Baglantinin native suruklenmesi (hayalet gorsel) tut-sur'u bozmasin. */
   document.addEventListener('dragstart', function (e) {
     if (k) e.preventDefault();
   });
 
   document.addEventListener('pointerover', imlec);
 
-  /* Yerlesim degisince olcum onbellegi gecersiz. */
   function tazele() { onbellek = new WeakMap(); }
   window.addEventListener('resize', tazele);
   window.addEventListener('load', tazele);
@@ -867,7 +857,6 @@ function temaDegistir() {
     if (!iz) return null;
     kilit++;   // kendi DOM yazimlarimiz gozcuya yakalanmasin
     try {
-      // Onceki cogaltmalarimizi at; periyot her zaman sunucudan gelen icerik olsun.
       var ekler = iz.querySelectorAll('.ticker-ek');
       for (var i = 0; i < ekler.length; i++) ekler[i].parentNode.removeChild(ekler[i]);
       var tek = iz.innerHTML;
@@ -925,8 +914,6 @@ function temaDegistir() {
     requestAnimationFrame(adim);
   }
 
-  // Guvenlik agi: konum her karede yazildigi icin normalde tetiklenmez. Yine de
-  // serit bandi kapatmiyorsa (tarayici kaymasi) yeniden kurulur.
   var sonKur = 0;
   function denetle() {
     for (var i = 0; i < kayitlar.length; i++) {
@@ -950,8 +937,6 @@ function temaDegistir() {
   window.addEventListener('orientationchange', yeniden);
   window.addEventListener('load', yeniden);
 
-  // Serit icerigi fetch ile sonradan yenileniyor (5 dk). Icerik degisince
-  // periyot yeniden olculmeli.
   if (window.MutationObserver) {
     var gozcu = new window.MutationObserver(function () {
       if (kilit) return;

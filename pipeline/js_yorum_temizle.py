@@ -1,6 +1,6 @@
 """dist/ altindaki HTML sayfalarinda <script> bloklarindaki JS yorumlarini siler.
 
-Amac: gelistirici notlari (tarih, kullanici karari, denetim kaydi, eski hata
+Amac: gelistirici notlari (tarih, denetim kaydi, eski hata
 anlatimi) yayina cikmasin. Yalnizca <script> govdesi islenir; JSON-LD semalari
 ve <style> bloklari dokunulmaz.
 

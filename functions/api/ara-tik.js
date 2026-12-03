@@ -2,7 +2,7 @@
 // /ara sayfasındaki sonuç bağlantısına tıklanınca navigator.sendBeacon ile
 // çağrılır: {kayit, sira, url}. kayit, ilgili aramanın arama_gunluk.kayit
 // kimliğidir → hangi sorguda hangi sıradaki sonucun tıklandığı fine-tune
-// verisi olarak birikir (IP/kimlik/oturum YOK — kullanıcı kararı 2026-11-03).
+// verisi olarak birikir (IP/kimlik/oturum YOK — 2026-11-03).
 // Yazma işlemi waitUntil ile yanıttan sonra yapılır; istemciyi bekletmez.
 
 const TIK_UST = "https://borsa-raporlari-web.pages.dev/api/ara-tik";

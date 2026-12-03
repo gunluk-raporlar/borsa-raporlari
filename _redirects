@@ -1,9 +1,11 @@
 # Yandex botlarinin yanlis birlestirdigi cift-URL yollarini dogru sayfaya yonlendir.
 # Ornek hatali taranan yol: /https://borsa-raporlari.pages.dev/hisse/GUBRF
-# Botlar // 'yi bazen / 'ye indirger; iki bicim de kapsanir.
-/https://borsa-raporlari.pages.dev/*  /:splat  301
+# Cloudflare istek yolunu eslesmeden ONCE // -> / indirger; kaynak yalniz
+# tek-slash bicimiyle yazilir. Cift-slash yazilmis iki kural (https:// ve
+# http://) hicbir zaman eslesmiyordu — 2026-12-03 canli test: /http://... ve
+# /http:/... 404, /https://... ana sayfa. http:// oneki hic kapsanmiyordu.
 /https:/borsa-raporlari.pages.dev/*   /:splat  301
-/http://borsa-raporlari.pages.dev/*   /:splat  301
+/http:/borsa-raporlari.pages.dev/*    /:splat  301
 
 # 2026-11-07 slug göçü: portfolio -> portfoy (TR), ru portfel, zh touzizuhe.
 # en/de "portfolio" adını korur (zaten o dilin kelimesi); /portfolio.json veri

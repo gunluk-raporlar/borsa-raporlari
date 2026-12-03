@@ -4,7 +4,7 @@
 Her Cumartesi ve Pazar bir ders islenir (hafta ici ASLA calismaz):
 - MUFREDAT: onceden tanimli konu listesinden hafta/dogun sayisina gore sirayla secilir
   (deterministik -> ayni konu tekrar etmez; 2026-10-24'te 56 konu = 28 haftalik donem).
-  Icerik politikasi (kullanici karari): turev/vadeli/kaldiracli islem konulari
+  Icerik politikasi: turev/vadeli/kaldiracli islem konulari
   mufredata girmez.
 - ICERIK: buyuk LLM (Z.ai GLM, yoksa sablon) konuyu ogretir: nedir, neden onemli,
   nasil okunur, gercek BIST verisiyle ornek, sik hatalar, mini test, ozet.
@@ -12,7 +12,7 @@ Her Cumartesi ve Pazar bir ders islenir (hafta ici ASLA calismaz):
 - YAYIN: haftasonu-egitimi.html (guncel ders) + arsiv haftasonu-egitimi/<tarih>.html.
 - KIMLIK: Egitmen yapay zekâdir; gercek kisi/kurum degildir, unvan taklidi yok.
   "kurgusal" ifadesi kullanıcıya dönük metinlerde kullanılmaz — profesyonel
-  dil tercihi (2026-11-08 kullanıcı kararı); kimlik dürüstlüğü etiketlerle verilir.
+  dil tercihi (2026-11-08); kimlik dürüstlüğü etiketlerle verilir.
 - UYARI: egitim amaclidir, yatirim tavsiyesi degildir.
 
 Test icin: TARIH_SIM=YYYY-MM-DD ve SKIP_LLM=1 ortam degiskenleri.
@@ -95,7 +95,7 @@ MUFREDAT = [
     ("Sharpe oranı ve risk-getiri", "Portföy", "Birim riske düşen fazladan getiri; strateji kıyaslamasında neyi anlatır, neyi anlatmaz."),
     ("Kademeli alım (DCA)", "Portföy", "Tek seferde almak mı, zamanda yaymak mı; ortalama maliyet mantığı."),
     ("Davranışsal hatalar: panik ve FOMO", "Portföy", "Kayıptan kaçınma, sürü psikolojisi; kuralın insana üstünlüğü."),
-    # ---- 2026-10-24 SPL paralel blok (kullanıcı kararı): eksik SPL dersleri
+    # ---- 2026-10-24 SPL paralel blok eksik SPL dersleri
     # temel duzeyde eklenir; TUREV/VADELI/KALDIRAC konulari MUFREDATA GIREMEZ
     # (kullanici: "borsanin kumar olan tarafi olmasin" — kalici icerik politikasi).
     ("Sermaye Piyasası Kanunu ve SPK", "Mevzuat", "Piyasayı kim düzenler, yatırımcı hangi haklara ve korumalara sahiptir; kanunun temel mantığı."),
@@ -491,7 +491,7 @@ def main():
     )
     with open(os.path.join(ARSIV_DIR, f"{tarih}.html"), "w", encoding="utf-8") as f:
         f.write(alt_html)
-    # 2026-10-06 kullanici karari: kok haftasonu-egitimi.html artik 'guncel ders'
+    # 2026-10-06: kok haftasonu-egitimi.html artik 'guncel ders'
     # degil, tum derslerin kart listesi (hub). Arsiv yazildiktan SONRA hub
     # yeniden yazilir ki bugunun dersi listede ilk kart olsun.
     bot.build_hub_sayfalari()

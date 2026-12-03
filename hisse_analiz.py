@@ -300,7 +300,7 @@ def bilanco_tablosu_html(kod):
     satirlar.sort(key=lambda s: _donem_sirala(s.get("donem")), reverse=True)
     harita = {s["donem"]: s for s in satirlar}
     guncelleme = veri.get("bilanco_guncelleme") or ""
-    guncelleme_bit = f" &middot; son çekim: {guncelleme}" if guncelleme else ""
+    guncelleme_bit = f"&middot; son çekim: {guncelleme}" if guncelleme else ""
 
     satis_ad = "Net Faiz Geliri" if banka else "Satış Gelirleri"
     varlik_ad = "Toplam Aktifler" if banka else "Toplam Varlıklar"
@@ -333,7 +333,7 @@ def bilanco_tablosu_html(kod):
              + "".join(govde) + "</table></div>")
     return f"""
 <div class="card" style="margin-top:14px">
-<h3 style="margin:0 0 4px">📋 Açıklanan Bilançolar <span style="font-weight:400; color:var(--muted); font-size:12.5px">&middot; elle eklenen mali tablo özeti{guncelleme_bit}</span></h3>
+<h3 style="margin:0 0 4px">📋 Açıklanan Bilançolar <span style="font-weight:400; color:var(--muted); font-size:12.5px">{guncelleme_bit}</span></h3>
 {tablo}
 <p style="margin:8px 0 0; color:var(--muted); font-size:12px">Gelir tablosu kalemleri ({satis_ad.lower()} ve net kâr) yıl başından itibaren kümülatiftir; bilanço kalemleri dönem sonu bakiyesidir. Kaynak: {veri.get('kaynak', 'İş Yatırım mali tabloları')}.</p>
 </div>"""
@@ -366,7 +366,7 @@ def degerlendirmeler_html(kod):
     uyari = ""
     if re.match(r"^\d{4}-\d{2}-\d{2}$", tarih):
         y, a, g = tarih.split("-")
-        tarih_bit = f" &middot; son güncelleme: {g}.{a}.{y}"
+        tarih_bit = f"&middot; son güncelleme: {g}.{a}.{y}"
         # 2026-11-08 (ajan tazeliği): değerlendirme prose'ı yazıldığı günün
         # fiyatıyla konuştuğundan ("... 380,75 TL'den işlem görüyor") ajan onu
         # güncel fiyat sanabiliyordu — tarih uyarısı metnin hemen üstünde durur.
@@ -377,7 +377,7 @@ def degerlendirmeler_html(kod):
                  f'<a href="/ticker.json">ticker.json</a>.</p>')
     return f"""
 <div class="card" style="margin-top:14px">
-<h3 style="margin:0 0 2px">📝 Değerlendirmeler <span style="font-weight:400; color:var(--muted); font-size:12.5px">&middot; elle hazırlanır{tarih_bit}</span></h3>
+<h3 style="margin:0 0 2px">📝 Değerlendirmeler <span style="font-weight:400; color:var(--muted); font-size:12.5px">{tarih_bit}</span></h3>
 {uyari}
 {''.join(govde)}
 <p style="margin:10px 0 0; color:var(--muted); font-size:12px">Bu bölüm elle güncellenir; bilgilendirme amaçlıdır, yatırım tavsiyesi değildir.</p>

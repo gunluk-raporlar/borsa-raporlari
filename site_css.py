@@ -1,4 +1,4 @@
-"""Site CSS'i TEK KAYNAK (2026-10-22 architect onerisi, kullanici onayi).
+"""Site CSS'i TEK KAYNAK (2026-10-22 architect onerisi).
 
 BASE_CSS yalnizca burada yasar: bot.py buradan import eder ve style.css dosyasini
 yazar; robot.py ve muhasebe_diller.py surum damgasini (CSS_SURUM) buradan alir.
@@ -21,12 +21,12 @@ a { color:var(--accent); }
 .topbar .brand { color:#fff; text-decoration:none; font-weight:700; font-size:18px; }
 .topbar nav a { color:#cbd5e1; text-decoration:none; font-size:14px; }
 .topbar nav a:hover, .topbar nav a.active { color:#fff; }
-/* 2026-10-22 (kullanici karari): iki yan bosluk ESIT olsun — kaydirma cubugu
+/* 2026-10-22: iki yan bosluk ESIT olsun — kaydirma cubugu
    sagda ~17px kapladigi icin icerik soldan kayiyordu (olcum: sol 412 / sag 428).
    scrollbar-gutter iki tarafa da simetrik pay ayirir; tum ortalanmis icerik
    (.wrap, .topbar .inner, kartlar) bu hizaya oturur. */
 html { scrollbar-gutter: stable both-edges; }
-/* 2026-10-22 (kullanici karari): menu soldan baslar; ogeler normal boslukla
+/* 2026-10-22: menu soldan baslar; ogeler normal boslukla
    yan yana akar, dolan satir yeniden SOL KENARDAN baslar — satirlar araya
    buyuk bosluklar birakilarak yayilmaz; ogeler parca parca kirilmaz. */
 .topbar nav { display:flex; flex-wrap:wrap; align-items:center; gap:4px 20px; }
@@ -142,7 +142,7 @@ body { overflow-x: hidden; }
 .tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .tbl-wrap table { min-width: 760px; }   /* genis tablolar kart icinde yatay kayar */
 .report table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
-/* ---- 2026-11-17 (kullanici bildirimi): yatay kaydirilabilir alanlar masaustunde
+/* ---- 2026-11-17: yatay kaydirilabilir alanlar masaustunde
    fare ile kullanissizdi — kaydirma cubugu alanin EN ALTINDA oldugu icin once
    asagi inmek, sonra cubugu tutup suruklemek gerekiyordu. Cozum: alani fare ile
    tut-sur (drag-to-pan). .tbl-kaydir sinifini JS ekler; sabit bir secici listesi
