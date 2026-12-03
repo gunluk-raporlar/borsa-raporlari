@@ -1,4 +1,12 @@
 {
+"/": {
+"ozet": "3e6edf13c4376718",
+"tarih": "2026-12-03"
+},
+"borsapy-analiz": {
+"ozet": "4845b69292c2272a",
+"tarih": "2026-12-03"
+},
 "de/begriffe/a-b": {
 "ozet": "c2ca839289d5b968",
 "tarih": "2026-12-03"
@@ -55,6 +63,10 @@
 "ozet": "92d7d13b59644917",
 "tarih": "2026-12-03"
 },
+"derin-analiz": {
+"ozet": "666cd17e50c7e92b",
+"tarih": "2026-12-03"
+},
 "en/terms/a-b": {
 "ozet": "7ede86e22c434116",
 "tarih": "2026-12-03"
@@ -93,6 +105,234 @@
 },
 "en/terms/t-z": {
 "ozet": "f0a65a3d03c231b9",
+"tarih": "2026-12-03"
+},
+"gizlilik": {
+"ozet": "5d13887e8f9a18d8",
+"tarih": "2026-12-03"
+},
+"haberler": {
+"ozet": "605b3c804d81f21f",
+"tarih": "2026-12-03"
+},
+"haftasonu": {
+"ozet": "e202ed6dd9ec092e",
+"tarih": "2026-12-03"
+},
+"hisse/": {
+"ozet": "2ae80a3389efeae7",
+"tarih": "2026-12-03"
+},
+"hisse/AEFES": {
+"ozet": "4a1867f3afc13cec",
+"tarih": "2026-12-03"
+},
+"hisse/AKBNK": {
+"ozet": "4d5e84d915e4e4a8",
+"tarih": "2026-12-03"
+},
+"hisse/ASELS": {
+"ozet": "71e6df646be6442f",
+"tarih": "2026-12-03"
+},
+"hisse/ASTOR": {
+"ozet": "2de0deed4e5f40b1",
+"tarih": "2026-12-03"
+},
+"hisse/BIMAS": {
+"ozet": "4a5c2f528ca15082",
+"tarih": "2026-12-03"
+},
+"hisse/EKGYO": {
+"ozet": "e09438321ea0d21f",
+"tarih": "2026-12-03"
+},
+"hisse/ENKAI": {
+"ozet": "14536d821c395586",
+"tarih": "2026-12-03"
+},
+"hisse/EREGL": {
+"ozet": "9395cbd0f45670ff",
+"tarih": "2026-12-03"
+},
+"hisse/FROTO": {
+"ozet": "0d59d2319707b6f2",
+"tarih": "2026-12-03"
+},
+"hisse/GARAN": {
+"ozet": "f8784885f2f81ca2",
+"tarih": "2026-12-03"
+},
+"hisse/GUBRF": {
+"ozet": "cf24fce1beae8d57",
+"tarih": "2026-12-03"
+},
+"hisse/ISCTR": {
+"ozet": "33fec4dc9206121e",
+"tarih": "2026-12-03"
+},
+"hisse/KCHOL": {
+"ozet": "0203c5436237da66",
+"tarih": "2026-12-03"
+},
+"hisse/KRDMD": {
+"ozet": "b8be1723b48fc66c",
+"tarih": "2026-12-03"
+},
+"hisse/MGROS": {
+"ozet": "b03a190890150f17",
+"tarih": "2026-12-03"
+},
+"hisse/PETKM": {
+"ozet": "318d726d62426f43",
+"tarih": "2026-12-03"
+},
+"hisse/PGSUS": {
+"ozet": "d0bebc9523fc80bc",
+"tarih": "2026-12-03"
+},
+"hisse/SAHOL": {
+"ozet": "3d5e3899ba57d0f3",
+"tarih": "2026-12-03"
+},
+"hisse/SASA": {
+"ozet": "c36572c7c6cb8f50",
+"tarih": "2026-12-03"
+},
+"hisse/SISE": {
+"ozet": "7f38522b2a3904e6",
+"tarih": "2026-12-03"
+},
+"hisse/TAVHL": {
+"ozet": "f546d27558f2b344",
+"tarih": "2026-12-03"
+},
+"hisse/TCELL": {
+"ozet": "bb981441b91e16f1",
+"tarih": "2026-12-03"
+},
+"hisse/THYAO": {
+"ozet": "a1de859d2e34129e",
+"tarih": "2026-12-03"
+},
+"hisse/TOASO": {
+"ozet": "e5e18c506b1c5837",
+"tarih": "2026-12-03"
+},
+"hisse/TRALT": {
+"ozet": "d467f6b2fa9cd22b",
+"tarih": "2026-12-03"
+},
+"hisse/TRMET": {
+"ozet": "f915197ae03dc9b8",
+"tarih": "2026-12-03"
+},
+"hisse/TTKOM": {
+"ozet": "defdc46d2b5a7f18",
+"tarih": "2026-12-03"
+},
+"hisse/TUPRS": {
+"ozet": "0dcf7ca5251a503e",
+"tarih": "2026-12-03"
+},
+"hisse/VAKBN": {
+"ozet": "5081396285cced89",
+"tarih": "2026-12-03"
+},
+"hisse/YKBNK": {
+"ozet": "ee99c704c748879c",
+"tarih": "2026-12-03"
+},
+"makro-analiz": {
+"ozet": "1ea485f3523ee464",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri": {
+"ozet": "1e476108c80e545d",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/A": {
+"ozet": "734fdb5b0a18b5db",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/B": {
+"ozet": "00671e071794030a",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/C": {
+"ozet": "446b68ceb889260f",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/D": {
+"ozet": "7a417a7b9984120b",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/E": {
+"ozet": "31f7c7acf32d6db5",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/G": {
+"ozet": "2a87fa59d18f1129",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/H": {
+"ozet": "bc317accb5af3183",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/I": {
+"ozet": "289fdc4eb04aa839",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/J": {
+"ozet": "e959756e1132b6a3",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/M": {
+"ozet": "0d61388861fb14ce",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/O": {
+"ozet": "feccc954f9be10d3",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/P": {
+"ozet": "b1b53ee19281c581",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/Q": {
+"ozet": "5531a454c3fa3e4e",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/S": {
+"ozet": "f6bd9192be7e9f8b",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/T": {
+"ozet": "e8345c2de7d1d746",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/U": {
+"ozet": "319120adbdac8305",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/V": {
+"ozet": "26c8830fc4b0fb30",
+"tarih": "2026-12-03"
+},
+"muhasebe-terimleri/Y": {
+"ozet": "bbbc5b23b938f8d3",
+"tarih": "2026-12-03"
+},
+"portfoy": {
+"ozet": "8658e15be480b697",
+"tarih": "2026-12-03"
+},
+"radyo/": {
+"ozet": "25821137d53a9b50",
+"tarih": "2026-12-03"
+},
+"raporlar": {
+"ozet": "9cddfff2c8a1886b",
 "tarih": "2026-12-03"
 },
 "ru/terminy/a-b": {
@@ -161,6 +401,66 @@
 },
 "ru/terminy/zh-i": {
 "ozet": "a034653dfcfc344a",
+"tarih": "2026-12-03"
+},
+"sinyal-karnesi": {
+"ozet": "89c2d796db80b71f",
+"tarih": "2026-12-03"
+},
+"sirket-haberleri": {
+"ozet": "b13b06328b529923",
+"tarih": "2026-12-03"
+},
+"sozluk": {
+"ozet": "668a684b43fbdf13",
+"tarih": "2026-12-03"
+},
+"takvim": {
+"ozet": "998a4c09b0541b0d",
+"tarih": "2026-12-03"
+},
+"teknik-analiz": {
+"ozet": "dc9884f1c166e783",
+"tarih": "2026-12-03"
+},
+"temettu": {
+"ozet": "703eb19ae97db7e2",
+"tarih": "2026-12-03"
+},
+"terimler": {
+"ozet": "6784b4ad8759f039",
+"tarih": "2026-12-03"
+},
+"terimler/a-b": {
+"ozet": "e45eedcc415cf426",
+"tarih": "2026-12-03"
+},
+"terimler/c-d": {
+"ozet": "d5ac52e30643a979",
+"tarih": "2026-12-03"
+},
+"terimler/e-f": {
+"ozet": "5a9f45abce78daa8",
+"tarih": "2026-12-03"
+},
+"terimler/g-i": {
+"ozet": "713df337ac5040ce",
+"tarih": "2026-12-03"
+},
+"terimler/j-m": {
+"ozet": "925a4da1541f1e63",
+"tarih": "2026-12-03"
+},
+"terimler/n-p": {
+"ozet": "77f76a733e73ea02",
+"tarih": "2026-12-03"
+},
+"terimler/r-s": {
+"ozet": "8aaa3fbe6851cf3f",
+"tarih": "2026-12-03"
+},
+"terimler/t-z": {
+"ozet": "2a4e9bb075b1d42e",
 "tarih": "2026-12-03"
 },
 "zh/shuyu/a-b": {
