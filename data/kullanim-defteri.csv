@@ -294,3 +294,4 @@
 2026-12-03,16:03,ceviri,NVIDIA,nvidia/nemotron-3-ultra-550b-a55b,381,83413,123067,-,0,,hayir,"NVIDIA/nvidia/nemotron-3-ultra-550b-a55bx246(44943+93835), MISTRAL/deepseek-v4-1-flash-1017x106(30443+6981), NVIDIA/nvidia/nemotron-3.5-super-vl-120b-a12bx24(6466+17741), NVIDIA2/nvidia/nemotron-3-ultra-550b-a55bx5(1561+4510)",83413,123067
 2026-12-03,16:25,ceviri,NVIDIA,nvidia/nemotron-3-ultra-550b-a55b,544,152363,48181,-,0,,hayir,"MISTRAL/deepseek-v4-1-flash-1017x515(143401+30850), NVIDIA/nvidia/nemotron-3-ultra-550b-a55bx29(8962+17331)",152363,48181
 2026-12-03,20:10,radyo,ZAI,glm-5.3-flash,1,3296,8000,-,0,,hayir,,3296,8000
+2026-12-04,08:24,gunluk,MISTRAL,deepseek-v4-1-flash-1017,1,2672,931,4.8,1,toplam_metin=1,hayir,MISTRAL/deepseek-v4-1-flash-1017x8,87558,8893
