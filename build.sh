@@ -297,8 +297,27 @@ for l in en de ru zh; do
   find "dist/$l" -maxdepth 1 -name 'elle_*.json' -delete 2>/dev/null || true
   find "$l" -maxdepth 1 -name 'elle_*.json' -delete 2>/dev/null || true
 done
+
+# 2026-12-04: dil kopyalarindaki i18n onbellegi dist'e giriyordu ve tek basina
+# 25 MiB'i astiginda Cloudflare Pages dagitimi TAMAMEN dusuyordu (ilk vaka:
+# 04.12 10:58, en/de/ru/zh/i18n-cache.json = 26.256.071 bayt; site 09:21'de
+# dondu, derin analiz dahil hicbir icerik yayina cikmadi). Kok kopyalar yukarida
+# siliniyor; dil kopyalari da burada silinmeli.
+for l in en de ru zh; do
+  rm -f "dist/$l/i18n-cache.json" "dist/$l/i18n-elle.json" 2>/dev/null || true
+done
 rm -rf data pipeline web docs logs ajan-uyumlulugu .github __pycache__ kalite
 rm -f *.py *.bak *.patch *.zip joblog.txt README.md requirements.txt \
       i18n-cache.json i18n-elle.json elle_*.json 2>/dev/null || true
+
+# 2026-12-04: Cloudflare Pages tek dosya siniri 25 MiB (26.214.400 bayt).
+# Sinir asilirsa dagitim sessizce "Build failed" olur ve site eski surumde
+# kalir; bu yuzden asan dosya varsa build acik mesajla burada durur.
+BUYUK_DOSYA=$(find dist -type f -size +25600k 2>/dev/null)
+if [ -n "$BUYUK_DOSYA" ]; then
+  echo "HATA: 25 MiB sinirini asan dosyalar var (Cloudflare dagitimi duser):"
+  echo "$BUYUK_DOSYA"
+  exit 1
+fi
 
 echo "dist hazir: $(find dist -type f | wc -l) dosya"

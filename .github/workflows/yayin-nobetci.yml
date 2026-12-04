@@ -94,6 +94,7 @@ jobs:
         run: |
           TODAY="${{ steps.sec.outputs.tarih }}"
           EKSIK=""
+          CANLI_EKSIK=0
           for HEDEF in ${{ steps.sec.outputs.hedefler }}; do
             case "$HEDEF" in
               daily) DOSYA="raporlar/${TODAY}.html" ;;
@@ -167,14 +168,37 @@ jobs:
               EKSIK="$EKSIK $HEDEF"
               continue
             fi
-            # git'te varsa canli site yedek kontrol (opsiyonel)
+            # git'te varsa canli site yedek kontrol
             KOD=$(curl -sL -o /dev/null -w "%{http_code}" --max-time 30 \
                   "https://borsa-raporlari.pages.dev/${DOSYA}?nobetci=${TODAY}-live")
             echo "Canli yedek: ${DOSYA} -> HTTP ${KOD}"
-            case "$KOD" in 2*) ;; *) echo "UYARI: git'te var ama canli degil";; esac
+            case "$KOD" in
+              2*) ;;
+              *) echo "EKSIK (canli): ${DOSYA} -> HTTP ${KOD} (depoda var, sitede yok)"
+                 CANLI_EKSIK=1 ;;
+            esac
           done
+          # 2026-12-04: git'te olup canlida olmayan icerik URETIM eksigi degil YAYIN
+          # eksigidir; hedef uretici akisi degil publish tetiklenir. Once 04.12'de
+          # derin analiz 404 dondugunde yalniz uyari basilip hicbir sey yapilmamisti
+          # (Cloudflare build 25 MiB siniri yuzunden 10:58'den beri dusuyordu).
+          # 60 dk'lik taban, bozuk deploy'da her turda build harcanmasini engeller.
+          if [ "${CANLI_EKSIK:-0}" -eq 1 ]; then
+            SON_YAYIN_ZAMAN=$(gh api "repos/${REPO}/commits?per_page=30" --jq '[.[] | select(.commit.message | startswith("Site yayini")) | .commit.committer.date] | .[0] // empty')
+            if [ -n "$SON_YAYIN_ZAMAN" ]; then
+              GECEN=$(( $(date +%s) - $(date -d "$SON_YAYIN_ZAMAN" +%s) ))
+            else
+              GECEN=999999
+            fi
+            if [ "$GECEN" -ge 3600 ]; then
+              EKSIK="$EKSIK yayin"
+            else
+              echo "Canli eksik var; son yayin ${GECEN}s once — 60 dk dolmadan publish tetiklenmez."
+            fi
+          fi
+          EKSIK=$(printf '%s\n' $EKSIK | sort -u | paste -sd' ' -)
           if [ -z "$EKSIK" ]; then
-            echo "Tum hedef yayinlar git'te mevcut."
+            echo "Tum hedef yayinlar git'te ve canlida mevcut."
           fi
           echo "eksik=${EKSIK# }" >> "$GITHUB_OUTPUT"
 
