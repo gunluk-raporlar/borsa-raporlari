@@ -325,4 +325,4 @@
 2026-12-07,01:29,ceviri,MISTRAL,deepseek-v4-1-flash-1017,622,275900,109432,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x622(275900+109432),275900,109432
 2026-12-07,08:00,gunluk,MISTRAL,deepseek-v4-1-flash-1017,1,2684,971,3.2,1,toplam_metin=1,hayir,MISTRAL/deepseek-v4-1-flash-1017x8,74737,8936
 2026-12-07,08:41,ceviri,MISTRAL,deepseek-v4-1-flash-1017,588,194788,57316,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x588(194788+57316),194788,57316
-2026-12-07,12:04,makro,MISTRAL,deepseek-v4-1-flash-1017,1,11944,6656,20.8,4,enflasyon=1;toplam_metin=1;faiz=2,hayir,MISTRAL/deepseek-v4-1-flash-1017x1,11944,6656
+2026-12-07,12:13,derin,NVID2,nvidia/nemotron-3-ultra-550b-a55b,2,17908,8631,492.6,6,isim=5;toplam_metin=1,hayir,NVID2/nvidia/nemotron-3-ultra-550b-a55bx1,17908,8631
