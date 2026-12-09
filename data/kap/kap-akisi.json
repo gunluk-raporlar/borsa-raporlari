@@ -1,7 +1,7 @@
 {
  "meta": {
   "kaynak": "KAP bildirim-sorgu-sonuc (www.kap.org.tr resmi; kuresel sayfa ~son 6 gun + sirket sayfalari gecerli ay)",
-  "tarih": "08.12.2026",
+  "tarih": "09.12.2026",
   "not": "Akis sayfasi basina en fazla 15 oge; tum url'ler resmi kap.org.tr"
  },
  "hisseler": {
@@ -887,6 +887,13 @@
   "GARAN": [
    {
     "kaynak": "KAP",
+    "tarih": "8 Aralık 18:59",
+    "baslik": "Payların Geri Alınmasına İlişkin Bildirim",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1708925",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "8 Aralık 18:12",
     "baslik": "Finansal Takvim",
     "url": "https://www.kap.org.tr/tr/Bildirim/1708864",
@@ -981,13 +988,6 @@
     "tarih": "30 Kasım 23:12",
     "baslik": "Payların Geri Alınmasına İlişkin Bildirim",
     "url": "https://www.kap.org.tr/tr/Bildirim/1704023",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "27 Kasım 19:24",
-    "baslik": "Payların Geri Alınmasına İlişkin Bildirim",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1703445",
     "genis": false
    }
   ],
@@ -2566,6 +2566,13 @@
   "TTKOM": [
    {
     "kaynak": "KAP",
+    "tarih": "8 Aralık 18:48",
+    "baslik": "Payların Geri Alınmasına İlişkin Bildirim",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1708919",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "7 Aralık 19:31",
     "baslik": "Payların Geri Alınmasına İlişkin Bildirim",
     "url": "https://www.kap.org.tr/tr/Bildirim/1708072",
@@ -2660,13 +2667,6 @@
     "tarih": "20 Kasım 19:37",
     "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1700872",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "20 Kasım 19:37",
-    "baslik": "Finansal Duran Varlık Edinimi",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1700871",
     "genis": false
    }
   ],
