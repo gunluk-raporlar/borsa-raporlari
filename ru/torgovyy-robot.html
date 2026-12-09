@@ -22,9 +22,9 @@
 </head>
 <body>
 <header class="topbar"><div class="inner">
-<div class="brand-row"><a class="brand" href="./">Ежедневные отчёты BIST 30</a>
+<div class="brand-row"><a class="brand" href="index.html">Ежедневные отчёты BIST 30</a>
 <button type="button" class="theme-btn" id="tema-btn" onclick="temaDegistir()" title="Светлая/тёмная тема" aria-label="Сменить тему">🌙</button></div>
-<nav><a href="./">Главная страница</a><a href="otchety">Отчёты</a><a href="aktsii/">Акции</a><a href="glubokiy-analiz">Глубокий анализ</a><a href="makroanaliz">Макроанализ</a><a href="tekhnicheskiy-analiz">Технический анализ</a><a href="svodka-signalov">Сводка сигналов</a><a href="borsapy-signaly">Сигналы Borsapy</a><a href="novosti">Новости</a><a href="korporativnye-novosti">Новости компаний</a><a href="portfel">Демо-портфель</a><a href="vykhodnye">Выходные</a><a href="shkola-rinka">Школа рынка</a><a href="kalendar">📅 Календарь</a><a href="glossariy">Глоссарий</a><a href="terminy">Термины</a><a href="bukhgalterskie-terminy">Бухгалтерские термины</a><a href="torgovyy-robot">Торговый робот</a></nav>
+<nav><a href="index.html">Главная страница</a><a href="otchety.html">Отчёты</a><a href="aktsii/index.html">Акции</a><a href="glubokiy-analiz.html">Глубокий анализ</a><a href="makroanaliz.html">Макроанализ</a><a href="tekhnicheskiy-analiz.html">Технический анализ</a><a href="svodka-signalov.html">Сводка сигналов</a><a href="borsapy-signaly.html">Сигналы Borsapy</a><a href="novosti.html">Новости</a><a href="korporativnye-novosti.html">Новости компаний</a><a href="portfel.html">Демо-портфель</a><a href="vykhodnye.html">Выходные</a><a href="shkola-rinka.html">Школа рынка</a><a href="kalendar.html">📅 Календарь</a><a href="glossariy.html">Глоссарий</a><a href="terminy.html">Термины</a><a href="bukhgalterskie-terminy.html">Бухгалтерские термины</a><a href="torgovyy-robot.html" class="active">Торговый робот</a></nav>
 </div></header>
 
 <div class="ticker-bant" id="ticker-bant" style="margin-bottom:16px">
@@ -115,6 +115,9 @@
     setInterval(updateClock, 1000);
     updateClock();
 
+    // Hava durumu: Open-Meteo (anahtarsiz, CORS acik). 5 sn zaman asimi + 10 dk
+    // oturum onbellegi. Hata halinde "—" yazilir; 14.11'e kadar burada SAHTE
+    // "Parçalı Bulutlu" yaziyordu.
     (function () {
         var el = document.getElementById('istanbul-weather');
         if (!el) return;
@@ -231,38 +234,38 @@
 Робот <b>примерно каждые 30 минут в торговые часы</b> проверяется по живой цене (TradingView, ~15 мин задержка):
 стоп-лосс и цель могут сработать внутри дня, сигналы пересечения оцениваются по внутридневной цене, а
 кривая капитала получает один балл при каждой проверке. <u>Реальные деньги не используются</u>; все ордера публикуются здесь с обоснованием.
-<strong>Не является инвестиционной рекомендацией.</strong> Последнее обновление: 09.12.2026 04:54 (Стамбул).</p>
+<strong>Не является инвестиционной рекомендацией.</strong> Последнее обновление: 09.12.2026 12:00 (Стамбул).</p>
 </div>
 <div class='grid' style='grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0'><div class='stat' id='kpi-toplam' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Общая стоимость</div><div style='font-size:21px;font-weight:700' class=''>93,291.27 ₺</div></div><div class='stat' id='kpi-getiri' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Общая доходность</div><div style='font-size:21px;font-weight:700' class='neg'>-6.71%</div></div><div class='stat' id='kpi-nakit' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Наличные</div><div style='font-size:21px;font-weight:700' class=''>68,133.79 ₺</div></div><div class='stat' id='kpi-poz' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Открытая позиция</div><div style='font-size:21px;font-weight:700' class=''>1 / 8</div></div><div class='stat' id='kpi-kz' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Реализованная П/У</div><div style='font-size:21px;font-weight:700' class='neg'>-10,824.64 ₺</div></div><div class='stat' id='kpi-oran' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Доля прибыльных сделок</div><div style='font-size:21px;font-weight:700' class=''>16%</div></div><div class='stat' id='kpi-kesinti' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Удержанный сбор</div><div style='font-size:21px;font-weight:700' class='neg'>833.03 ₺</div></div></div>
-<h2 class='section-title'>Сегодня (09.12.2026)</h2><div class='grid' style='gap:10px'><div class='pano-hucre'><div class='pano-etiket'>Проверка цены</div><span id='bugun-kontrol'>1</span> раз · примерно каждые 30 минут в торговые часы · 🔴 рынок закрыт — данные последнего закрытия</div><div class='pano-hucre'>Сегодня сделок еще нет — ожидается сигнал.</div></div>
+<h2 class='section-title'>Сегодня (09.12.2026)</h2><div class='grid' style='gap:10px'><div class='pano-hucre'><div class='pano-etiket'>Проверка цены</div><span id='bugun-kontrol'>5</span> раз · примерно каждые 30 минут в часы работы рынка · 🟢 рынок открыт — живое отслеживание</div><div class='pano-hucre'>Сегодня сделок еще нет — ожидается сигнал.</div></div>
 <h2 class="section-title">Кривая капитала<span style="font-size:13px;color:var(--muted);font-weight:400">— одна точка при каждой проверке цены</span></h2>
 <div class="card" id='sec-egri'><svg viewBox="0 0 720 160" style="width:100%;height:auto" role="img" aria-label="Кривая капитала">
-<polyline points="14.0,14.0,706.0,109.3" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
-<polyline points="14.0,14.0 18.5,116.6 22.9,116.3 27.4,116.2 31.9,119.1 36.3,120.5 40.8,120.4 45.3,120.1 49.7,119.1 54.2,121.4 58.6,122.8 63.1,122.8 67.6,121.1 72.0,120.1 76.5,124.1 81.0,123.3 85.4,125.5 89.9,126.9 94.4,126.3 98.8,126.5 103.3,126.5 107.8,127.5 112.2,128.7 116.7,128.5 121.1,128.4 125.6,129.1 130.1,130.5 134.5,130.8 139.0,129.2 143.5,130.0 147.9,128.2 152.4,129.5 156.9,131.2 161.3,131.3 165.8,130.3 170.3,130.4 174.7,130.7 179.2,130.0 183.7,130.6 188.1,146.0 192.6,146.0 197.0,146.0 201.5,146.0 206.0,146.0 210.4,146.0 214.9,146.0 219.4,146.0 223.8,146.0 228.3,146.0 232.8,146.0 237.2,146.0 241.7,146.0 246.2,146.0 250.6,146.0 255.1,128.8 259.5,128.8 264.0,128.8 268.5,128.8 272.9,128.8 277.4,128.8 281.9,128.8 286.3,128.8 290.8,128.8 295.3,129.5 299.7,129.5 304.2,129.5 308.7,129.5 313.1,129.5 317.6,129.5 322.1,129.5 326.5,129.5 331.0,129.5 335.4,129.5 339.9,129.5 344.4,129.5 348.8,129.5 353.3,129.5 357.8,129.5 362.2,128.6 366.7,128.6 371.2,128.6 375.6,128.6 380.1,128.6 384.6,128.6 389.0,128.6 393.5,128.6 397.9,128.6 402.4,128.6 406.9,128.6 411.3,128.6 415.8,128.6 420.3,128.6 424.7,128.6 429.2,128.6 433.7,126.0 438.1,126.0 442.6,126.0 447.1,126.0 451.5,126.0 456.0,126.0 460.5,126.0 464.9,126.0 469.4,126.0 473.8,126.0 478.3,126.0 482.8,126.0 487.2,126.0 491.7,126.0 496.2,126.0 500.6,126.0 505.1,116.4 509.6,116.4 514.0,116.4 518.5,116.4 523.0,116.4 527.4,116.4 531.9,116.4 536.3,116.4 540.8,116.4 545.3,116.4 549.7,116.4 554.2,116.4 558.7,116.4 563.1,116.4 567.6,116.4 572.1,116.4 576.5,110.2 581.0,110.2 585.5,110.2 589.9,110.2 594.4,110.2 598.9,110.2 603.3,110.2 607.8,110.2 612.2,110.2 616.7,110.2 621.2,110.2 625.6,110.2 630.1,110.2 634.6,110.2 639.0,110.2 643.5,109.3 648.0,109.3 652.4,109.3 656.9,109.3 661.4,109.3 665.8,109.3 670.3,109.3 674.7,109.3 679.2,109.3 683.7,109.3 688.1,109.3 692.6,109.3 697.1,109.3 701.5,109.3 706.0,109.3" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="14.0,14.0,706.0,108.4" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="14.0,14.0 18.7,121.1 23.4,120.1 28.0,124.1 32.7,123.3 37.4,125.5 42.1,126.9 46.7,126.3 51.4,126.5 56.1,126.5 60.8,127.5 65.4,128.7 70.1,128.5 74.8,128.4 79.5,129.1 84.1,130.5 88.8,130.8 93.5,129.2 98.2,130.0 102.8,128.2 107.5,129.5 112.2,131.2 116.9,131.3 121.5,130.3 126.2,130.4 130.9,130.7 135.6,130.0 140.2,130.6 144.9,146.0 149.6,146.0 154.3,146.0 158.9,146.0 163.6,146.0 168.3,146.0 173.0,146.0 177.6,146.0 182.3,146.0 187.0,146.0 191.7,146.0 196.4,146.0 201.0,146.0 205.7,146.0 210.4,146.0 215.1,128.8 219.7,128.8 224.4,128.8 229.1,128.8 233.8,128.8 238.4,128.8 243.1,128.8 247.8,128.8 252.5,128.8 257.1,129.5 261.8,129.5 266.5,129.5 271.2,129.5 275.8,129.5 280.5,129.5 285.2,129.5 289.9,129.5 294.5,129.5 299.2,129.5 303.9,129.5 308.6,129.5 313.2,129.5 317.9,129.5 322.6,129.5 327.3,128.6 331.9,128.6 336.6,128.6 341.3,128.6 346.0,128.6 350.6,128.6 355.3,128.6 360.0,128.6 364.7,128.6 369.4,128.6 374.0,128.6 378.7,128.6 383.4,128.6 388.1,128.6 392.7,128.6 397.4,128.6 402.1,126.0 406.8,126.0 411.4,126.0 416.1,126.0 420.8,126.0 425.5,126.0 430.1,126.0 434.8,126.0 439.5,126.0 444.2,126.0 448.8,126.0 453.5,126.0 458.2,126.0 462.9,126.0 467.5,126.0 472.2,126.0 476.9,116.4 481.6,116.4 486.2,116.4 490.9,116.4 495.6,116.4 500.3,116.4 504.9,116.4 509.6,116.4 514.3,116.4 519.0,116.4 523.6,116.4 528.3,116.4 533.0,116.4 537.7,116.4 542.4,116.4 547.0,116.4 551.7,110.2 556.4,110.2 561.1,110.2 565.7,110.2 570.4,110.2 575.1,110.2 579.8,110.2 584.4,110.2 589.1,110.2 593.8,110.2 598.5,110.2 603.1,110.2 607.8,110.2 612.5,110.2 617.2,110.2 621.8,109.3 626.5,109.3 631.2,109.3 635.9,109.3 640.5,109.3 645.2,109.3 649.9,109.3 654.6,109.3 659.2,109.3 663.9,109.3 668.6,109.3 673.3,109.3 677.9,109.3 682.6,109.3 687.3,109.3 692.0,108.4 696.6,108.4 701.3,108.4 706.0,108.4" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="14" y="158" font-size="10" fill="#64748b">25.09.2026</text>
-<text x="706" y="158" font-size="10" fill="#64748b" text-anchor="end">08.12 17:30</text>
-<text x="706" y="16" font-size="11" fill="#b91c1c" text-anchor="end">93,225.95 TL</text>
+<text x="706" y="158" font-size="10" fill="#64748b" text-anchor="end">09.12 12:00</text>
+<text x="706" y="16" font-size="11" fill="#b91c1c" text-anchor="end">93,291.27 TL</text>
 <text x="14" y="16" font-size="11" fill="#64748b">100 000.00 TL (старт)</text>
 </svg></div>
 <h2 class='section-title'>Открытые позиции</h2><div class='card' style='padding:8px 24px 16px' id='sec-poz'><div style='overflow-x:auto'><table><tr><th>Акция</th><th>Лот</th><th>Стоимость</th><th>Последние</th><th>Значение ₺</th><th>П/З ₺</th><th>П/З %</th><th>Стоп</th><th>Цель</th><th>Вход</th></tr><tr><td><b>ALTIN</b></td><td>4,039</td><td>5,883.45</td><td>6,228.64</td><td>25,157.48</td><td class='pos'>1,394.22</td><td class='pos'>5.87%</td><td>режим</td><td>режим</td><td>2026-11-23</td></tr></table></div></div>
 <h2 class='section-title'>Последние сделки</h2><div class='card' style='padding:8px 24px 16px' id='sec-islem'><div style='overflow-x:auto'><table><tr><th>Время</th><th>Акция</th><th>Направление</th><th>Лот</th><th>"Цена"</th><th>Сумма ₺</th><th>Сбор</th><th>П/З ₺</th><th>Обоснование</th></tr><tr><td>2026-11-27 10:39</td><td><b>THYAO</b></td><td class='neg'>ПРОДАЖА</td><td>36</td><td>306.75</td><td>11,023.77</td><td>13.71</td><td class='neg'>-524.80</td><td style='max-width:340px'>stop-loss: уровень 311.17 пробит по текущей цене (правило -3%)</td></tr><tr><td>2026-11-27 10:39</td><td><b>TAVHL</b></td><td class='neg'>ПРОДАЖА</td><td>38</td><td>278.00</td><td>10,545.11</td><td>13.61</td><td class='neg'>-361.01</td><td style='max-width:340px'>stop-loss: уровень 278.39 пробит по текущей цене (правило -3%)</td></tr><tr><td>2026-11-25 12:00</td><td><b>VAKBN</b></td><td class='neg'>ПРОДАЖА</td><td>346</td><td>31.74</td><td>10,962.85</td><td>13.70</td><td class='neg'>-398.48</td><td style='max-width:340px'>stop-loss: уровень 31.85 пробит по текущей цене (правило -3%)</td></tr><tr><td>2026-11-23 13:00</td><td><b>PGSUS</b></td><td class='neg'>ПРОДАЖА</td><td>72</td><td>152.30</td><td>10,946.43</td><td>13.69</td><td class='neg'>-369.78</td><td style='max-width:340px'>stop-loss: уровень 152.45 пробит по текущей цене (правило -3%)</td></tr><tr><td>2026-11-23 12:48</td><td><b>ALTIN</b></td><td class='pos'>ПОКУПКА</td><td>4,039</td><td>5,880.51</td><td>23,779.51</td><td>16.25</td><td>—</td><td style='max-width:340px'>медвежий режим: 50% свободных средств вложено в грамм золота (ветвь режима)</td></tr><tr><td>2026-11-20 10:58</td><td><b>TAVHL</b></td><td class='pos'>ПОКУПКА</td><td>38</td><td>286.50</td><td>10,906.12</td><td>13.68</td><td>—</td><td style='max-width:340px'>Расположение SMA10 &gt; SMA30 · RSI 51 · цена выше SMA100</td></tr><tr><td>2026-11-20 10:58</td><td><b>YKBNK</b></td><td class='neg'>ПРОДАЖА</td><td>305</td><td>36.18</td><td>11,015.67</td><td>13.71</td><td class='neg'>-435.25</td><td style='max-width:340px'>stop-loss: уровень 36.42 пробит по текущей цене (правило -3%)</td></tr><tr><td>2026-11-20 10:58</td><td><b>GARAN</b></td><td class='neg'>ПРОДАЖА</td><td>76</td><td>144.50</td><td>10,962.81</td><td>13.70</td><td class='neg'>-456.67</td><td style='max-width:340px'>stop-loss: уровень 145.75 пробит по текущей цене (правило -3%)</td></tr><tr><td>2026-11-20 10:58</td><td><b>BIMAS</b></td><td class='neg'>ПРОДАЖА</td><td>28</td><td>377.50</td><td>10,551.10</td><td>13.61</td><td class='neg'>-500.12</td><td style='max-width:340px'>stop-loss: уровень 382.85 пробит по текущей цене (правило -3%)</td></tr><tr><td>2026-11-19 12:41</td><td><b>TAVHL</b></td><td class='neg'>ПРОДАЖА</td><td>38</td><td>290.25</td><td>11,010.28</td><td>13.71</td><td class='neg'>-447.23</td><td style='max-width:340px'>stop-loss: уровень 292.47 пробит по текущей цене (правило -3%)</td></tr><tr><td>2026-11-18 15:00</td><td><b>ISCTR</b></td><td class='neg'>ПРОДАЖА</td><td>865</td><td>12.86</td><td>11,104.62</td><td>13.72</td><td class='neg'>-367.53</td><td style='max-width:340px'>stop-loss: уровень 12.86 пробит по текущей цене (правило -3%)</td></tr><tr><td>2026-11-18 13:30</td><td><b>PGSUS</b></td><td class='pos'>ПОКУПКА</td><td>72</td><td>156.90</td><td>11,316.21</td><td>13.76</td><td>—</td><td style='max-width:340px'>расположение SMA10 &gt; SMA30 · RSI 67 · цена выше SMA100</td></tr><tr><td>2026-11-18 13:30</td><td><b>KCHOL</b></td><td class='neg'>ПРОДАЖА</td><td>55</td><td>199.90</td><td>10,975.30</td><td>13.70</td><td class='neg'>-379.63</td><td style='max-width:340px'>stop-loss: уровень 200.26 пробит по текущей цене (правило -3%)</td></tr><tr><td>2026-11-18 12:44</td><td><b>BIMAS</b></td><td class='pos'>ПОКУПКА</td><td>28</td><td>394.00</td><td>11,051.23</td><td>13.71</td><td>—</td><td style='max-width:340px'>Раскладка SMA10 &gt; SMA30 · RSI 56 · цена выше SMA100</td></tr><tr><td>2026-11-18 12:44</td><td><b>AKBNK</b></td><td class='neg'>ПРОДАЖА</td><td>162</td><td>68.75</td><td>11,118.20</td><td>13.73</td><td class='neg'>-411.45</td><td style='max-width:340px'>stop-loss: уровень 69.04 пробит по текущей цене (правило -3%)</td></tr><tr><td>2026-11-17 12:41</td><td><b>GARAN</b></td><td class='pos'>ПОКУПКА</td><td>76</td><td>150.00</td><td>11,419.48</td><td>13.78</td><td>—</td><td style='max-width:340px'>Расположение SMA10 &gt; SMA30 · RSI 66 · цена выше SMA100</td></tr><tr><td>2026-11-17 12:41</td><td><b>YKBNK</b></td><td class='pos'>ПОКУПКА</td><td>305</td><td>37.48</td><td>11,450.91</td><td>13.79</td><td>—</td><td style='max-width:340px'>Расположение SMA10 &gt; SMA30 · RSI 55 · цена выше SMA100</td></tr><tr><td>2026-11-17 12:41</td><td><b>ISCTR</b></td><td class='pos'>ПОКУПКА</td><td>865</td><td>13.24</td><td>11,472.12</td><td>13.79</td><td>—</td><td style='max-width:340px'>расположение SMA10 &gt; SMA30 · RSI 54 · цена выше SMA100</td></tr><tr><td>2026-11-17 12:41</td><td><b>PGSUS</b></td><td class='neg'>ПРОДАЖА</td><td>73</td><td>162.30</td><td>11,828.11</td><td>13.87</td><td class='pos'>340.28</td><td style='max-width:340px'>целевая цена: уровень 162.09 достигнут по текущей цене (правило +3%)</td></tr><tr><td>2026-11-16 11:30</td><td><b>KCHOL</b></td><td class='pos'>ПОКУПКА</td><td>55</td><td>206.10</td><td>11,354.94</td><td>13.77</td><td>—</td><td style='max-width:340px'>Расположение SMA10 &gt; SMA30 · RSI 51 · цена выше SMA100</td></tr><tr><td>2026-11-16 10:39</td><td><b>VAKBN</b></td><td class='pos'>ПОКУПКА</td><td>346</td><td>32.78</td><td>11,361.32</td><td>13.77</td><td>—</td><td style='max-width:340px'>Расположение SMA10 &gt; SMA30 · RSI 52 · цена выше SMA100</td></tr><tr><td>2026-11-16 10:39</td><td><b>YKBNK</b></td><td class='neg'>ПРОДАЖА</td><td>300</td><td>37.20</td><td>11,140.69</td><td>13.73</td><td class='neg'>-422.90</td><td style='max-width:340px'>stop-loss: уровень 37.39 пробит по текущей цене (правило -3%)</td></tr><tr><td>2026-11-16 10:39</td><td><b>ISCTR</b></td><td class='neg'>ПРОДАЖА</td><td>841</td><td>13.34</td><td>11,199.59</td><td>13.74</td><td class='neg'>-366.93</td><td style='max-width:340px'>stop-loss: уровень 13.34 пробит по текущей цене (правило -3%)</td></tr><tr><td>2026-11-16 10:39</td><td><b>GARAN</b></td><td class='neg'>ПРОДАЖА</td><td>75</td><td>149.00</td><td>11,155.68</td><td>13.73</td><td class='neg'>-413.90</td><td style='max-width:340px'>stop-loss: уровень 149.63 пробит по текущей цене (правило -3%)</td></tr><tr><td>2026-11-12 13:09</td><td><b>GARAN</b></td><td class='pos'>ПОКУПКА</td><td>75</td><td>154.00</td><td>11,569.58</td><td>13.81</td><td>—</td><td style='max-width:340px'>расположение SMA10 &gt; SMA30 · RSI 74 · цена выше SMA100</td></tr></table></div></div>
-<h2 class='section-title'>Панель сигналов (последняя проверка: 2026-12-08)</h2><div class='grid' style='gap:10px'><div class='pano-hucre'><div class='pano-etiket'><span class='pos'>ПОКУПКА</span> · TAVHL · 282.25 ₺ · кандидат на покупку</div>Расположение SMA10 &gt; SMA30 · RSI 46 · цена выше SMA100</div><div class='pano-hucre'><div class='pano-etiket'><span class='pos'>ПОКУПКА</span> · THYAO · 309.75 ₺ · кандидат на покупку</div>Расположение SMA10 &gt; SMA30 · RSI 51 · цена выше SMA100</div></div>
+<h2 class='section-title'>Панель сигналов (последняя проверка: 2026-12-09)</h2><div class='grid' style='gap:10px'><div class='pano-hucre'><div class='pano-etiket'><span class='pos'>ПОКУПКА</span> · PGSUS · 146.70 ₺ · кандидат на покупку</div>Расположение SMA10 &gt; SMA30 · RSI 48 · цена выше SMA100</div><div class='pano-hucre'><div class='pano-etiket'><span class='pos'>ПОКУПКА</span> · TAVHL · 283.50 ₺ · кандидат на покупку</div>Расположение SMA10 &gt; SMA30 · RSI 47 · цена выше SMA100</div><div class='pano-hucre'><div class='pano-etiket'><span class='pos'>ПОКУПКА</span> · THYAO · 310.50 ₺ · кандидат на покупку</div>Расположение SMA10 &gt; SMA30 · RSI 52 · цена выше SMA100</div><div class='pano-hucre'>ℹ️ Рыночный режим: МЕДВЕДЬ (XU100&lt; SMA20) — покупка новых акций приостановлена, часть свободных средств направлена в золотую ветвь.</div><div class='pano-hucre'>ℹ️ Медвежий режим: покупки новых акций в этом режиме не тестируются.</div></div>
 <div class='grid-iki'><div class='card'><div class='pano-baslik'>Правила стратегии</div><ul style='margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.7'><li><b>ПОКУПАТЬ:</b> SMA10 расположена над SMA30 + RSI14 в диапазоне 45–75 + цена выше SMA100 (новое пересечение не ожидается; вход при наличии расстановки).</li><li><b>ПРОДАЖА:</b> Цена пересекает SMA10/SMA30 снизу вверх не нужен — падает ниже <b>3%</b> опускается ниже неё (стоп), или <b>3%</b> поднимается выше неё (цель).</li><li><b>Boyut: (Бойут:)</b> не более 12% собственного капитала на одну акцию, не более 8 позиций.</li><li><b>Günlük fren: (Гюнлюк френ:)</b> если капитал падает на 3% ниже закрытия предыдущего дня, новые покупки в этот день приостанавливаются.</li><li><b>Правило времени:</b> ордера исполняются только во время торговой сессии BIST — в будние дни 10:00–18:00 TSİ; в официальные праздники и вне сессии (включая ручной запуск) сделки не открываются, сигналы ждут следующей сессии.</li><li><b>Издержки:</b> комиссия 0%.04 (минимум 10 ₺) + BSMV 15% + юридические сборы ~0,020% + проскальзывание 0%.05. Итоговые издержки сделки на 12,000 ₺ ~35–40 ₺ (~0.3%) — реальная цена скальпинга.</li><li><b>Свободные денежные средства:</b> приносит доход в овернайт-обратном репо каждый торговый день — годовая ставка берётся из последнего объявленного депозитного; доход репо относится на собственный капитал.</li><li><b>Налог:</b> при продаже акций BIST налог у источника (stopaj) на прибыль составляет 0%; прибыль, превышающая ежегодный лимон декларирования, подлежит декларированию.</li></ul></div><div class='card'><div class='pano-baslik'>Performans Özeti (Перформанс Өзети)</div><ul style='margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.7'><li>Старт: 2026-09-25 · 100,000.00 ₺</li><li>Всего сделок: 65 (32 ПРОДАЖА / 33 ПОКУПКА)</li><li>Доля прибыльных ПРОДАЖ: 16%</li><li>Реализованный P/L: -10,824.64 ₺ · Уплаченные комиссии: 833.03 ₺</li><li>П/У по открытой позиции (нереализованная): 4,115.91 ₺</li></ul></div></div>
 <p style="color:var(--muted);font-size:12px;margin:26px 0 4px">Эта страница представляет собой независимую симуляцию: никакие реальные ордера не отправляются, никакие реальные деньги не подвергаются риску.
 Данные: İş Yatırım (Иш Ятырым) (EOD) + TradingView (внутридневные, с задержкой ~15 мин) · Комиссия и проскальзывание являются предположительными.
-Последнее обновление: 09.12.2026 04:54 (Стамбул) · Никакой контент на этой странице не является инвестиционной рекомендацией.</p>
+Последнее обновление: 09.12.2026 12:00 (Стамбул) · Никакой контент на этой странице не является инвестиционной рекомендацией.</p>
 </main>
 <nav class="altbar" aria-label="Быстрое меню">
-<a href="./"><span class="i" aria-hidden="true">📊</span>Отчёты</a>
-<a href="tekhnicheskiy-analiz"><span class="i" aria-hidden="true">📈</span>Технический</a>
-<a href="aktsii/"><span class="i" aria-hidden="true">🏦</span>Акции</a>
-<a href="portfel"><span class="i" aria-hidden="true">💼</span>Портфель</a>
-<a href="torgovyy-robot" class="active"><span class="i" aria-hidden="true">🤖</span>Робот</a>
-<a href="novosti"><span class="i" aria-hidden="true">📰</span>Новости</a>
-<a href="kalendar"><span class="i" aria-hidden="true">📅</span>Календарь</a>
+<a href="index.html"><span class="i" aria-hidden="true">📊</span>Отчёты</a>
+<a href="tekhnicheskiy-analiz.html"><span class="i" aria-hidden="true">📈</span>Технический</a>
+<a href="aktsii/index.html"><span class="i" aria-hidden="true">🏦</span>Акции</a>
+<a href="portfel.html"><span class="i" aria-hidden="true">💼</span>Портфель</a>
+<a href="torgovyy-robot.html" class="active"><span class="i" aria-hidden="true">🤖</span>Робот</a>
+<a href="novosti.html"><span class="i" aria-hidden="true">📰</span>Новости</a>
+<a href="kalendar.html"><span class="i" aria-hidden="true">📅</span>Календарь</a>
 </nav>
 <footer class="footer">Информация, комментарии и рекомендации здесь представлены в информационных целях; это не инвестиционное консультирование, не инвестиционная рекомендация.
-Результаты симуляции не являются индикатором будущей доходности по прошлой динамике. Источники данных: İş Yatırım (Иш Ятырым), RSS-новости • Анализ: искусственный интеллект (мультиагентная система)<br><a href="konfidencialnost" style="color:inherit">Конфиденциальность</a></footer>
+Результаты симуляции не являются индикатором будущей доходности по прошлой динамике. Источники данных: İş Yatırım (Иш Ятырым), RSS-новости • Анализ: искусственный интеллект (мультиагентная система)<br><a href="konfidencialnost.html" style="color:inherit">Конфиденциальность</a></footer>
 <script>
 function temaDegistir() {
   var kok = document.documentElement;
@@ -278,6 +281,9 @@ function temaDegistir() {
 })();
 </script>
 <script>
+/* Canlı katman: /api/robot (son commit'lenen durum + canlı fiyat) — üst şerit,
+   KPI kartları, pozisyonlar, işlem defteri ve özkaynak eğrisi tarayıcıda
+   yeniden render edilir; 19:30/10:30 statik yayını beklemeden güncel kalır. */
 (function() {
   var kutu = document.getElementById('robot-canli');
   function tr(x, h) {
@@ -397,6 +403,8 @@ function temaDegistir() {
   var isaretli = null, bekleyen = null, planlandi = false;
   var onbellek = new WeakMap();
 
+  /* En yakin yatay kaydirilabilir ust oge. Sonuc WeakMap'te tutulur: fare bir
+     tablonun uzerinde gezerken her karede yeniden yerlesim olcumu yapilmasin. */
   function kaydirilabilir(el) {
     var yol = [], bulunan = null;
     while (el && el.nodeType === 1 && el !== document.body && el !== document.documentElement) {
@@ -412,6 +420,8 @@ function temaDegistir() {
     return bulunan;
   }
 
+  /* Imlec ipucu: fare kaydirilabilir bir alana girdiginde grab imleci.
+     Kare basina en fazla bir tarama yapilir. */
   function imlec(e) {
     bekleyen = e.target;
     if (planlandi) return;
@@ -466,6 +476,7 @@ function temaDegistir() {
   document.addEventListener('pointerup', bitir);
   document.addEventListener('pointercancel', bitir);
 
+  /* Surukleme sonrasi baglanti tiklamasi sayilmasin. */
   document.addEventListener('click', function (e) {
     if (!yut) return;
     yut = false;
@@ -473,12 +484,14 @@ function temaDegistir() {
     e.stopPropagation();
   }, true);
 
+  /* Baglantinin native suruklenmesi (hayalet gorsel) tut-sur'u bozmasin. */
   document.addEventListener('dragstart', function (e) {
     if (k) e.preventDefault();
   });
 
   document.addEventListener('pointerover', imlec);
 
+  /* Yerlesim degisince olcum onbellegi gecersiz. */
   function tazele() { onbellek = new WeakMap(); }
   window.addEventListener('resize', tazele);
   window.addEventListener('load', tazele);
@@ -498,6 +511,7 @@ function temaDegistir() {
     if (!iz) return null;
     kilit++;   // kendi DOM yazimlarimiz gozcuya yakalanmasin
     try {
+      // Onceki cogaltmalarimizi at; periyot her zaman sunucudan gelen icerik olsun.
       var ekler = iz.querySelectorAll('.ticker-ek');
       for (var i = 0; i < ekler.length; i++) ekler[i].parentNode.removeChild(ekler[i]);
       var tek = iz.innerHTML;
@@ -555,6 +569,8 @@ function temaDegistir() {
     requestAnimationFrame(adim);
   }
 
+  // Guvenlik agi: konum her karede yazildigi icin normalde tetiklenmez. Yine de
+  // serit bandi kapatmiyorsa (tarayici kaymasi) yeniden kurulur.
   var sonKur = 0;
   function denetle() {
     for (var i = 0; i < kayitlar.length; i++) {
@@ -578,6 +594,8 @@ function temaDegistir() {
   window.addEventListener('orientationchange', yeniden);
   window.addEventListener('load', yeniden);
 
+  // Serit icerigi fetch ile sonradan yenileniyor (5 dk). Icerik degisince
+  // periyot yeniden olculmeli.
   if (window.MutationObserver) {
     var gozcu = new window.MutationObserver(function () {
       if (kilit) return;
