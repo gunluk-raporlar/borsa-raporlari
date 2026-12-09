@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-08 19:48",
- "kaynak": "TradingView ekonomik takvimi + TÜİK SDMX teyitli + EVDS(5) + Resmi AB/ABD(24)",
+ "guncelleme": "2026-12-09 04:18",
+ "kaynak": "TradingView ekonomik takvimi + TÜİK SDMX teyitli + EVDS(5) + Resmi AB/ABD(25)",
  "gostergeler": [
   {
    "ulke": "Türkiye",
@@ -1032,6 +1032,20 @@
   },
   {
    "ulke": "ABD",
+   "ad": "İşsizlik oranı",
+   "deger": 4.0,
+   "birim": "%",
+   "donem": "2026-11-01",
+   "tahmin": 4.1,
+   "onceki": 4.1,
+   "kaynak_baslik": "BLS işsizlik oranı (SA)",
+   "kaynak_periyot": "2026-11-01",
+   "frekans": "aylık",
+   "teyit": "BLS",
+   "kaynak_durumu": "BLS resmi verisi"
+  },
+  {
+   "ulke": "ABD",
    "ad": "Politika faizi",
    "deger": 4.0,
    "birim": "%",
@@ -1060,20 +1074,6 @@
   },
   {
    "ulke": "ABD",
-   "ad": "İşsizlik oranı",
-   "deger": 4.0,
-   "birim": "%",
-   "donem": "2026-11-01",
-   "tahmin": 4.1,
-   "onceki": 4.1,
-   "kaynak_baslik": "BLS işsizlik oranı (SA)",
-   "kaynak_periyot": "2026-11-01",
-   "frekans": "aylık",
-   "teyit": "BLS",
-   "kaynak_durumu": "BLS resmi verisi"
-  },
-  {
-   "ulke": "ABD",
    "ad": "Genişletilmiş İşsizlik (U-6)",
    "deger": 7.5,
    "birim": "%",
@@ -1091,14 +1091,14 @@
    "ad": "Politika faizi",
    "deger": 2.65,
    "birim": "%",
-   "donem": "2026-12-06",
+   "donem": "2026-12-09",
    "tahmin": 2.65,
    "onceki": 2.65,
    "kaynak_baslik": "ECB MRO ana refinansman faizi",
-   "kaynak_periyot": "2026-12-06",
+   "kaynak_periyot": "2026-12-09",
    "frekans": "olay",
    "teyit": "ECB",
-   "kaynak_durumu": "son gözlem korundu"
+   "kaynak_durumu": "ECB resmi verisi"
   },
   {
    "ulke": "Türkiye",
