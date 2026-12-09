@@ -16,9 +16,9 @@
 </head>
 <body>
 <header class="topbar"><div class="inner">
-<div class="brand-row"><a class="brand" href="index.html">BIST 30 Günlük Raporlar</a>
+<div class="brand-row"><a class="brand" href="./">BIST 30 Günlük Raporlar</a>
 <button type="button" class="theme-btn" id="tema-btn" onclick="temaDegistir()" title="Açık/Koyu tema" aria-label="Tema değiştir">🌙</button></div>
-<nav><a href="index.html">Ana Sayfa</a><a href="raporlar.html">Raporlar</a><a href="hisse/index.html">Hisseler</a><a href="derin-analiz.html">Derin Analiz</a><a href="makro-analiz.html">Makro Analiz</a><a href="teknik-analiz.html">Teknik Tarama</a><a href="sinyal-karnesi.html">Sinyal Karnesi</a><a href="borsapy-analiz.html">Borsapy Sinyal</a><a href="haberler.html">Haberler</a><a href="sirket-haberleri.html">Şirket Haberleri</a><a href="portfoy.html">Deneme Portföyü</a><a href="haftasonu.html">Hafta Sonu</a><a href="haftasonu-egitimi.html">Borsa Okulu</a><a href="takvim.html">📅 Takvim</a><a href="sozluk.html">Sözlük</a><a href="terimler.html">Terimler</a><a href="muhasebe-terimleri.html">Muhasebe Terimleri</a><a href="robot.html" class="active">İşlem Robotu</a></nav>
+<nav><a href="./">Ana Sayfa</a><a href="raporlar">Raporlar</a><a href="hisse/">Hisseler</a><a href="derin-analiz">Derin Analiz</a><a href="makro-analiz">Makro Analiz</a><a href="teknik-analiz">Teknik Tarama</a><a href="sinyal-karnesi">Sinyal Karnesi</a><a href="borsapy-analiz">Borsapy Sinyal</a><a href="haberler">Haberler</a><a href="sirket-haberleri">Şirket Haberleri</a><a href="portfoy">Deneme Portföyü</a><a href="haftasonu">Hafta Sonu</a><a href="haftasonu-egitimi">Borsa Okulu</a><a href="takvim">📅 Takvim</a><a href="sozluk">Sözlük</a><a href="terimler">Terimler</a><a href="muhasebe-terimleri">Muhasebe Terimleri</a><a href="robot" class="active">İşlem Robotu</a></nav>
 </div></header>
 
 <div class="ticker-bant" id="ticker-bant" style="margin-bottom:16px">
@@ -109,9 +109,6 @@
     setInterval(updateClock, 1000);
     updateClock();
 
-    // Hava durumu: Open-Meteo (anahtarsiz, CORS acik). 5 sn zaman asimi + 10 dk
-    // oturum onbellegi. Hata halinde "—" yazilir; 14.11'e kadar burada SAHTE
-    // "Parçalı Bulutlu" yaziyordu.
     (function () {
         var el = document.getElementById('istanbul-weather');
         if (!el) return;
@@ -250,16 +247,16 @@ Veri: İş Yatırım (EOD) + TradingView (gün içi, ~15 dk gecikmeli) · Komisy
 Son güncelleme: 09.12.2026 17:30 (İstanbul) · Burada yer alan hiçbir içerik yatırım tavsiyesi değildir.</p>
 </main>
 <nav class="altbar" aria-label="Hızlı menü">
-<a href="index.html"><span class="i" aria-hidden="true">📊</span>Raporlar</a>
-<a href="teknik-analiz.html"><span class="i" aria-hidden="true">📈</span>Teknik</a>
-<a href="hisse/index.html"><span class="i" aria-hidden="true">🏦</span>Hisseler</a>
-<a href="portfoy.html"><span class="i" aria-hidden="true">💼</span>Portföy</a>
-<a href="robot.html" class="active"><span class="i" aria-hidden="true">🤖</span>Robot</a>
-<a href="haberler.html"><span class="i" aria-hidden="true">📰</span>Haberler</a>
-<a href="takvim.html"><span class="i" aria-hidden="true">📅</span>Takvim</a>
+<a href="./"><span class="i" aria-hidden="true">📊</span>Raporlar</a>
+<a href="teknik-analiz"><span class="i" aria-hidden="true">📈</span>Teknik</a>
+<a href="hisse/"><span class="i" aria-hidden="true">🏦</span>Hisseler</a>
+<a href="portfoy"><span class="i" aria-hidden="true">💼</span>Portföy</a>
+<a href="robot" class="active"><span class="i" aria-hidden="true">🤖</span>Robot</a>
+<a href="haberler"><span class="i" aria-hidden="true">📰</span>Haberler</a>
+<a href="takvim"><span class="i" aria-hidden="true">📅</span>Takvim</a>
 </nav>
 <footer class="footer">Burada yer alan bilgi, yorum ve öneriler bilgilendirme amaçlıdır; yatırım danışmanlığı kapsamında değildir, yatırım tavsiyesi değildir.
-Simülasyon sonuçları geçmiş performansın gelecek getiri göstergesi değildir. Veri kaynakları: İş Yatırım, RSS haber akışları &bull; Analiz: yapay zeka (çok ajanlı sistem)<br><a href="gizlilik.html" style="color:inherit">Gizlilik &amp; KVKK</a></footer>
+Simülasyon sonuçları geçmiş performansın gelecek getiri göstergesi değildir. Veri kaynakları: İş Yatırım, RSS haber akışları &bull; Analiz: yapay zeka (çok ajanlı sistem)<br><a href="gizlilik" style="color:inherit">Gizlilik &amp; KVKK</a></footer>
 <script>
 function temaDegistir() {
   var kok = document.documentElement;
@@ -275,9 +272,6 @@ function temaDegistir() {
 })();
 </script>
 <script>
-/* Canlı katman: /api/robot (son commit'lenen durum + canlı fiyat) — üst şerit,
-   KPI kartları, pozisyonlar, işlem defteri ve özkaynak eğrisi tarayıcıda
-   yeniden render edilir; 19:30/10:30 statik yayını beklemeden güncel kalır. */
 (function() {
   var kutu = document.getElementById('robot-canli');
   function tr(x, h) {
@@ -397,8 +391,6 @@ function temaDegistir() {
   var isaretli = null, bekleyen = null, planlandi = false;
   var onbellek = new WeakMap();
 
-  /* En yakin yatay kaydirilabilir ust oge. Sonuc WeakMap'te tutulur: fare bir
-     tablonun uzerinde gezerken her karede yeniden yerlesim olcumu yapilmasin. */
   function kaydirilabilir(el) {
     var yol = [], bulunan = null;
     while (el && el.nodeType === 1 && el !== document.body && el !== document.documentElement) {
@@ -414,8 +406,6 @@ function temaDegistir() {
     return bulunan;
   }
 
-  /* Imlec ipucu: fare kaydirilabilir bir alana girdiginde grab imleci.
-     Kare basina en fazla bir tarama yapilir. */
   function imlec(e) {
     bekleyen = e.target;
     if (planlandi) return;
@@ -470,7 +460,6 @@ function temaDegistir() {
   document.addEventListener('pointerup', bitir);
   document.addEventListener('pointercancel', bitir);
 
-  /* Surukleme sonrasi baglanti tiklamasi sayilmasin. */
   document.addEventListener('click', function (e) {
     if (!yut) return;
     yut = false;
@@ -478,14 +467,12 @@ function temaDegistir() {
     e.stopPropagation();
   }, true);
 
-  /* Baglantinin native suruklenmesi (hayalet gorsel) tut-sur'u bozmasin. */
   document.addEventListener('dragstart', function (e) {
     if (k) e.preventDefault();
   });
 
   document.addEventListener('pointerover', imlec);
 
-  /* Yerlesim degisince olcum onbellegi gecersiz. */
   function tazele() { onbellek = new WeakMap(); }
   window.addEventListener('resize', tazele);
   window.addEventListener('load', tazele);
@@ -505,7 +492,6 @@ function temaDegistir() {
     if (!iz) return null;
     kilit++;   // kendi DOM yazimlarimiz gozcuya yakalanmasin
     try {
-      // Onceki cogaltmalarimizi at; periyot her zaman sunucudan gelen icerik olsun.
       var ekler = iz.querySelectorAll('.ticker-ek');
       for (var i = 0; i < ekler.length; i++) ekler[i].parentNode.removeChild(ekler[i]);
       var tek = iz.innerHTML;
@@ -563,8 +549,6 @@ function temaDegistir() {
     requestAnimationFrame(adim);
   }
 
-  // Guvenlik agi: konum her karede yazildigi icin normalde tetiklenmez. Yine de
-  // serit bandi kapatmiyorsa (tarayici kaymasi) yeniden kurulur.
   var sonKur = 0;
   function denetle() {
     for (var i = 0; i < kayitlar.length; i++) {
@@ -588,8 +572,6 @@ function temaDegistir() {
   window.addEventListener('orientationchange', yeniden);
   window.addEventListener('load', yeniden);
 
-  // Serit icerigi fetch ile sonradan yenileniyor (5 dk). Icerik degisince
-  // periyot yeniden olculmeli.
   if (window.MutationObserver) {
     var gozcu = new window.MutationObserver(function () {
       if (kilit) return;
