@@ -342,3 +342,4 @@
 2026-12-09,00:33,derin,NVID,nvidia/nemotron-3-ultra-550b-a55b,1,17447,5709,201.8,5,isim=3;toplam_metin=1;piyasa=1,hayir,NVID/nvidia/nemotron-3-ultra-550b-a55bx1,17447,5709
 2026-12-09,00:45,ceviri,MISTRAL,deepseek-v4-1-flash-1017,595,185422,51044,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x595(185422+51044),185422,51044
 2026-12-09,01:09,radyo,MISTRAL,deepseek-v4-1-flash-1017,1,3645,2743,11.5,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x1,10247,18743
+2026-12-09,04:20,radyo,MISTRAL,deepseek-v4-1-flash-1017,1,3642,3240,15.8,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x1,10232,19240
