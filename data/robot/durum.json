@@ -3,12 +3,12 @@
   "braket_versiyonu": 2,
   "bugun_alinan": [],
   "bugun_satilan": [],
-  "bugun_tarih": "2026-12-08",
+  "bugun_tarih": "2026-12-09",
   "gerceklesen_kz": -10824.642891079984,
   "kapital0": 100000.0,
-  "kontrol_sayisi": 17,
-  "nakit": 68068.47128611842,
-  "onceki_kapanis_ozkaynak": 93160.69,
+  "kontrol_sayisi": 1,
+  "nakit": 68133.79443777986,
+  "onceki_kapanis_ozkaynak": 93225.95,
   "ozkayit": [
     [
       "2026-09-25",
@@ -645,7 +645,7 @@
     }
   },
   "rejim": "ayi",
-  "son_bar_tarihi": "2026-12-07",
+  "son_bar_tarihi": "2026-12-08",
   "son_fiyatlar": {
     "AEFES": 14.79,
     "AKBNK": 55.8,
@@ -678,8 +678,8 @@
     "VAKBN": 28.92,
     "YKBNK": 31.06
   },
-  "son_repo_tarihi": "2026-12-08",
+  "son_repo_tarihi": "2026-12-09",
   "toplam_kesinti": 833.03,
-  "toplam_repo_kazanci": 2693.15,
+  "toplam_repo_kazanci": 2758.47,
   "versiyon": 1
 }
