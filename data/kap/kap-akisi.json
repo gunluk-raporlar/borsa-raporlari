@@ -8,6 +8,34 @@
   "AEFES": [
    {
     "kaynak": "KAP",
+    "tarih": "10 Aralık 17:29",
+    "baslik": "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710052",
+    "genis": true
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 16:06",
+    "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709942",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 15:56",
+    "baslik": "Pay Bazında Devre Kesici Bildirimi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709932",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 10:51",
+    "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709715",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "30 Kasım 18:30",
     "baslik": "Şirket Genel Bilgi Formu",
     "url": "https://www.kap.org.tr/tr/Bildirim/1703948",
@@ -33,72 +61,37 @@
     "baslik": "SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
     "url": "https://www.kap.org.tr/tr/Bildirim/1697234",
     "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 18:21",
-    "baslik": "Kredi Derecelendirmesi",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695430",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 17:54",
-    "baslik": "Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695210",
-    "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 16:27",
-    "baslik": "Borsada İşlem Gören Tipe Dönüşüm Duyurusu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695077",
-    "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "4 Kasım 22:01",
-    "baslik": "Sorumluluk Beyanı (Konsolide)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1692849",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "4 Kasım 21:59",
-    "baslik": "Geleceğe Dönük Değerlendirmeler",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1692847",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "4 Kasım 21:57",
-    "baslik": "Özel Durum Açıklaması (Genel)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1692846",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "4 Kasım 21:55",
-    "baslik": "Faaliyet Raporu (Konsolide)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1692845",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "4 Kasım 21:53",
-    "baslik": "Finansal Rapor",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1692843",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "2 Kasım 15:37",
-    "baslik": "Şirket Genel Bilgi Formu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1690884",
-    "genis": false
    }
   ],
   "AKBNK": [
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 17:49",
+    "baslik": "Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710076",
+    "genis": true
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 14:32",
+    "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709843",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 10:17",
+    "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709682",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 10:16",
+    "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709681",
+    "genis": false
+   },
    {
     "kaynak": "KAP",
     "tarih": "9 Aralık 16:48",
@@ -175,16 +168,23 @@
     "baslik": "Pay Bazında Devre Kesici Bildirimi",
     "url": "https://www.kap.org.tr/tr/Bildirim/1702594",
     "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "19 Kasım 23:33",
-    "baslik": "SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1700461",
-    "genis": true
    }
   ],
   "ASELS": [
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 14:39",
+    "baslik": "Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709857",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 14:00",
+    "baslik": "Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709813",
+    "genis": false
+   },
    {
     "kaynak": "KAP",
     "tarih": "9 Aralık 17:07",
@@ -257,6 +257,13 @@
    }
   ],
   "ASTOR": [
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 20:25",
+    "baslik": "Özel Durum Açıklaması (Genel)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710183",
+    "genis": false
+   },
    {
     "kaynak": "KAP",
     "tarih": "9 Aralık 17:08",
@@ -333,34 +340,6 @@
     "baslik": "SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
     "url": "https://www.kap.org.tr/tr/Bildirim/1697234",
     "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 22:44",
-    "baslik": "Özel Durum Açıklaması (Genel)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1696070",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 22:43",
-    "baslik": "Sorumluluk Beyanı (Konsolide)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1696069",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 22:43",
-    "baslik": "Faaliyet Raporu (Konsolide)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1696067",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 22:42",
-    "baslik": "Finansal Rapor",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1696065",
-    "genis": false
    }
   ],
   "BIMAS": [
@@ -573,6 +552,13 @@
   "ENKAI": [
    {
     "kaynak": "KAP",
+    "tarih": "10 Aralık 08:52",
+    "baslik": "Pay Alım Satım Bildirimi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709609",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "8 Aralık 08:46",
     "baslik": "Pay Alım Satım Bildirimi",
     "url": "https://www.kap.org.tr/tr/Bildirim/1708108",
@@ -667,13 +653,6 @@
     "tarih": "17 Kasım 08:57",
     "baslik": "Pay Alım Satım Bildirimi",
     "url": "https://www.kap.org.tr/tr/Bildirim/1698693",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "16 Kasım 08:32",
-    "baslik": "Pay Alım Satım Bildirimi",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1698236",
     "genis": false
    }
   ],
@@ -866,6 +845,13 @@
   "GARAN": [
    {
     "kaynak": "KAP",
+    "tarih": "10 Aralık 18:54",
+    "baslik": "Payların Geri Alınmasına İlişkin Bildirim",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710153",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "9 Aralık 19:01",
     "baslik": "Payların Geri Alınmasına İlişkin Bildirim",
     "url": "https://www.kap.org.tr/tr/Bildirim/1709555",
@@ -961,13 +947,6 @@
     "baslik": "BIST Pay Endeksleri",
     "url": "https://www.kap.org.tr/tr/Bildirim/1705654",
     "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "2 Aralık 18:23",
-    "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1705619",
-    "genis": false
    }
   ],
   "GUBRF": [
@@ -1080,6 +1059,34 @@
   "ISCTR": [
    {
     "kaynak": "KAP",
+    "tarih": "10 Aralık 16:56",
+    "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710005",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 16:04",
+    "baslik": "İhraç Tavanına İlişkin Bildirim",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709938",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 16:04",
+    "baslik": "İhraç Tavanına İlişkin Bildirim",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709937",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 16:03",
+    "baslik": "İhraç Tavanına İlişkin Bildirim",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709936",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "9 Aralık 10:34",
     "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1709080",
@@ -1154,37 +1161,23 @@
     "baslik": "Pay Alım Satım Bildirimi",
     "url": "https://www.kap.org.tr/tr/Bildirim/1705597",
     "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "2 Aralık 16:36",
-    "baslik": "Borsada İşlem Gören Tipe Dönüşüm Duyurusu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1705392",
-    "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "2 Aralık 09:35",
-    "baslik": "Özel Durum Açıklaması (Genel)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1704937",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "1 Aralık 17:24",
-    "baslik": "Borsada İşlem Gören Tipe Dönüşüm Duyurusu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1704672",
-    "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "1 Aralık 16:55",
-    "baslik": "Şirket Genel Bilgi Formu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1704622",
-    "genis": false
    }
   ],
   "KCHOL": [
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 18:16",
+    "baslik": "Şirket Genel Bilgi Formu",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710106",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 18:15",
+    "baslik": "Özel Durum Açıklaması (Genel)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710105",
+    "genis": false
+   },
    {
     "kaynak": "KAP",
     "tarih": "7 Aralık 08:30",
@@ -1254,41 +1247,6 @@
     "baslik": "SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
     "url": "https://www.kap.org.tr/tr/Bildirim/1697234",
     "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 18:28",
-    "baslik": "Şirket Genel Bilgi Formu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695495",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 18:28",
-    "baslik": "Özel Durum Açıklaması (Genel)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695490",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 18:17",
-    "baslik": "Sorumluluk Beyanı (Konsolide)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695389",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 18:17",
-    "baslik": "Faaliyet Raporu (Konsolide)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695387",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 18:16",
-    "baslik": "Finansal Rapor",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695371",
-    "genis": false
    }
   ],
   "KRDMD": [
@@ -1608,6 +1566,13 @@
   "PGSUS": [
    {
     "kaynak": "KAP",
+    "tarih": "10 Aralık 20:07",
+    "baslik": "Özel Durum Açıklaması (Genel)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710181",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "7 Aralık 19:32",
     "baslik": "Payların Geri Alınmasına İlişkin Bildirim",
     "url": "https://www.kap.org.tr/tr/Bildirim/1708073",
@@ -1682,37 +1647,16 @@
     "baslik": "Özel Durum Açıklaması (Genel)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1696738",
     "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 19:35",
-    "baslik": "Özel Durum Açıklaması (Genel)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695830",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 19:35",
-    "baslik": "Faaliyet Raporu (Konsolide)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695829",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 19:35",
-    "baslik": "Finansal Rapor",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695827",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 19:35",
-    "baslik": "Sorumluluk Beyanı (Konsolide)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695826",
-    "genis": false
    }
   ],
   "SAHOL": [
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 16:07",
+    "baslik": "Pay Alım Satım Bildirimi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709943",
+    "genis": false
+   },
    {
     "kaynak": "KAP",
     "tarih": "8 Aralık 17:03",
@@ -1810,13 +1754,6 @@
     "baslik": "Kamuyu Aydınlatma Platformu Duyurusu",
     "url": "https://www.kap.org.tr/tr/Bildirim/1700907",
     "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "20 Kasım 19:52",
-    "baslik": "Şirket Genel Bilgi Formu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1700878",
-    "genis": false
    }
   ],
   "SASA": [
@@ -1873,6 +1810,13 @@
   "SISE": [
    {
     "kaynak": "KAP",
+    "tarih": "10 Aralık 18:57",
+    "baslik": "Özel Durum Açıklaması (Genel)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710157",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "9 Aralık 18:21",
     "baslik": "Kredi Derecelendirmesi",
     "url": "https://www.kap.org.tr/tr/Bildirim/1709513",
@@ -1925,13 +1869,6 @@
     "tarih": "10 Kasım 12:33",
     "baslik": "Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri",
     "url": "https://www.kap.org.tr/tr/Bildirim/1696356",
-    "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 16:27",
-    "baslik": "Borsada İşlem Gören Tipe Dönüşüm Duyurusu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695077",
     "genis": true
    }
   ],
@@ -2001,6 +1938,20 @@
    }
   ],
   "TCELL": [
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 18:13",
+    "baslik": "Şirket Genel Bilgi Formu",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710101",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "10 Aralık 18:13",
+    "baslik": "Özel Durum Açıklaması (Genel)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710100",
+    "genis": false
+   },
    {
     "kaynak": "KAP",
     "tarih": "9 Aralık 09:05",
@@ -2083,27 +2034,6 @@
     "tarih": "11 Kasım 09:17",
     "baslik": "Özel Durum Açıklaması (Genel)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1696806",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 18:42",
-    "baslik": "Özel Durum Açıklaması (Genel)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695616",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 18:41",
-    "baslik": "Özel Durum Açıklaması (Genel)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695613",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "9 Kasım 18:41",
-    "baslik": "Sorumluluk Beyanı (Konsolide)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1695610",
     "genis": false
    }
   ],
@@ -2496,6 +2426,13 @@
   "TTKOM": [
    {
     "kaynak": "KAP",
+    "tarih": "10 Aralık 18:37",
+    "baslik": "Özel Durum Açıklaması (Genel)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710146",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "9 Aralık 18:31",
     "baslik": "Özel Durum Açıklaması (Genel)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1709524",
@@ -2590,13 +2527,6 @@
     "tarih": "25 Kasım 23:28",
     "baslik": "Özel Durum Açıklaması (Genel)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1702817",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "24 Kasım 15:49",
-    "baslik": "Şirket Genel Bilgi Formu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1701912",
     "genis": false
    }
   ],
