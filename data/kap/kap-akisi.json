@@ -1,7 +1,7 @@
 {
  "meta": {
   "kaynak": "KAP bildirim-sorgu-sonuc (www.kap.org.tr resmi; kuresel sayfa ~son 6 gun + sirket sayfalari gecerli ay)",
-  "tarih": "09.12.2026",
+  "tarih": "10.12.2026",
   "not": "Akis sayfasi basina en fazla 15 oge; tum url'ler resmi kap.org.tr"
  },
  "hisseler": {
@@ -2203,6 +2203,34 @@
   "TOASO": [
    {
     "kaynak": "KAP",
+    "tarih": "9 Aralık 21:54",
+    "baslik": "İlişkili Taraf İşlemleri",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709600",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "9 Aralık 21:53",
+    "baslik": "Geleceğe Dönük Değerlendirmeler",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709599",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "9 Aralık 21:53",
+    "baslik": "Özel Durum Açıklaması (Genel)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709598",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "9 Aralık 21:52",
+    "baslik": "Yeni İş İlişkisi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709597",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "3 Aralık 17:59",
     "baslik": "SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
     "url": "https://www.kap.org.tr/tr/Bildirim/1706241",
@@ -2249,41 +2277,6 @@
     "baslik": "Borsada İşlem Gören Tipe Dönüşüm Duyurusu",
     "url": "https://www.kap.org.tr/tr/Bildirim/1695077",
     "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "5 Kasım 20:37",
-    "baslik": "Faaliyet Raporu (Konsolide)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1693479",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "5 Kasım 20:37",
-    "baslik": "Finansal Rapor",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1693478",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "5 Kasım 20:35",
-    "baslik": "Sorumluluk Beyanı (Konsolide)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1693477",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "4 Kasım 12:45",
-    "baslik": "Temerrüt İşlemi",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1692138",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "4 Kasım 10:40",
-    "baslik": "Temerrüt İşlemi",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1692075",
-    "genis": false
    }
   ],
   "TRALT": [

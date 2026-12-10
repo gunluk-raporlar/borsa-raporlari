@@ -1,0 +1,1512 @@
+[
+  {
+    "tarih": "2026-12-10",
+    "saat": "10:00",
+    "ulke": "TR",
+    "olay": "Industrial Production YoY",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 2.6
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "10:00",
+    "ulke": "TR",
+    "olay": "Industrial Production MoM NSA",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 8.1
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "14:00",
+    "ulke": "TR",
+    "olay": "TCMB Interest Rate Decision",
+    "onem": 0,
+    "tahmin": 36,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "14:00",
+    "ulke": "TR",
+    "olay": "Late Liquidity Window Rate",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "14:30",
+    "ulke": "TR",
+    "olay": "Net Foreign Exchange Reserves",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 27.11
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Core Inflation Rate MoM",
+    "onem": 1,
+    "tahmin": 0.2,
+    "gercek": null,
+    "onceki": 0.3
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Core Inflation Rate YoY",
+    "onem": 1,
+    "tahmin": 2.9,
+    "gercek": null,
+    "onceki": 2.6
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Inflation Rate MoM",
+    "onem": 1,
+    "tahmin": -0.1,
+    "gercek": null,
+    "onceki": 0.4
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Inflation Rate MoM NSA",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.17
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "CPI-W",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 331.147
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "CPI",
+    "onem": 0,
+    "tahmin": 335.947,
+    "gercek": null,
+    "onceki": 337.511
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Inflation Rate YoY",
+    "onem": 1,
+    "tahmin": 3.7,
+    "gercek": null,
+    "onceki": 3.7
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "CPI seasonally adjusted",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 337.48
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Real Average Weekly Earnings MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "USDA Pork Net Export Sales",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 21
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "USDA Pork Gross Export Sales",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 25
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Initial Jobless Claims",
+    "onem": 0,
+    "tahmin": 191,
+    "gercek": null,
+    "onceki": 181
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "4-Week Bill Auction Allotted at High",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "4-Week Bill Auction Bid-to-Cover",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "4-Week Bill Auction Total Accepted",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "20:00",
+    "ulke": "US",
+    "olay": "WASDE Poultry Production",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 55.264
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "21:00",
+    "ulke": "US",
+    "olay": "30-Year Bond Auction Allotted at High",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "21:00",
+    "ulke": "US",
+    "olay": "30-Year Bond Auction Bid-to-Cover",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "21:00",
+    "ulke": "US",
+    "olay": "30-Year Bond Auction Total Accepted",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-10",
+    "saat": "22:00",
+    "ulke": "US",
+    "olay": "Monthly Budget Statement",
+    "onem": 0,
+    "tahmin": -250,
+    "gercek": null,
+    "onceki": -404
+  },
+  {
+    "tarih": "2026-12-11",
+    "saat": "22:00",
+    "ulke": "US",
+    "olay": "Baker Hughes Gas Rig Count",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 127
+  },
+  {
+    "tarih": "2026-12-14",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "3-Month Bill Auction Allotted at High",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-14",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "3-Month Bill Auction Bid-to-Cover",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-14",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "3-Month Bill Auction Total Accepted",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-14",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "6-Month Bill Auction Allotted at High",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-14",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "6-Month Bill Auction Bid-to-Cover",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-14",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "6-Month Bill Auction Total Accepted",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-15",
+    "saat": "13:00",
+    "ulke": "EU",
+    "olay": "ZEW Economic Sentiment Index",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 26.5
+  },
+  {
+    "tarih": "2026-12-15",
+    "saat": "13:00",
+    "ulke": "EU",
+    "olay": "Industrial Production MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.2
+  },
+  {
+    "tarih": "2026-12-15",
+    "saat": "14:00",
+    "ulke": "EU",
+    "olay": "Reserve Assets",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 1762.5
+  },
+  {
+    "tarih": "2026-12-15",
+    "saat": "16:15",
+    "ulke": "US",
+    "olay": "ADP Employment Change Weekly",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": 9000,
+    "onceki": 9000
+  },
+  {
+    "tarih": "2026-12-15",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "NY Empire State Manufacturing Index",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 7.8
+  },
+  {
+    "tarih": "2026-12-15",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "PPI MoM",
+    "onem": 1,
+    "tahmin": -0.1,
+    "gercek": null,
+    "onceki": 0.3
+  },
+  {
+    "tarih": "2026-12-15",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Core PPI MoM",
+    "onem": 0,
+    "tahmin": 0.2,
+    "gercek": null,
+    "onceki": 0.3
+  },
+  {
+    "tarih": "2026-12-15",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "PPI Machinery Manufacturing",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 200.8
+  },
+  {
+    "tarih": "2026-12-15",
+    "saat": "20:00",
+    "ulke": "US",
+    "olay": "NOPA Soybean Oil Stocks",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 1.171
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "00:00",
+    "ulke": "US",
+    "olay": "Net Long-term TIC Flows",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 155.3
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "00:30",
+    "ulke": "US",
+    "olay": "API Crude Oil Stock Change",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 2.231
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "12:00",
+    "ulke": "EU",
+    "olay": "S&P Global Composite PMI Flash",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "12:00",
+    "ulke": "EU",
+    "olay": "S&P Global Manufacturing PMI Flash",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "12:00",
+    "ulke": "EU",
+    "olay": "S&P Global Services PMI Flash",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "13:00",
+    "ulke": "EU",
+    "olay": "Balance of Trade",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": -10.3
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "13:00",
+    "ulke": "EU",
+    "olay": "Balance of Trade s.a",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "15:00",
+    "ulke": "US",
+    "olay": "MBA 5/1 ARM Contract Rate",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 6.4
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "15:00",
+    "ulke": "US",
+    "olay": "MBA 5/1 ARM Effective Rate",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 6.74
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "15:00",
+    "ulke": "US",
+    "olay": "MBA 15-Year Mortgage Contract Rate",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 6.73
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "15:00",
+    "ulke": "US",
+    "olay": "MBA 15-Year Mortgage Effective Rate",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 6.95
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "15:00",
+    "ulke": "US",
+    "olay": "MBA 15-Year Mortgage Points",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.9
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "15:00",
+    "ulke": "US",
+    "olay": "MBA 30-Year Mortgage Rate",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 7.35
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "15:00",
+    "ulke": "US",
+    "olay": "MBA 5/1 ARM Points",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.93
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Retail Sales Ex Autos MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.6
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Retail Sales MoM",
+    "onem": 1,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.2
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "17:15",
+    "ulke": "US",
+    "olay": "Industrial Production MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": -0.4
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "17:45",
+    "ulke": "US",
+    "olay": "S&P Global Services PMI Flash",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "17:45",
+    "ulke": "US",
+    "olay": "S&P Global Composite PMI Flash",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "17:45",
+    "ulke": "US",
+    "olay": "S&P Global Manufacturing PMI Flash",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "18:00",
+    "ulke": "US",
+    "olay": "Business Inventories MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.5
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "18:00",
+    "ulke": "US",
+    "olay": "NAHB Housing Market Index",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 25
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "18:30",
+    "ulke": "US",
+    "olay": "EIA Crude Oil Stocks Change",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 2.36
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "18:30",
+    "ulke": "US",
+    "olay": "EIA Gasoline Stocks Change",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 4.42
+  },
+  {
+    "tarih": "2026-12-16",
+    "saat": "18:30",
+    "ulke": "US",
+    "olay": "EIA Crude Oil Exports Change",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": -0.18
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "13:00",
+    "ulke": "EU",
+    "olay": "HICP Excluding Tobacco",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 104.78
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "14:30",
+    "ulke": "TR",
+    "olay": "Net Foreign Exchange Reserves",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "16:15",
+    "ulke": "EU",
+    "olay": "Deposit Facility Rate",
+    "onem": 1,
+    "tahmin": 2.75,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "16:15",
+    "ulke": "EU",
+    "olay": "ECB Interest Rate Decision",
+    "onem": 1,
+    "tahmin": 2.9,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "United States-Imports/Exports-Export Prices YY *",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 11.63
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Export Prices MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 1.1
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Import Prices MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 1.1
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Housing Starts",
+    "onem": 1,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 1.309
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Housing Starts MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 9.9
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Building Permits Prel",
+    "onem": 1,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 1.295
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Building Permits MoM Prel",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": -7.4
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Philadelphia Fed Manufacturing Index",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 6.3
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "USDA Pork Net Export Sales",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "USDA Pork Gross Export Sales",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Initial Jobless Claims",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "18:00",
+    "ulke": "US",
+    "olay": "Pending Home Sales Index",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 63
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "18:00",
+    "ulke": "US",
+    "olay": "Pending Home Sales MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": -4.7
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "4-Week Bill Auction Allotted at High",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "4-Week Bill Auction Bid-to-Cover",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "4-Week Bill Auction Total Accepted",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-18",
+    "saat": "12:00",
+    "ulke": "EU",
+    "olay": "Current Account s.a",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 12.5
+  },
+  {
+    "tarih": "2026-12-18",
+    "saat": "13:00",
+    "ulke": "EU",
+    "olay": "Construction Output MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-18",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Current Account",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": -246
+  },
+  {
+    "tarih": "2026-12-18",
+    "saat": "18:00",
+    "ulke": "US",
+    "olay": "Michigan Consumer Sentiment Final",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 51.5
+  },
+  {
+    "tarih": "2026-12-18",
+    "saat": "22:00",
+    "ulke": "US",
+    "olay": "Baker Hughes Gas Rig Count",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-21",
+    "saat": "10:00",
+    "ulke": "TR",
+    "olay": "Consumer Confidence",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 86.8
+  },
+  {
+    "tarih": "2026-12-21",
+    "saat": "10:00",
+    "ulke": "TR",
+    "olay": "Business Confidence",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 99.2
+  },
+  {
+    "tarih": "2026-12-21",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Chicago Fed National Activity Index",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": -0.06
+  },
+  {
+    "tarih": "2026-12-21",
+    "saat": "18:00",
+    "ulke": "EU",
+    "olay": "Consumer Confidence Flash",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": -16.9
+  },
+  {
+    "tarih": "2026-12-21",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "3-Month Bill Auction Allotted at High",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-21",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "3-Month Bill Auction Bid-to-Cover",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-21",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "3-Month Bill Auction Total Accepted",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-21",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "6-Month Bill Auction Allotted at High",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-21",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "6-Month Bill Auction Bid-to-Cover",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-21",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "6-Month Bill Auction Total Accepted",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-22",
+    "saat": "16:15",
+    "ulke": "US",
+    "olay": "ADP Employment Change Weekly",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 9000
+  },
+  {
+    "tarih": "2026-12-22",
+    "saat": "18:00",
+    "ulke": "US",
+    "olay": "CB Consumer Confidence",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 103.3
+  },
+  {
+    "tarih": "2026-12-22",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "52-Week Bill Auction Allotted at High",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-22",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "52-Week Bill Auction Bid-to-Cover",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-22",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "52-Week Bill Auction Total Accepted",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-22",
+    "saat": "21:00",
+    "ulke": "US",
+    "olay": "5-Year TIPS Auction Allotted at High",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-22",
+    "saat": "21:00",
+    "ulke": "US",
+    "olay": "5-Year TIPS Auction Bid-to-Cover",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-22",
+    "saat": "21:00",
+    "ulke": "US",
+    "olay": "5-Year TIPS Auction Total Accepted",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-22",
+    "saat": "21:00",
+    "ulke": "US",
+    "olay": "20-Year Bond Auction Allotted at High",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-22",
+    "saat": "21:00",
+    "ulke": "US",
+    "olay": "20-Year Bond Auction Bid-to-Cover",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-22",
+    "saat": "21:00",
+    "ulke": "US",
+    "olay": "20-Year Bond Auction Total Accepted",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "00:30",
+    "ulke": "US",
+    "olay": "API Crude Oil Stock Change",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "15:00",
+    "ulke": "US",
+    "olay": "MBA 5/1 ARM Contract Rate",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "15:00",
+    "ulke": "US",
+    "olay": "MBA 5/1 ARM Effective Rate",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "15:00",
+    "ulke": "US",
+    "olay": "MBA 15-Year Mortgage Contract Rate",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "15:00",
+    "ulke": "US",
+    "olay": "MBA 15-Year Mortgage Effective Rate",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "15:00",
+    "ulke": "US",
+    "olay": "MBA 15-Year Mortgage Points",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "15:00",
+    "ulke": "US",
+    "olay": "MBA 30-Year Mortgage Rate",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "15:00",
+    "ulke": "US",
+    "olay": "MBA 5/1 ARM Points",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Personal Spending MoM",
+    "onem": 1,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.3
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "PCE Services Prices ex Energy & Housing MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.3
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "PCE Prices ex Food, Energy & Housing MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.3
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "PCE Price Index MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.3
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Core PCE Price Index MoM",
+    "onem": 1,
+    "tahmin": 0.2,
+    "gercek": null,
+    "onceki": 0.3
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "PCE Price Index YoY",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 3.8
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Personal Income MoM",
+    "onem": 1,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.7
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "GDP Price Index QoQ Final",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 6.1
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "GDP Growth Rate QoQ Final",
+    "onem": 1,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 2.2
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "PCE Prices ex Food, Energy & Housing QoQ Final",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 3.1
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "PCE Services Prices ex Energy & Housing QoQ Final",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 3.6
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Durable Goods Orders MoM",
+    "onem": 1,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.2
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Durable Goods Orders Ex Transp MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.5
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "18:00",
+    "ulke": "US",
+    "olay": "New Home Sales",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 0.701
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "18:00",
+    "ulke": "US",
+    "olay": "New Home Sales MoM",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 14.2
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "18:30",
+    "ulke": "US",
+    "olay": "EIA Ethanol Production",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 1170
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "18:30",
+    "ulke": "US",
+    "olay": "EIA Ethanol Stocks",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": 23992
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "18:30",
+    "ulke": "US",
+    "olay": "EIA Crude Oil Stocks Change",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "18:30",
+    "ulke": "US",
+    "olay": "EIA Gasoline Stocks Change",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "18:30",
+    "ulke": "US",
+    "olay": "EIA Crude Oil Exports Change",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "2-Year FRN Auction Allotted at High",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "2-Year FRN Auction Bid-to-Cover",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "2-Year FRN Auction Total Accepted",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "22:00",
+    "ulke": "US",
+    "olay": "Baker Hughes Gas Rig Count",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-24",
+    "saat": "14:30",
+    "ulke": "TR",
+    "olay": "Net Foreign Exchange Reserves",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-24",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "USDA Pork Net Export Sales",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-24",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "USDA Pork Gross Export Sales",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-24",
+    "saat": "16:30",
+    "ulke": "US",
+    "olay": "Initial Jobless Claims",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-24",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "4-Week Bill Auction Allotted at High",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-24",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "4-Week Bill Auction Bid-to-Cover",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  },
+  {
+    "tarih": "2026-12-24",
+    "saat": "19:30",
+    "ulke": "US",
+    "olay": "4-Week Bill Auction Total Accepted",
+    "onem": 0,
+    "tahmin": null,
+    "gercek": null,
+    "onceki": null
+  }
+]
