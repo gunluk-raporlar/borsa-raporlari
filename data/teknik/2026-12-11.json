@@ -1,22 +1,5 @@
 [
   {
-    "hisse": "THYAO",
-    "son": 309.5,
-    "deg60": 8.5,
-    "gunluk": -0.08,
-    "sektor": "Havacılık & Ulaştırma",
-    "kisa": "BEKLE",
-    "orta": "AL",
-    "uzun": "AL",
-    "wt": "SAT",
-    "wt1": -7.4,
-    "konum": 43.0,
-    "r": 0.55,
-    "puan": 2,
-    "genel": "NÖTR",
-    "stale": true
-  },
-  {
     "hisse": "TOASO",
     "son": 276.0,
     "deg60": 1.38,
@@ -63,6 +46,23 @@
     "wt1": -32.0,
     "konum": 22.0,
     "r": 0.61,
+    "puan": 1,
+    "genel": "SAT",
+    "stale": false
+  },
+  {
+    "hisse": "THYAO",
+    "son": 314.0,
+    "deg60": 15.02,
+    "gunluk": 1.45,
+    "sektor": "Havacılık & Ulaştırma",
+    "kisa": "BEKLE",
+    "orta": "AL",
+    "uzun": "BEKLE",
+    "wt": "SAT",
+    "wt1": -6.3,
+    "konum": 48.0,
+    "r": 0.55,
     "puan": 1,
     "genel": "SAT",
     "stale": false
@@ -393,19 +393,19 @@
   {
     "hisse": "AKBNK",
     "son": 56.25,
-    "deg60": -19.12,
-    "gunluk": 0.81,
+    "deg60": -13.73,
+    "gunluk": 0.0,
     "sektor": "Bankacılık",
     "kisa": "SAT",
     "orta": "SAT",
     "uzun": "SAT",
     "wt": "SAT",
-    "wt1": -55.1,
-    "konum": 13.0,
-    "r": -0.72,
+    "wt1": -54.5,
+    "konum": 18.0,
+    "r": -0.76,
     "puan": 0,
     "genel": "GÜÇLÜ SAT",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "EKGYO",
@@ -494,19 +494,19 @@
   },
   {
     "hisse": "SISE",
-    "son": 29.94,
-    "deg60": -29.39,
-    "gunluk": -0.6,
+    "son": 30.22,
+    "deg60": -20.93,
+    "gunluk": 0.94,
     "sektor": "Cam & Seramik",
     "kisa": "SAT",
     "orta": "SAT",
     "uzun": "SAT",
     "wt": "SAT",
-    "wt1": -53.9,
-    "konum": 34.0,
+    "wt1": -53.8,
+    "konum": 45.0,
     "r": -0.93,
     "puan": 0,
     "genel": "GÜÇLÜ SAT",
-    "stale": true
+    "stale": false
   }
 ]
