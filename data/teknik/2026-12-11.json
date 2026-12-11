@@ -150,7 +150,7 @@
     "r": -0.82,
     "puan": 1,
     "genel": "SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "MGROS",
@@ -184,7 +184,7 @@
     "r": -0.86,
     "puan": 1,
     "genel": "SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "EREGL",
@@ -235,7 +235,7 @@
     "r": -0.9,
     "puan": 1,
     "genel": "SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "AEFES",
@@ -473,7 +473,7 @@
     "r": -0.86,
     "puan": 0,
     "genel": "GÜÇLÜ SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "KCHOL",

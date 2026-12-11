@@ -1,0 +1,86 @@
+{
+ "tarih": "2026-12-11",
+ "etiket": "bot",
+ "cagrilar": [
+  {
+   "islev": "llm_call",
+   "model": "-",
+   "sure_sn": 4.152,
+   "ok": true,
+   "token_giris": 4702,
+   "token_cikis": 776,
+   "saat": "2026-12-11T10:03:55+03:00"
+  },
+  {
+   "islev": "llm_call",
+   "model": "-",
+   "sure_sn": 3.728,
+   "ok": true,
+   "token_giris": 18539,
+   "token_cikis": 891,
+   "saat": "2026-12-11T10:03:58+03:00"
+  },
+  {
+   "islev": "llm_call",
+   "model": "-",
+   "sure_sn": 7.621,
+   "ok": true,
+   "token_giris": 14956,
+   "token_cikis": 1815,
+   "saat": "2026-12-11T10:04:06+03:00"
+  },
+  {
+   "islev": "llm_call",
+   "model": "-",
+   "sure_sn": 5.765,
+   "ok": true,
+   "token_giris": 9738,
+   "token_cikis": 1175,
+   "saat": "2026-12-11T10:04:12+03:00"
+  },
+  {
+   "islev": "llm_call",
+   "model": "-",
+   "sure_sn": 7.09,
+   "ok": true,
+   "token_giris": 3978,
+   "token_cikis": 1182,
+   "saat": "2026-12-11T10:04:19+03:00"
+  },
+  {
+   "islev": "llm_call",
+   "model": "-",
+   "sure_sn": 4.247,
+   "ok": true,
+   "token_giris": 22707,
+   "token_cikis": 1046,
+   "saat": "2026-12-11T10:04:23+03:00"
+  },
+  {
+   "islev": "llm_call",
+   "model": "-",
+   "sure_sn": 5.798,
+   "ok": true,
+   "token_giris": 10037,
+   "token_cikis": 1424,
+   "saat": "2026-12-11T10:04:29+03:00"
+  },
+  {
+   "islev": "llm_call",
+   "model": "-",
+   "sure_sn": 3.183,
+   "ok": true,
+   "token_giris": 2652,
+   "token_cikis": 901,
+   "saat": "2026-12-11T10:04:32+03:00"
+  }
+ ],
+ "ozet": {
+  "adet": 8,
+  "ortalama_sn": 5.198,
+  "p95_sn": 7.09,
+  "maks_sn": 7.621,
+  "basari_orani": 1.0,
+  "son_guncelleme": "2026-12-11T10:06:20+03:00"
+ }
+}
