@@ -1,62 +1,10 @@
 {
  "kod": "EKGYO",
- "guncelleme": "2026-12-06",
- "teknik_analiz": "EKGYO son fiyat 15,35 TL seviyesinde işlem görüyor ve günlük değişim %-0,39. 60 günlük getiri %-26,20 ile belirgin bir zayıflığa işaret ediyor. EMA dizilimi kısa, orta ve uzun vadede SAT/SAT/SAT şeklinde; bu, tüm vadelerde aşağı yönlü eğilimin korunduğunu gösteriyor. Wave Trend göstergesi SAT sinyali verirken -53.5 değeri negatif bölgede seyrediyor. Kanal konumu %17,00 ile fiyatın kanalın alt bölgesine yakın olduğunu, trend gücü (r) -0.8 ise düşüş eğiliminin görece güçlü olduğunu gösteriyor. Genel puan 0 ve özet GÜÇLÜ SAT olarak hesaplanmış durumda. Teknik görünüm, kısa vadeli göstergelerin tamamının satıcılı tarafta konumlandığını ve fiyatın kanal içinde alt bölgede baskı altında olduğunu yansıtıyor.",
- "makro_degerlendirme": "Türkiye makro verileri karışık bir tablo çiziyor. Yıllık enflasyon %30,08 ile önceki %29,77'nin hafif üzerinde; aylık enflasyon ise %1,11 ile önceki %2,58'e göre belirgin yavaşlamış durumda. Çekirdek enflasyon yıllık %27,90 ile önceki %28,30'un altında seyrediyor. ÜFE yıllık %28,00 (önceki %27,41) ve aylık %1,31 (önceki %1,65) düzeyinde. Politika faizi %36,00 ile önceki %37,00'den indirilmiş; işsizlik oranı %8,10, ekonomik katılım oranı %52,80 (önceki %52,70). Sanayi üretimi yıllık %2,61, aylık %2,10 ile önceki %-1,00'e kıyasla toparlanma gösteriyor. Bu görünümde faiz indirimi ve sanayi üretimindeki aylık artış destekleyici unsur olarak öne çıkarken, yıllık enflasyon ve ÜFE'deki sınırlı yükseliş temkinli duruşu koruyor.",
- "bilanco_degerlendirmesi": "2026/9 döneminde satışlar 70,24 mlr TL, net kâr 4,29 mlr TL ve özkaynak 164,01 mlr TL olarak gerçekleşmiştir. Bir önceki 2026/6 döneminde satışlar 51,26 mlr TL, net kâr 2,98 mlr TL ve özkaynak 154,33 mlr TL seviyesindeydi. 2026/3 döneminde ise satışlar 19,81 mlr TL, net kâr 1,67 mlr TL ve özkaynak 145,25 mlr TL olarak kaydedilmiştir. 2025/12 döneminde satışlar 101,83 mlr TL, net kâr 5,95 mlr TL ve özkaynak 162,19 mlr TL düzeyindeydi. Son dönem net kâr yıllık değişimi %-63,62 olarak gerçekleşirken çeyrek dönem değişimi %43,71 olmuştur. Özkaynak kalemi 2026/3 dönemindeki 145,25 mlr TL seviyesinden 2026/9 döneminde 164,01 mlr TL seviyesine yükselmiştir. Satışlar çeyrek dönemler itibarıyla artış eğilimi göstermekte olup net kâr da çeyrek bazda toparlanma sergilemektedir. Yıllık net kâr değişiminin negatif olması dikkat çekmektedir.",
+ "guncelleme": "2026-12-14",
+ "teknik_analiz": "EKGYO son fiyat 15,20 TL seviyesinde işlem görüyor ve günlük değişim %1,60 ile sınırlı pozitif bir görünüm sergiliyor. Buna karşın 60 günlük getiri %-21,00 seviyesinde gerçekleşmiş durumda; bu, orta vadeli fiyat hareketinin zayıf kaldığına işaret ediyor. EMA dizilimi kısa vadede BEKLE, orta ve uzun vadede SAT sinyali üretiyor; bu da kısa vadeli toparlanma çabasının orta ve uzun vadeli eğilimle uyumlu olmadığını gösteriyor. Wave Trend göstergesi DİPTE AL konumunda ve -54,4 değerinde; kanal konumu %34,00 ile fiyatın kanalın alt bölgesine yakın seyrettiğini ortaya koyuyor. Trend gücü (r) -0.84 ile negatif yönde ve genel puan 1 / SAT özetiyle teknik görünüm zayıf bir tabloya işaret ediyor. Bu bileşenler, kısa vadeli dalgalanmalara rağmen orta vadeli baskının sürdüğünü gösteren nötr bir teknik tablo çiziyor.",
+ "makro_degerlendirme": "Türkiye makro görünümünde yıllık enflasyon %30,08 ile önceki %29,77 seviyesinin üzerinde; aylık enflasyon ise %1,11 ile önceki %2,58'e göre yavaşlamış durumda. Çekirdek enflasyon yıllık %27,90 ile önceki %28,30'un altında seyrederken ÜFE yıllık %28,00 ile önceki %27,41'in üzerinde. ÜFE aylık %1,31 ile önceki %1,65'e göre gerilemiş. Politika faizi %36,00 ile önceki seviyeyle aynı kalırken işsizlik oranı %8,10 ve ekonomik katılım oranı %52,80 ile önceki %52,70'in hafif üzerinde. Sanayi üretimi yıllık %2,57 artarken aylık %-0,50 ile önceki %2,10'un oldukça altında. Bu tablo, enflasyonda aylık bazda yavaşlama sinyali olmakla birlikte yıllık göstergelerin ve yüksek politika faizinin makro finansal koşulları sıkı tuttuğunu, sanayi tarafında aylık üretim zayıflığının dikkat çektiğini gösteriyor.",
+ "bilanco_degerlendirmesi": "EKGYO'nun son dönem mali tablolarında satışlar 2025/3 döneminde 29,39 mlr TL, 2025/6 döneminde 62,84 mlr TL, 2025/9 döneminde 78,01 mlr TL ve 2025/12 döneminde 101,83 mlr TL seviyesinde gerçekleşmiş. Net kâr aynı dönemlerde sırasıyla 3,69 mlr TL, 10,92 mlr TL, 11,78 mlr TL ve 5,95 mlr TL olarak kaydedilmiş. Özkaynak ise 109,93 mlr TL'den 120,27 mlr TL'ye, ardından 129,49 mlr TL'ye ve son olarak 162,19 mlr TL'ye yükselmiş durumda. Son dönem net kâr çeyrek değişimi %-49,50 ile belirgin bir gerilemeye işaret ediyor. Satışlardaki kümülatif artışa ve özkaynak büyümesine karşın son çeyrekte net kârın sert biçimde azalması, kârlılık tarafında dönemsel bir baskı olduğunu gösteriyor. Bu tablo, bilanço büyüklüğü korunurken kâr üretkenliğinin son dönemde zayıfladığına dair nötr bir değerlendirme sunuyor.",
  "bilanco": [
-  {
-   "donem": "2024/3",
-   "satis": 2909816000.0,
-   "net_kar": 354450000.0,
-   "toplam_varlik": 136827892000.0,
-   "donen_varlik": 126959959000.0,
-   "duran_varlik": 9867933000.0,
-   "kisa_borc": 67842786000.0,
-   "uzun_borc": 1359174000.0,
-   "ozsermaye": 67625932000.0,
-   "odenmis_sermaye": 3800000000.0,
-   "finansal_borc": 3718354000.0
-  },
-  {
-   "donem": "2024/6",
-   "satis": 9720973000.0,
-   "net_kar": 770064000.0,
-   "toplam_varlik": 154649902000.0,
-   "donen_varlik": 144587390000.0,
-   "duran_varlik": 10062512000.0,
-   "kisa_borc": 79973189000.0,
-   "uzun_borc": 1074912000.0,
-   "ozsermaye": 73601801000.0,
-   "odenmis_sermaye": 3800000000.0,
-   "finansal_borc": 3340556000.0
-  },
-  {
-   "donem": "2024/9",
-   "satis": 21728104000.0,
-   "net_kar": 4060486000.0,
-   "toplam_varlik": 175397710000.0,
-   "donen_varlik": 164446105000.0,
-   "duran_varlik": 10951605000.0,
-   "kisa_borc": 91795725000.0,
-   "uzun_borc": 1010052000.0,
-   "ozsermaye": 82591933000.0,
-   "odenmis_sermaye": 3800000000.0,
-   "finansal_borc": 6057397000.0
-  },
-  {
-   "donem": "2024/12",
-   "satis": 41261022569.0,
-   "net_kar": 16737818584.0,
-   "toplam_varlik": 263889965124.0,
-   "donen_varlik": 238536272874.0,
-   "duran_varlik": 25353692250.0,
-   "kisa_borc": 135232332274.0,
-   "uzun_borc": 1277039225.0,
-   "ozsermaye": 127380593625.0,
-   "odenmis_sermaye": 3800000000.0,
-   "finansal_borc": 16887910200.0
-  },
   {
    "donem": "2025/3",
    "satis": 29390937000.0,
@@ -108,48 +56,9 @@
    "ozsermaye": 162193822033.0,
    "odenmis_sermaye": 3800000000.0,
    "finansal_borc": 67229196826.0
-  },
-  {
-   "donem": "2026/3",
-   "satis": 19813410000.0,
-   "net_kar": 1670697000.0,
-   "toplam_varlik": 352669213000.0,
-   "donen_varlik": 315973997000.0,
-   "duran_varlik": 36695216000.0,
-   "kisa_borc": 154039507000.0,
-   "uzun_borc": 53383569000.0,
-   "ozsermaye": 145246137000.0,
-   "odenmis_sermaye": 3800000000.0,
-   "finansal_borc": 55292935000.0
-  },
-  {
-   "donem": "2026/6",
-   "satis": 51262860000.0,
-   "net_kar": 2981907000.0,
-   "toplam_varlik": 423623684000.0,
-   "donen_varlik": 387011301000.0,
-   "duran_varlik": 36612383000.0,
-   "kisa_borc": 177353069000.0,
-   "uzun_borc": 91939011000.0,
-   "ozsermaye": 154331604000.0,
-   "odenmis_sermaye": 3800000000.0,
-   "finansal_borc": 62614128000.0
-  },
-  {
-   "donem": "2026/9",
-   "satis": 70242998000.0,
-   "net_kar": 4285288000.0,
-   "toplam_varlik": 458792448000.0,
-   "donen_varlik": 418425858000.0,
-   "duran_varlik": 40366590000.0,
-   "kisa_borc": 198137130000.0,
-   "uzun_borc": 96648213000.0,
-   "ozsermaye": 164007105000.0,
-   "odenmis_sermaye": 3800000000.0,
-   "finansal_borc": 71490956000.0
   }
  ],
  "tip": "sinai",
  "kaynak": "İş Yatırım mali tabloları (KAP bildirimleri esas alınır)",
- "bilanco_guncelleme": "2026-12-06"
+ "bilanco_guncelleme": "2026-12-14"
 }

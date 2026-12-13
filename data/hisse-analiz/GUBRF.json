@@ -1,62 +1,10 @@
 {
  "kod": "GUBRF",
- "guncelleme": "2026-12-06",
- "teknik_analiz": "GUBRF son fiyat 288,25 TL seviyesinde işlem görüyor ve günlük değişim %0,09 ile yatay bir seyir izliyor. Buna karşın 60 günlük getiri %-42,23 seviyesinde gerçekleşmiş durumda; bu, orta vadeli görünümün zayıf kaldığına işaret ediyor. EMA dizilimi kısa vadede BEKLE, orta ve uzun vadede SAT sinyali veriyor. Wave Trend göstergesi AL yönünde ancak -0,6 değeriyle zayıf bir eğilim sergiliyor. Kanal konumu %95,00 ile fiyatın kanalın üst bölgesine yakın olduğunu gösteriyor. Trend gücü (r) -0,91 ile negatif ve belirgin biçimde güçlü bir aşağı yönlü eğilime işaret ediyor. Genel puan 1 üzerinden SAT özetiyle uyumlu; teknik görünüm kısa vadede temkinli, orta-uzun vadede ise baskılı bir tabloya işaret ediyor.",
- "makro_degerlendirme": "Türkiye makro tablosunda yıllık enflasyon %30,08 ile önceki %29,77'nin hafif üzerinde; aylık enflasyon ise %1,11 ile önceki %2,58'e göre yavaşlamış durumda. Çekirdek enflasyon yıllık %27,90 ile önceki %28,30'un altında seyrediyor. ÜFE yıllık %28,00'e yükselirken aylık %1,31 ile önceki %1,65'in altında kalmış. Politika faizi %36,00 seviyesinde ve önceki %37,00'den indirilmiş. İşsizlik oranı %8,10, ekonomik katılım oranı %52,80 ile önceki %52,70'in hafif üzerinde. Sanayi üretimi yıllık %2,61 artarken aylık %2,10 ile önceki %-1,00'den toparlanma gösteriyor. Bu tablo, sinai sektörü için talep ve maliyet koşullarının karışık olduğunu, faiz indiriminin ise kısmi bir rahatlama sağladığını ima ediyor.",
- "bilanco_degerlendirmesi": "GUBRF'nin son dönem mali tablolarında 2026/9 dönemi satış 58,06 mlr TL, net kâr 7,15 mlr TL ve özkaynak 48,50 mlr TL olarak gerçekleşmiş. Bir önceki 2026/6 döneminde satış 37,83 mlr TL, net kâr 4,52 mlr TL ve özkaynak 46,06 mlr TL seviyesindeydi. 2026/3 döneminde ise satış 22,39 mlr TL, net kâr 3,69 mlr TL ve özkaynak 42,12 mlr TL olarak kaydedilmişti. Son dönem net kâr yıllık değişimi %43,91, çeyrek değişimi ise %58,24 ile güçlü bir artışa işaret ediyor. Özkaynakların 42,12 mlr TL'den 48,50 mlr TL'ye yükselmesi bilanço yapısının güçlendiğini gösteriyor. Satış ve kârlılık kalemlerindeki artış eğilimi, son dönemlerde operasyonel performansın iyileştiğine dair nötr bir tablo sunuyor.",
+ "guncelleme": "2026-12-14",
+ "teknik_analiz": "GUBRF son fiyat 277,50 TL seviyesinde işlem görüyor ve günlük değişim %-1,42 olarak gerçekleşti. 60 günlük getiri %-34,63 ile belirgin bir zayıflığa işaret ediyor. EMA dizilimi kısa, orta ve uzun vadede SAT/SAT/SAT sinyali üretiyor; bu, kısa vadeli ortalamaların uzun vadeli ortalamaların altında kaldığını gösteriyor. Wave Trend göstergesi SAT yönünde ve -13.9 değerinde. Kanal konumu %84,00 seviyesinde olup fiyatın kanal içindeki görece üst bölgede yer aldığını gösteriyor. Trend gücü (r) -0.88 ile negatif ve güçlü bir eğilime işaret ediyor. Genel puan 0 olarak hesaplanırken özet görünüm GÜÇLÜ SAT şeklinde. Teknik göstergelerin tamamı aşağı yönlü bir tabloya işaret ediyor; kısa vadeli momentum zayıf, orta vadeli eğilim negatif. Yatırım tavsiyesi değildir.",
+ "makro_degerlendirme": "Türkiye makro tablosunda yıllık enflasyon %30,08 ile önceki %29,77'nin üzerinde; aylık enflasyon ise %1,11 ile önceki %2,58'e göre yavaşladı. Çekirdek enflasyon yıllık %27,90 ile önceki %28,30'un altında. ÜFE yıllık %28,00, önceki %27,41; aylık ÜFE %1,31, önceki %1,65. Politika faizi %36,00 ile sabit kaldı. İşsizlik oranı %8,10, ekonomik katılım oranı %52,80 ile önceki %52,70'in hafif üzerinde. Sanayi üretimi yıllık %2,57 artarken aylık %-0,50 ile önceki %2,10'a göre geriledi. Bu tablo, enflasyonda yıllık bazda sınırlı bir yükselişe karşın aylık dinamiklerde yavaşlamaya işaret ediyor. Sanayi tarafındaki aylık daralma, sinai sektörü için karışık bir sinyal oluşturuyor. Faiz oranının yüksek seviyede sabit kalması finansman maliyetlerini destekliyor. Yatırım tavsiyesi değildir.",
+ "bilanco_degerlendirmesi": "GUBRF'nin son dönem mali tablolarında satışlar 2025/3 döneminde 18,16 mlr TL, 2025/6 döneminde 31,12 mlr TL, 2025/9 döneminde 47,77 mlr TL ve 2025/12 döneminde 65,26 mlr TL olarak gerçekleşti. Net kâr aynı dönemlerde sırasıyla 0,67 mlr TL, 2,38 mlr TL, 4,97 mlr TL ve 6,16 mlr TL oldu. Özkaynak 2025/3 döneminde 26,73 mlr TL, 2025/6 döneminde 29,36 mlr TL, 2025/9 döneminde 33,76 mlr TL ve 2025/12 döneminde 44,71 mlr TL seviyesine ulaştı. Son dönem net kâr çeyrek değişimi %24,04 olarak hesaplandı. Bu görünüm, satış ve net kârın dönemler boyunca istikrarlı biçimde arttığını, özkaynak tabanının da genişlediğini gösteriyor. Son çeyrekteki net kâr artışı önceki dönemlere kıyasla daha ılımlı bir ivmeye işaret ediyor. Yatırım tavsiyesi değildir.",
  "bilanco": [
-  {
-   "donem": "2024/3",
-   "satis": 15369350335.0,
-   "net_kar": -2172486805.0,
-   "toplam_varlik": 37423358192.0,
-   "donen_varlik": 17529143489.0,
-   "duran_varlik": 19894214703.0,
-   "kisa_borc": 18049258440.0,
-   "uzun_borc": 1176344699.0,
-   "ozsermaye": 18197755053.0,
-   "odenmis_sermaye": 334000000.0,
-   "finansal_borc": 8136445143.0
-  },
-  {
-   "donem": "2024/6",
-   "satis": 18210096782.0,
-   "net_kar": -3428948572.0,
-   "toplam_varlik": 36897378643.0,
-   "donen_varlik": 14889996142.0,
-   "duran_varlik": 22007382501.0,
-   "kisa_borc": 16084965575.0,
-   "uzun_borc": 1346191844.0,
-   "ozsermaye": 19466221224.0,
-   "odenmis_sermaye": 334000000.0,
-   "finansal_borc": 8046864548.0
-  },
-  {
-   "donem": "2024/9",
-   "satis": 28607808886.0,
-   "net_kar": -2866955645.0,
-   "toplam_varlik": 42691551523.0,
-   "donen_varlik": 19828461492.0,
-   "duran_varlik": 22863090031.0,
-   "kisa_borc": 19891283890.0,
-   "uzun_borc": 1388158862.0,
-   "ozsermaye": 21412108771.0,
-   "odenmis_sermaye": 334000000.0,
-   "finansal_borc": 9074022263.0
-  },
-  {
-   "donem": "2024/12",
-   "satis": 63405655871.0,
-   "net_kar": 602804815.0,
-   "toplam_varlik": 57400191808.0,
-   "donen_varlik": 26771509037.0,
-   "duran_varlik": 30628682771.0,
-   "kisa_borc": 25292364918.0,
-   "uzun_borc": 1606042551.0,
-   "ozsermaye": 30501784339.0,
-   "odenmis_sermaye": 334000000.0,
-   "finansal_borc": 13322004344.0
-  },
   {
    "donem": "2025/3",
    "satis": 18161040515.0,
@@ -108,48 +56,9 @@
    "ozsermaye": 44714121613.0,
    "odenmis_sermaye": 334000000.0,
    "finansal_borc": 12007045766.0
-  },
-  {
-   "donem": "2026/3",
-   "satis": 22387362834.0,
-   "net_kar": 3685710974.0,
-   "toplam_varlik": 71718515375.0,
-   "donen_varlik": 44718672642.0,
-   "duran_varlik": 26999842733.0,
-   "kisa_borc": 27552106881.0,
-   "uzun_borc": 2042624756.0,
-   "ozsermaye": 42123783738.0,
-   "odenmis_sermaye": 334000000.0,
-   "finansal_borc": 9775143212.0
-  },
-  {
-   "donem": "2026/6",
-   "satis": 37831188332.0,
-   "net_kar": 4519841372.0,
-   "toplam_varlik": 78739476900.0,
-   "donen_varlik": 48988465448.0,
-   "duran_varlik": 29751011452.0,
-   "kisa_borc": 30102198006.0,
-   "uzun_borc": 2574831728.0,
-   "ozsermaye": 46062447166.0,
-   "odenmis_sermaye": 334000000.0,
-   "finansal_borc": 9736848726.0
-  },
-  {
-   "donem": "2026/9",
-   "satis": 58062424941.0,
-   "net_kar": 7152115308.0,
-   "toplam_varlik": 85524130680.0,
-   "donen_varlik": 52519159245.0,
-   "duran_varlik": 33004971435.0,
-   "kisa_borc": 34639090226.0,
-   "uzun_borc": 2380480044.0,
-   "ozsermaye": 48504560410.0,
-   "odenmis_sermaye": 334000000.0,
-   "finansal_borc": 13965003950.0
   }
  ],
  "tip": "sinai",
  "kaynak": "İş Yatırım mali tabloları (KAP bildirimleri esas alınır)",
- "bilanco_guncelleme": "2026-12-06"
+ "bilanco_guncelleme": "2026-12-14"
 }

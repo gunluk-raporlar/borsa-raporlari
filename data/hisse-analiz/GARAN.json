@@ -1,8 +1,8 @@
 {
  "kod": "GARAN",
- "guncelleme": "2026-12-06",
- "teknik_analiz": "GARAN hissesi 139,50 TL seviyesinde işlem görüyor ve günlük değişim %-0,36 olarak gerçekleşmiş durumda. 60 günlük getiri %4,57 seviyesinde. EMA dizilimi kısa ve orta vadede BEKLE sinyali verirken uzun vadede AL konumunda. Wave Trend göstergesi SAT yönünde ve -15.1 değerinde. Fiyatın kanal konumu %28,00 ile kanalın alt bölgesine yakınlığa işaret ediyor. Trend gücü r değeri 0.66 seviyesinde ölçülüyor. Genel teknik puan 1 olup özet görünüm SAT yönünde. Bu bileşenler, kısa vadeli göstergelerin temkinli, uzun vadeli ortalamanın ise görece destekleyici olduğu karışık bir teknik tabloya işaret ediyor; yatırım tavsiyesi değildir.",
- "makro_degerlendirme": "Türkiye makro görünümünde yıllık enflasyon %30,08 ile önceki %29,77'nin üzerinde, aylık enflasyon ise %1,11 ile önceki %2,58'e göre yavaşlamış durumda. Çekirdek enflasyon yıllık %27,90 ile önceki %28,30'un altında. ÜFE yıllık %28,00, aylık %1,31 seviyesinde. Politika faizi %36,00 ile önceki %37,00'den indirilmiş. İşsizlik oranı %8,10, ekonomik katılım oranı %52,80 ile önceki %52,70'in üzerinde. Sanayi üretimi yıllık %2,61, aylık %2,10 ile önceki %-1,00'e göre toparlanma gösteriyor. Bu tablo, enflasyonda aylık yavaşlama ve faiz indirimi ile sanayi üretimindeki aylık toparlanmanın bir arada olduğu bir makro ortama işaret ediyor; yatırım tavsiyesi değildir.",
+ "guncelleme": "2026-12-14",
+ "teknik_analiz": "GARAN hissesi 138,80 TL seviyesinde işlem görüyor ve günlük değişim %1,09 olarak gerçekleşmiş durumda. 60 günlük getiri %4,75 seviyesinde. EMA dizilimi kısa ve orta vadede BEKLE sinyali verirken uzun vadede AL sinyali üretiyor. Wave Trend göstergesi AL yönünde ve -29.3 değerinde. Fiyatın kanal konumu %28,00 ile kanalın alt bölgesine yakın bir yerleşime işaret ediyor. Trend gücü r değeri 0.61 olarak ölçülüyor. Genel teknik puan 2 seviyesinde ve özet görünüm NÖTR olarak şekilleniyor. Bu tablo, kısa vadeli göstergelerin temkinli, uzun vadeli eğilimin ise görece olumlu olduğu karışık bir teknik yapıya işaret ediyor; kanal konumunun alt bölgede bulunması fiyatın bandın aşağı kesiminde hareket ettiğini gösteriyor.",
+ "makro_degerlendirme": "Türkiye makro görünümünde yıllık enflasyon %30,08 ile önceki %29,77 seviyesinin üzerinde. Aylık enflasyon %1,11 olurken önceki %2,58 idi. Çekirdek enflasyon yıllık %27,90 ile önceki %28,30'un altında. ÜFE yıllık %28,00, önceki %27,41; aylık ÜFE %1,31, önceki %1,65. Politika faizi %36,00 ile değişmemiş durumda. İşsizlik oranı %8,10, ekonomik katılım oranı %52,80 ile önceki %52,70'in hafif üzerinde. Sanayi üretimi yıllık %2,57 artarken aylık %-0,50 ile önceki %2,10'un altında gerçekleşmiş. Bu göstergeler, enflasyonda yıllık bazda sınırlı bir yükselişe, çekirdek tarafta ise gerilemeye işaret ediyor; faizin sabit kalması ve sanayi üretiminin aylık bazda daralması makro tabloyu temkinli bir çerçevede tutuyor.",
  "bilanco_degerlendirmesi": "Son dönem 2026/9 itibarıyla satış 226,04 mlr TL, net kâr 98,19 mlr TL ve özkaynak 522,66 mlr TL seviyesinde. Bir önceki dönem 2026/6'da satış 139,16 mlr TL, net kâr 64,41 mlr TL ve özkaynak 489,43 mlr TL idi. 2026/3 döneminde satış 71,43 mlr TL, net kâr 33,62 mlr TL ve özkaynak 453,09 mlr TL olarak gerçekleşmişti. 2025/12 döneminde ise satış 204,75 mlr TL, net kâr 111,26 mlr TL ve özkaynak 446,64 mlr TL düzeyindeydi. Son dönem net kâr yıllık değişimi %16,24, çeyrek değişimi ise %52,44 olarak ölçülüyor. Bu veriler, satış ve özkaynak kalemlerinde dönemler arası artışa ve net kârda hem yıllık hem çeyrek bazda yükselişe işaret ediyor; yatırım tavsiyesi değildir.",
  "bilanco": [
   {
@@ -38,38 +38,6 @@
    "odenmis_sermaye": 4200000000.0
   },
   {
-   "donem": "2025/3",
-   "satis": 38191970000.0,
-   "net_kar": 25398699000.0,
-   "toplam_varlik": 3498288811000.0,
-   "ozsermaye": 340666959000.0,
-   "odenmis_sermaye": 4200000000.0
-  },
-  {
-   "donem": "2025/6",
-   "satis": 79883000000.0,
-   "net_kar": 53613000000.0,
-   "toplam_varlik": 3821709468000.0,
-   "ozsermaye": 379129585000.0,
-   "odenmis_sermaye": 4200000000.0
-  },
-  {
-   "donem": "2025/9",
-   "satis": 133992000000.0,
-   "net_kar": 84474000000.0,
-   "toplam_varlik": 4207080704000.0,
-   "ozsermaye": 412393192000.0,
-   "odenmis_sermaye": 4200000000.0
-  },
-  {
-   "donem": "2025/12",
-   "satis": 204745374000.0,
-   "net_kar": 111262197000.0,
-   "toplam_varlik": 4547773680000.0,
-   "ozsermaye": 446636140000.0,
-   "odenmis_sermaye": 4200000000.0
-  },
-  {
    "donem": "2026/3",
    "satis": 71431416000.0,
    "net_kar": 33615247000.0,
@@ -96,5 +64,5 @@
  ],
  "tip": "banka",
  "kaynak": "İş Yatırım mali tabloları (KAP bildirimleri esas alınır)",
- "bilanco_guncelleme": "2026-12-06"
+ "bilanco_guncelleme": "2026-12-13"
 }

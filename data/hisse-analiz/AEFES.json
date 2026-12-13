@@ -1,8 +1,8 @@
 {
  "kod": "AEFES",
- "guncelleme": "2026-12-06",
- "teknik_analiz": "AEFES hissesi 15,22 TL seviyesinde işlem görüyor ve günlük değişim %0,33 ile sınırlı pozitif bir eğilim gösteriyor. Buna karşın 60 günlük getiri %-21,53 seviyesinde ve orta vadeli zayıf seyri yansıtıyor. EMA dizilimi kısa, orta ve uzun vadede SAT/SAT/SAT sinyali üretiyor; bu, hareketli ortalamaların aşağı yönlü dizildiğine işaret ediyor. Wave Trend göstergesi DİPTE AL bölgesinde ve -53,9 değerinde bulunuyor; kanal konumu %57,00 ile fiyatın kanal içinde orta-üst bölgeye yakın olduğunu gösteriyor. Trend gücü (r) -0.92 ile negatif ve belirgin bir zayıflık sergiliyor. Genel puan 1 üzerinden SAT özetiyle uyumlu; teknik görünüm kısa vadede toparlanma sinyali barındırsa da orta vadeli eğilim baskılı. Yatırım tavsiyesi değildir.",
- "makro_degerlendirme": "Türkiye makro görünümünde yıllık enflasyon %30,08 ile önceki %29,77'nin hafif üzerinde; aylık enflasyon ise %1,11 ile önceki %2,58'e göre yavaşlamış durumda. Çekirdek enflasyon yıllık %27,90 ile önceki %28,30'un altında seyrediyor. ÜFE yıllık %28,00 (önceki %27,41) ve aylık %1,31 (önceki %1,65) seviyesinde. Politika faizi %36,00 ile önceki %37,00'den indirilmiş; bu, para politikasında temkinli gevşeme eğilimine işaret ediyor. İşsizlik oranı %8,10, ekonomik katılım oranı %52,80 (önceki %52,70) düzeyinde. Sanayi üretimi yıllık %2,61 ve aylık %2,10 (önceki %-1,00) ile toparlanma sinyali veriyor. Sinai sektörü için sanayi üretimindeki aylık dönüş olumlu; ancak yüksek politika faizi ve enflasyon seviyesi finansman maliyetlerini destekleyen bir çerçeve sunuyor. Yatırım tavsiyesi değildir.",
+ "guncelleme": "2026-12-14",
+ "teknik_analiz": "AEFES hissesi 15,22 TL seviyesinde işlem görüyor ve günlük değişim %-2,00 olarak gerçekleşmiş durumda. 60 günlük getiri %-19,47 ile orta vadede zayıf bir seyir izlendiğini gösteriyor. EMA dizilimi kısa vadede BEKLE, orta ve uzun vadede SAT sinyali üretiyor; bu da kısa vadeli toparlanma çabasına karşın ana trendin aşağı yönlü olduğuna işaret ediyor. Wave Trend göstergesi AL sinyali verirken değeri -43,2 seviyesinde bulunuyor. Kanal konumu %71,00 ile fiyatın kanal içinde üst bölgeye yakın konumlandığını gösteriyor. Trend gücü (r) -0,92 ile negatif ve güçlü bir eğilim sergiliyor. Genel puan 1 üzerinden SAT özetiyle uyumlu; teknik görünüm kısa vadeli göstergelerdeki kısmi al sinyaline rağmen orta ve uzun vadeli ortalamaların baskısı altında. Yatırımcıların bu ayrışmayı izlemesi anlamlı olabilir.",
+ "makro_degerlendirme": "Türkiye makro görünümünde enflasyon yıllık %30,08 ile önceki %29,77 seviyesinin üzerinde seyrediyor; aylık enflasyon ise %1,11 ile önceki %2,58'e göre yavaşlamış durumda. Çekirdek enflasyon yıllık %27,90 ile önceki %28,30'un altında, ÜFE yıllık %28,00 ile önceki %27,41'in üzerinde; aylık ÜFE %1,31 ile önceki %1,65'e göre gerilemiş. Politika faizi %36,00 seviyesinde sabit kalmış. İşsizlik oranı %8,10, ekonomik katılım oranı %52,80 ile önceki %52,70'in hafif üzerinde. Sanayi üretimi yıllık %2,57 artarken aylık %-0,50 ile önceki %2,10'a göre daralmış. Sınai sektörde faaliyet gösteren AEFES açısından yüksek politika faizi ve dalgalı ÜFE seyri maliyet ve finansman koşullarını şekillendiriyor; aylık sanayi üretimindeki daralma sektörel talep görünümüne ilişkin temkinli bir tablo çiziyor.",
  "bilanco_degerlendirmesi": "AEFES'in son dönem mali tablolarında 2026/9 dönemi satış 251,65 mlr TL, net kâr 23,18 mlr TL ve özkaynak 278,90 mlr TL olarak gerçekleşti. Önceki dönemlerde 2026/6 satış 154,29 mlr TL, net kâr 14,07 mlr TL, özkaynak 252,42 mlr TL; 2026/3 satış 62,42 mlr TL, net kâr 4,52 mlr TL, özkaynak 235,85 mlr TL; 2025/12 satış 303,14 mlr TL, net kâr 21,55 mlr TL, özkaynak 272,26 mlr TL idi. Son dönem net kâr yıllık değişimi %-11,13, çeyrek değişimi ise %64,77 olarak hesaplandı. Bu veriler, son dönemde net kârın çeyreklik bazda belirgin şekilde arttığını, ancak yıllık bazda gerilediğini gösteriyor. Özkaynakların 2026/9 itibarıyla 278,90 mlr TL seviyesine yükseldiği görülüyor. Bilanço görünümü, kârlılıkta çeyreklik toparlanmaya işaret ederken yıllık karşılaştırmada baskının sürdüğünü yansıtıyor.",
  "bilanco": [
   {
@@ -58,58 +58,6 @@
    "finansal_borc": 102989872311.0
   },
   {
-   "donem": "2025/3",
-   "satis": 58033193000.0,
-   "net_kar": 4855475000.0,
-   "toplam_varlik": 357796528000.0,
-   "donen_varlik": 99910027000.0,
-   "duran_varlik": 257886501000.0,
-   "kisa_borc": 100952906000.0,
-   "uzun_borc": 74924717000.0,
-   "ozsermaye": 181918905000.0,
-   "odenmis_sermaye": 592105000.0,
-   "finansal_borc": 94275110000.0
-  },
-  {
-   "donem": "2025/6",
-   "satis": 147172767000.0,
-   "net_kar": 13918822000.0,
-   "toplam_varlik": 394942825000.0,
-   "donen_varlik": 120996167000.0,
-   "duran_varlik": 273946658000.0,
-   "kisa_borc": 119099138000.0,
-   "uzun_borc": 81923578000.0,
-   "ozsermaye": 193920109000.0,
-   "odenmis_sermaye": 5921052000.0,
-   "finansal_borc": 101454727000.0
-  },
-  {
-   "donem": "2025/9",
-   "satis": 244703682000.0,
-   "net_kar": 26084041000.0,
-   "toplam_varlik": 412436354000.0,
-   "donen_varlik": 121156039000.0,
-   "duran_varlik": 291280315000.0,
-   "kisa_borc": 115470359000.0,
-   "uzun_borc": 84314227000.0,
-   "ozsermaye": 212651768000.0,
-   "odenmis_sermaye": 5921052000.0,
-   "finansal_borc": 98850696000.0
-  },
-  {
-   "donem": "2025/12",
-   "satis": 303143966259.0,
-   "net_kar": 21552287839.0,
-   "toplam_varlik": 514149179368.0,
-   "donen_varlik": 135659092841.0,
-   "duran_varlik": 378490086527.0,
-   "kisa_borc": 131448130569.0,
-   "uzun_borc": 110441081881.0,
-   "ozsermaye": 272259966918.0,
-   "odenmis_sermaye": 5921052000.0,
-   "finansal_borc": 115598939800.0
-  },
-  {
    "donem": "2026/3",
    "satis": 62424703000.0,
    "net_kar": 4524638000.0,
@@ -151,5 +99,5 @@
  ],
  "tip": "sinai",
  "kaynak": "İş Yatırım mali tabloları (KAP bildirimleri esas alınır)",
- "bilanco_guncelleme": "2026-12-06"
+ "bilanco_guncelleme": "2026-12-13"
 }
