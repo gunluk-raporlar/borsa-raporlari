@@ -382,3 +382,4 @@
 2026-12-13,19:36,haftasonu,MISTRAL,deepseek-v4-1-flash-1017,1,5320,4649,17.8,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x1,5320,4649
 2026-12-13,19:48,ceviri,MISTRAL,deepseek-v4-1-flash-1017,601,186032,48513,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x601(186032+48513),186032,48513
 2026-12-13,20:24,ceviri,MISTRAL,deepseek-v4-1-flash-1017,593,165693,36655,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x593(165693+36655),165693,36655
+2026-12-13,20:51,egitim,YEDEK,openai/gpt-oss-120b,4,884,4066,156.1,0,,hayir,YEDEK/openai/gpt-oss-120bx1,4040,15307
