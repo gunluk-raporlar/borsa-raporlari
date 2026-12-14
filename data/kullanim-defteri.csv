@@ -387,3 +387,4 @@
 2026-12-13,22:09,ceviri,MISTRAL,deepseek-v4-1-flash-1017,596,166790,37163,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x596(166790+37163),166790,37163
 2026-12-13,22:54,ceviri,MISTRAL,deepseek-v4-1-flash-1017,596,166790,37158,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x596(166790+37158),166790,37158
 2026-12-14,00:40,hisse-degerlendirme,MISTRAL,deepseek-v4-1-flash-1017,1,936,1009,3.9,0,,hayir,"MISTRAL/deepseek-v4-1-flash-1017x24, DISC/deepseek-v4.1-flash-1017x3, AMD/DeepSeek-V4-Flashx3",36402,34400
+2026-12-14,07:26,gunluk,MISTRAL,deepseek-v4-1-flash-1017,1,2658,939,4.0,1,toplam_metin=1,hayir,MISTRAL/deepseek-v4-1-flash-1017x8,87431,9122
