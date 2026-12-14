@@ -2681,6 +2681,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://borsa-raporlari.pages.dev/raporlar/2026-12-11"/>
   </url>
   <url>
+    <loc>https://borsa-raporlari.pages.dev/de/berichte/2026-12-14</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/raporlar/2026-12-14"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borsa-raporlari.pages.dev/en/reports/2026-12-14"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://borsa-raporlari.pages.dev/de/berichte/2026-12-14"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://borsa-raporlari.pages.dev/ru/otchety/2026-12-14"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://borsa-raporlari.pages.dev/zh/baogao/2026-12-14"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://borsa-raporlari.pages.dev/raporlar/2026-12-14"/>
+  </url>
+  <url>
     <loc>https://borsa-raporlari.pages.dev/de/handelsroboter</loc>
     <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://borsa-raporlari.pages.dev/robot"/>
@@ -2752,11 +2762,11 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe/a-b</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe/c-d</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe/diger</loc>
@@ -2764,7 +2774,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe/e-f</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe/g-h</loc>
@@ -2772,7 +2782,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe/g-i</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe/i-k</loc>
@@ -2780,7 +2790,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe/j-m</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe/l-n</loc>
@@ -2788,7 +2798,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe/n-p</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe/o-r</loc>
@@ -2796,7 +2806,7 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe/r-s</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe/s-z</loc>
@@ -2804,6 +2814,6 @@
   </url>
   <url>
     <loc>https://borsa-raporlari.pages.dev/de/begriffe/t-z</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>
