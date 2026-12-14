@@ -1,18 +1,18 @@
 {
- "tarih": "2026-12-07",
+ "tarih": "2026-12-14",
  "sorgu_sayisi": 16,
  "metrikler": {
   "normal": {
-   "ndcg": 0.9382,
-   "mrr": 0.8516
+   "ndcg": 0.9365,
+   "mrr": 0.8735
   },
   "ham": {
-   "ndcg": 0.9382,
-   "mrr": 0.8516
+   "ndcg": 0.9365,
+   "mrr": 0.8735
   },
   "rerank": {
-   "ndcg": 0.9382,
-   "mrr": 0.8516
+   "ndcg": 0.9367,
+   "mrr": 0.8735
   }
  },
  "bos": {
@@ -32,8 +32,8 @@
  "karar": "olcum",
  "degisen": null,
  "geriye": {
-  "kayit_islenen": 8,
-  "parca_etiketlenen": 64,
+  "kayit_islenen": 1,
+  "parca_etiketlenen": 8,
   "yargic_hata": 0,
   "atlandi": null
  }
