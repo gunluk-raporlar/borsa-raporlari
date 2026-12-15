@@ -398,3 +398,4 @@
 2026-12-15,07:36,gunluk,MISTRAL,deepseek-v4-1-flash-1017,1,2590,1010,4.1,1,toplam_metin=1,hayir,MISTRAL/deepseek-v4-1-flash-1017x8,86335,9139
 2026-12-15,07:56,ceviri,MISTRAL,deepseek-v4-1-flash-1017,721,263359,86971,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x721(263359+86971),263359,86971
 2026-12-15,10:03,derin,MISTRAL,deepseek-v4-1-flash-1017,3,18283,6766,570.5,1,toplam_metin=1,hayir,MISTRAL/deepseek-v4-1-flash-1017x1,18283,6766
+2026-12-15,10:15,ceviri,MISTRAL,deepseek-v4-1-flash-1017,641,207238,57247,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x641(207238+57247),207238,57247
