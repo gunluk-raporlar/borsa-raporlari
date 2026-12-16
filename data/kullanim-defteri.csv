@@ -406,5 +406,5 @@
 2026-12-16,04:26,ceviri,MISTRAL,deepseek-v4-1-flash-1017,722,267945,91319,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x722(267945+91319),267945,91319
 2026-12-16,04:32,makro,MISTRAL,deepseek-v4-1-flash-1017,1,11947,3991,16.5,2,toplam_metin=1;faiz=1,hayir,MISTRAL/deepseek-v4-1-flash-1017x1,11947,3991
 2026-12-16,05:59,radyo,MISTRAL,deepseek-v4-1-flash-1017,1,3745,3418,14.6,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x1,3745,3418
-2026-12-16,07:36,derin,MISTRAL,deepseek-v4-1-flash-1017,3,18225,6456,565.1,2,toplam_metin=1;faiz=1,hayir,MISTRAL/deepseek-v4-1-flash-1017x1,18225,6456
-2026-12-16,07:50,ceviri,MISTRAL,deepseek-v4-1-flash-1017,656,232736,72777,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x656(232736+72777),232736,72777
+2026-12-16,07:36,ceviri,MISTRAL,deepseek-v4-1-flash-1017,637,198270,53049,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x637(198270+53049),198270,53049
+2026-12-16,07:55,radyo,MISTRAL,deepseek-v4-1-flash-1017,1,3773,4413,17.3,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x1,3773,4413
