@@ -102,6 +102,23 @@
     "stale": false
   },
   {
+    "hisse": "ASELS",
+    "son": 346.5,
+    "deg60": -9.05,
+    "gunluk": 1.84,
+    "sektor": "Savunma",
+    "kisa": "AL",
+    "orta": "BEKLE",
+    "uzun": "SAT",
+    "wt": "SAT",
+    "wt1": 25.7,
+    "konum": 80.0,
+    "r": -0.48,
+    "puan": 1,
+    "genel": "SAT",
+    "stale": false
+  },
+  {
     "hisse": "ENKAI",
     "son": 77.9,
     "deg60": -11.93,
@@ -340,23 +357,6 @@
     "stale": false
   },
   {
-    "hisse": "ASELS",
-    "son": 340.25,
-    "deg60": -9.03,
-    "gunluk": -2.51,
-    "sektor": "Savunma",
-    "kisa": "BEKLE",
-    "orta": "SAT",
-    "uzun": "BEKLE",
-    "wt": "SAT",
-    "wt1": 25.2,
-    "konum": 70.0,
-    "r": -0.53,
-    "puan": 0,
-    "genel": "GÜÇLÜ SAT",
-    "stale": true
-  },
-  {
     "hisse": "ISCTR",
     "son": 11.07,
     "deg60": -18.84,
@@ -369,6 +369,23 @@
     "wt1": -50.4,
     "konum": 25.0,
     "r": -0.64,
+    "puan": 0,
+    "genel": "GÜÇLÜ SAT",
+    "stale": false
+  },
+  {
+    "hisse": "ASTOR",
+    "son": 157.4,
+    "deg60": -40.15,
+    "gunluk": 5.99,
+    "sektor": "Enerji & Petrokimya",
+    "kisa": "BEKLE",
+    "orta": "SAT",
+    "uzun": "SAT",
+    "wt": "SAT",
+    "wt1": -15.1,
+    "konum": 76.0,
+    "r": -0.73,
     "puan": 0,
     "genel": "GÜÇLÜ SAT",
     "stale": false
@@ -389,23 +406,6 @@
     "puan": 0,
     "genel": "GÜÇLÜ SAT",
     "stale": false
-  },
-  {
-    "hisse": "ASTOR",
-    "son": 148.5,
-    "deg60": -41.84,
-    "gunluk": -4.32,
-    "sektor": "Enerji & Petrokimya",
-    "kisa": "SAT",
-    "orta": "SAT",
-    "uzun": "SAT",
-    "wt": "SAT",
-    "wt1": -19.7,
-    "konum": 65.0,
-    "r": -0.74,
-    "puan": 0,
-    "genel": "GÜÇLÜ SAT",
-    "stale": true
   },
   {
     "hisse": "TRMET",
