@@ -421,3 +421,4 @@
 2026-12-17,08:04,ceviri,MISTRAL,deepseek-v4-1-flash-1017,733,267741,90333,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x733(267741+90333),267741,90333
 2026-12-17,12:20,derin,NVID2,nvidia/nemotron-3-ultra-550b-a55b,2,17642,9023,498.1,7,enflasyon=2;toplam_metin=1;faiz=1;makro=1;piyasa=2,hayir,NVID2/nvidia/nemotron-3-ultra-550b-a55bx1,17642,9023
 2026-12-17,14:17,ceviri,MISTRAL,deepseek-v4-1-flash-1017,647,200343,54764,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x647(200343+54764),200343,54764
+2026-12-17,14:37,ceviri,MISTRAL,deepseek-v4-1-flash-1017,623,175457,39441,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x623(175457+39441),175457,39441
