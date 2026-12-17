@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17 01:38",
+ "guncelleme": "2026-12-17 22:43",
  "kaynak": "TradingView ekonomik takvimi + TÜİK SDMX teyitli + EVDS(5) + Resmi AB/ABD(25)",
  "gostergeler": [
   {
@@ -273,13 +273,13 @@
   {
    "ulke": "Türkiye",
    "ad": "Döviz rezervleri",
-   "deger": 54.45,
+   "deger": 56.7,
    "birim": "milyar $",
-   "donem": "2026-12-10",
+   "donem": "2026-12-17",
    "tahmin": null,
-   "onceki": 50.33,
+   "onceki": 54.45,
    "kaynak_baslik": "Foreign Exchange Reserves",
-   "kaynak_periyot": "w/o Nov. 30, 2026",
+   "kaynak_periyot": "w/o Dec. 7, 2026",
    "frekans": "haftalık"
   },
   {
@@ -507,11 +507,11 @@
   {
    "ulke": "ABD",
    "ad": "Sanayi Üretimi (yıllık)",
-   "deger": 1.14,
+   "deger": 1.31,
    "birim": "%",
    "donem": "2026-09-18",
    "tahmin": null,
-   "onceki": 0.92,
+   "onceki": 0.96,
    "kaynak_baslik": "Industrial Production YoY",
    "kaynak_periyot": "Aug. 2026",
    "frekans": "aylık"
@@ -519,13 +519,13 @@
   {
    "ulke": "ABD",
    "ad": "Sanayi Üretimi (aylık)",
-   "deger": -0.1,
+   "deger": 0.3,
    "birim": "%",
-   "donem": "2026-09-18",
+   "donem": "2026-08-18",
    "tahmin": 0.3,
    "onceki": 0.2,
    "kaynak_baslik": "Industrial Production MoM",
-   "kaynak_periyot": "Aug. 2026",
+   "kaynak_periyot": "Jul. 2026",
    "frekans": "aylık"
   },
   {
@@ -655,13 +655,13 @@
   {
    "ulke": "ABD",
    "ad": "İlk İşsizlik Başvurusu",
-   "deger": 193.0,
+   "deger": 181.0,
    "birim": "bin kişi",
-   "donem": "2026-12-05",
+   "donem": "2026-12-12",
    "tahmin": 200.0,
-   "onceki": 181.0,
+   "onceki": 195.0,
    "kaynak_baslik": "FRED haftalık ilk işsizlik başvurusu (SA)",
-   "kaynak_periyot": "2026-12-05",
+   "kaynak_periyot": "2026-12-12",
    "frekans": "haftalık",
    "teyit": "FRED",
    "kaynak_durumu": "FRED resmi verisi"
@@ -669,13 +669,13 @@
   {
    "ulke": "ABD",
    "ad": "Devam Eden İşsizlik Başvurusu",
-   "deger": 1661.0,
+   "deger": 1683.0,
    "birim": "bin kişi",
-   "donem": "2026-11-28",
+   "donem": "2026-12-05",
    "tahmin": 1725.0,
-   "onceki": 1712.0,
+   "onceki": 1653.0,
    "kaynak_baslik": "FRED haftalık devam eden başvurular (SA)",
-   "kaynak_periyot": "2026-11-28",
+   "kaynak_periyot": "2026-12-05",
    "frekans": "haftalık",
    "teyit": "FRED",
    "kaynak_durumu": "FRED resmi verisi"
@@ -719,7 +719,7 @@
   {
    "ulke": "ABD",
    "ad": "Kapasite Kullanım Oranı",
-   "deger": 76.8,
+   "deger": 77.0,
    "birim": "%",
    "donem": "2026-09-18",
    "tahmin": 76.4,
@@ -770,7 +770,7 @@
    "deger": 3.7,
    "birim": "%",
    "donem": "2026-11-01",
-   "tahmin": 3.9,
+   "tahmin": 3.7,
    "onceki": 4.0,
    "kaynak_baslik": "Eurostat EA21 HICP (yıllık)",
    "kaynak_periyot": "2026-11-01",
@@ -784,7 +784,7 @@
    "deger": -0.6,
    "birim": "%",
    "donem": "2026-11-01",
-   "tahmin": 0.4,
+   "tahmin": -0.6,
    "onceki": 0.5,
    "kaynak_baslik": "Eurostat EA21 HICP (aylık)",
    "kaynak_periyot": "2026-11-01",
@@ -797,10 +797,10 @@
    "ad": "Çekirdek Enflasyon (yıllık)",
    "deger": 2.4,
    "birim": "%",
-   "donem": "2026-12-01",
-   "tahmin": 2.6,
-   "onceki": 2.5,
-   "kaynak_baslik": "Core Inflation Rate YoY Flash",
+   "donem": "2026-12-17",
+   "tahmin": 2.4,
+   "onceki": 2.6,
+   "kaynak_baslik": "Core Inflation Rate YoY Final",
    "kaynak_periyot": "Nov. 2026",
    "frekans": "aylık"
   },
@@ -830,6 +830,20 @@
   },
   {
    "ulke": "Euro Bölgesi",
+   "ad": "Politika faizi",
+   "deger": 2.65,
+   "birim": "%",
+   "donem": "2026-12-16",
+   "tahmin": 2.9,
+   "onceki": 2.65,
+   "kaynak_baslik": "ECB MRO ana refinansman faizi",
+   "kaynak_periyot": "2026-12-16",
+   "frekans": "olay",
+   "teyit": "ECB",
+   "kaynak_durumu": "ECB resmi verisi"
+  },
+  {
+   "ulke": "Euro Bölgesi",
    "ad": "İşsizlik oranı",
    "deger": 6.6,
    "birim": "%",
@@ -845,13 +859,13 @@
   {
    "ulke": "Euro Bölgesi",
    "ad": "Ücret Artışı (yıllık)",
-   "deger": 3.0,
+   "deger": 3.4,
    "birim": "%",
-   "donem": "2026-09-16",
+   "donem": "2026-12-17",
    "tahmin": null,
-   "onceki": 3.4,
+   "onceki": 3.0,
    "kaynak_baslik": "Wage Growth YoY",
-   "kaynak_periyot": "Q2 2026",
+   "kaynak_periyot": "Q3 2026",
    "frekans": "aylık"
   },
   {
@@ -1018,6 +1032,34 @@
   },
   {
    "ulke": "ABD",
+   "ad": "Büyüme (yıllık)",
+   "deger": 2.3,
+   "birim": "%",
+   "donem": "2026-09-30",
+   "kaynak_durumu": "FRED resmi verisi",
+   "tahmin": null,
+   "onceki": 2.2,
+   "kaynak_baslik": "FRED reel GSYH (yıllık)",
+   "kaynak_periyot": "2026-09-30",
+   "frekans": "üç aylık",
+   "teyit": "FRED"
+  },
+  {
+   "ulke": "ABD",
+   "ad": "Politika faizi",
+   "deger": 4.25,
+   "birim": "%",
+   "donem": "2026-12-17",
+   "tahmin": 4.0,
+   "onceki": 4.25,
+   "kaynak_baslik": "FRED Fed fon ust siniri",
+   "kaynak_periyot": "2026-12-17",
+   "frekans": "olay",
+   "teyit": "FRED",
+   "kaynak_durumu": "FRED resmi verisi"
+  },
+  {
+   "ulke": "ABD",
    "ad": "Enflasyon (yıllık)",
    "deger": 3.7,
    "birim": "%",
@@ -1029,20 +1071,6 @@
    "frekans": "aylık",
    "teyit": "BLS",
    "kaynak_durumu": "BLS resmi verisi"
-  },
-  {
-   "ulke": "ABD",
-   "ad": "Politika faizi",
-   "deger": 4.25,
-   "birim": "%",
-   "donem": "2026-12-16",
-   "tahmin": 4.0,
-   "onceki": 4.25,
-   "kaynak_baslik": "FRED Fed fon ust siniri",
-   "kaynak_periyot": "2026-12-16",
-   "frekans": "olay",
-   "teyit": "FRED",
-   "kaynak_durumu": "FRED resmi verisi"
   },
   {
    "ulke": "ABD",
@@ -1060,20 +1088,6 @@
   },
   {
    "ulke": "ABD",
-   "ad": "Büyüme (yıllık)",
-   "deger": 2.3,
-   "birim": "%",
-   "donem": "2026-09-30",
-   "kaynak_durumu": "FRED resmi verisi",
-   "tahmin": null,
-   "onceki": 2.2,
-   "kaynak_baslik": "FRED reel GSYH (yıllık)",
-   "kaynak_periyot": "2026-09-30",
-   "frekans": "üç aylık",
-   "teyit": "FRED"
-  },
-  {
-   "ulke": "ABD",
    "ad": "Genişletilmiş İşsizlik (U-6)",
    "deger": 7.5,
    "birim": "%",
@@ -1087,23 +1101,9 @@
    "kaynak_durumu": "BLS resmi verisi"
   },
   {
-   "ulke": "Euro Bölgesi",
-   "ad": "Politika faizi",
-   "deger": 2.65,
-   "birim": "%",
-   "donem": "2026-12-16",
-   "tahmin": 2.65,
-   "onceki": 2.65,
-   "kaynak_baslik": "ECB MRO ana refinansman faizi",
-   "kaynak_periyot": "2026-12-16",
-   "frekans": "olay",
-   "teyit": "ECB",
-   "kaynak_durumu": "ECB resmi verisi"
-  },
-  {
    "ulke": "Türkiye",
    "ad": "Mevduat Faizi",
-   "deger": 43.31,
+   "deger": 43.46,
    "birim": "%",
    "donem": "2026-12-01",
    "frekans": "aylık",
@@ -1139,7 +1139,7 @@
   {
    "ulke": "Türkiye",
    "ad": "M3 Para Arzı (yıllık)",
-   "deger": 20.9033,
+   "deger": 21.8485,
    "birim": "%",
    "donem": "2026-12-01",
    "frekans": "aylık",
