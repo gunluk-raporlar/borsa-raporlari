@@ -14,7 +14,7 @@
     "r": 0.57,
     "puan": 3,
     "genel": "AL",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "BIMAS",
@@ -65,7 +65,7 @@
     "r": -0.13,
     "puan": 2,
     "genel": "NÖTR",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "AKBNK",
@@ -201,7 +201,7 @@
     "r": -0.93,
     "puan": 1,
     "genel": "SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "PETKM",
@@ -218,7 +218,7 @@
     "r": -0.95,
     "puan": 1,
     "genel": "SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "GARAN",
@@ -262,14 +262,14 @@
     "sektor": "Savunma",
     "kisa": "BEKLE",
     "orta": "SAT",
-    "uzun": "SAT",
+    "uzun": "BEKLE",
     "wt": "SAT",
     "wt1": 25.2,
     "konum": 70.0,
     "r": -0.53,
     "puan": 0,
     "genel": "GÜÇLÜ SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "ENKAI",
@@ -371,7 +371,7 @@
     "r": -0.74,
     "puan": 0,
     "genel": "GÜÇLÜ SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "TRMET",
@@ -388,7 +388,7 @@
     "r": -0.81,
     "puan": 0,
     "genel": "GÜÇLÜ SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "TRALT",
@@ -456,7 +456,7 @@
     "r": -0.87,
     "puan": 0,
     "genel": "GÜÇLÜ SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "KCHOL",
@@ -473,7 +473,7 @@
     "r": -0.89,
     "puan": 0,
     "genel": "GÜÇLÜ SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "TUPRS",
