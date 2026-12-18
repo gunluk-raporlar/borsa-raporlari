@@ -3819,6 +3819,56 @@
         "XU100": 75664.93,
         "XU030": 80440.34
       }
+    },
+    {
+      "date": "2026-12-18",
+      "total": 81352.33,
+      "pct": -18.65,
+      "daily_pct": 0.66,
+      "temettu_nakit": 470.12,
+      "prices": {
+        "AEFES": 15.2,
+        "AKBNK": 55.2,
+        "ASELS": 346.5,
+        "ASTOR": 155.3,
+        "BIMAS": 388.0,
+        "EKGYO": 14.8,
+        "ENKAI": 77.9,
+        "EREGL": 29.9,
+        "FROTO": 61.4,
+        "GARAN": 138.7,
+        "GUBRF": 266.0,
+        "ISCTR": 11.07,
+        "KCHOL": 179.6,
+        "KRDMD": 35.84,
+        "MGROS": 414.0,
+        "PETKM": 14.5,
+        "PGSUS": 165.6,
+        "SAHOL": 73.85,
+        "SASA": 1.25,
+        "SISE": 30.4,
+        "TAVHL": 286.0,
+        "TCELL": 80.9,
+        "THYAO": 331.0,
+        "TOASO": 278.75,
+        "TRALT": 34.04,
+        "TTKOM": 41.58,
+        "TUPRS": 328.25,
+        "VAKBN": 26.6,
+        "YKBNK": 31.02,
+        "TRMET": 98.45
+      },
+      "rates": {
+        "USD": 51.4145,
+        "GOLD": 6092.8418
+      },
+      "benchmarks": {
+        "USD": 106596.99,
+        "GOLD": 88696.05,
+        "DEPOSIT": 113531.27,
+        "XU100": 77026.33,
+        "XU030": 81986.42
+      }
     }
   ]
 }

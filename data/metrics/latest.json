@@ -5,14 +5,14 @@
   "sure_sn": 68.7,
   "son_guncelleme": "2026-12-17T11:54:22+03:00"
  },
- "guncelleme": "2026-12-17T11:54:22+03:00",
+ "guncelleme": "2026-12-18T10:53:36+03:00",
  "llm": {
   "adet": 8,
-  "ortalama_sn": 4.83,
-  "p95_sn": 5.932,
-  "maks_sn": 6.949,
+  "ortalama_sn": 5.843,
+  "p95_sn": 7.613,
+  "maks_sn": 7.77,
   "basari_orani": 1.0,
-  "son_guncelleme": "2026-12-17T07:46:02+03:00"
+  "son_guncelleme": "2026-12-18T10:53:36+03:00"
  },
  "dogrulama": {
   "isim": 0,
@@ -33,9 +33,9 @@
   "evren_disi_isim": 0,
   "sinyal": 0,
   "adx": 0,
-  "yetim_sayi": 97,
+  "yetim_sayi": 86,
   "yetim_sayi_metin": 1,
   "sayi_bicim": 0,
-  "son_guncelleme": "2026-12-17T07:46:02+03:00"
+  "son_guncelleme": "2026-12-18T10:53:36+03:00"
  }
 }
