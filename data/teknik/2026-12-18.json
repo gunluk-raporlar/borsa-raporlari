@@ -1,20 +1,20 @@
 [
   {
     "hisse": "THYAO",
-    "son": 337.75,
-    "deg60": 17.07,
-    "gunluk": 2.04,
+    "son": 331.0,
+    "deg60": 10.89,
+    "gunluk": 0.99,
     "sektor": "Havacılık & Ulaştırma",
     "kisa": "AL",
     "orta": "AL",
     "uzun": "AL",
     "wt": "AL",
-    "wt1": 36.8,
-    "konum": 62.0,
-    "r": 0.71,
+    "wt1": 31.8,
+    "konum": 56.0,
+    "r": 0.69,
     "puan": 4,
     "genel": "GÜÇLÜ AL",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "PGSUS",
@@ -83,23 +83,6 @@
     "puan": 3,
     "genel": "AL",
     "stale": false
-  },
-  {
-    "hisse": "TAVHL",
-    "son": 286.0,
-    "deg60": 1.78,
-    "gunluk": 2.51,
-    "sektor": "Havacılık & Ulaştırma",
-    "kisa": "BEKLE",
-    "orta": "AL",
-    "uzun": "AL",
-    "wt": "SAT",
-    "wt1": -14.6,
-    "konum": 32.0,
-    "r": 0.58,
-    "puan": 2,
-    "genel": "NÖTR",
-    "stale": true
   },
   {
     "hisse": "ASELS",
@@ -222,20 +205,20 @@
   },
   {
     "hisse": "AKBNK",
-    "son": 57.05,
-    "deg60": -19.25,
-    "gunluk": 0.09,
+    "son": 57.0,
+    "deg60": -21.86,
+    "gunluk": 3.26,
     "sektor": "Bankacılık",
     "kisa": "BEKLE",
     "orta": "SAT",
     "uzun": "SAT",
     "wt": "AL",
-    "wt1": -42.3,
-    "konum": 43.0,
+    "wt1": -46.9,
+    "konum": 41.0,
     "r": -0.78,
     "puan": 1,
     "genel": "SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "MGROS",
@@ -405,6 +388,23 @@
     "r": -0.95,
     "puan": 1,
     "genel": "SAT",
+    "stale": false
+  },
+  {
+    "hisse": "TAVHL",
+    "son": 284.25,
+    "deg60": 4.5,
+    "gunluk": -0.61,
+    "sektor": "Havacılık & Ulaştırma",
+    "kisa": "SAT",
+    "orta": "BEKLE",
+    "uzun": "BEKLE",
+    "wt": "SAT",
+    "wt1": -15.8,
+    "konum": 28.0,
+    "r": 0.57,
+    "puan": 0,
+    "genel": "GÜÇLÜ SAT",
     "stale": false
   },
   {
