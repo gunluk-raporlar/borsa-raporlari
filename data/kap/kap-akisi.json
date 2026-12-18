@@ -382,6 +382,13 @@
   "EKGYO": [
    {
     "kaynak": "KAP",
+    "tarih": "18 Aralık 10:50",
+    "baslik": "Tertip İhraç Belgesi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1713540",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "15 Aralık 16:37",
     "baslik": "Özel Durum Açıklaması (Genel)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1711827",
@@ -477,13 +484,6 @@
     "baslik": "Özel Durum Açıklaması (Genel)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1705709",
     "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "2 Aralık 19:12",
-    "baslik": "Özel Durum Açıklaması (Genel)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1705665",
-    "genis": false
    }
   ],
   "ENKAI": [
@@ -2430,6 +2430,13 @@
   "VAKBN": [
    {
     "kaynak": "KAP",
+    "tarih": "18 Aralık 11:14",
+    "baslik": "İhraç Tavanına İlişkin Bildirim",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1713562",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "17 Aralık 18:15",
     "baslik": "Şirket Genel Bilgi Formu",
     "url": "https://www.kap.org.tr/tr/Bildirim/1713348",
@@ -2525,16 +2532,16 @@
     "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1706757",
     "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "3 Aralık 13:58",
-    "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1706004",
-    "genis": false
    }
   ],
   "YKBNK": [
+   {
+    "kaynak": "KAP",
+    "tarih": "18 Aralık 10:47",
+    "baslik": "Şirket Genel Bilgi Formu",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1713538",
+    "genis": false
+   },
    {
     "kaynak": "KAP",
     "tarih": "17 Aralık 17:36",
@@ -2632,13 +2639,6 @@
     "baslik": "Şirket Genel Bilgi Formu",
     "url": "https://www.kap.org.tr/tr/Bildirim/1704765",
     "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "1 Aralık 17:51",
-    "baslik": "Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1704727",
-    "genis": true
    }
   ]
  }
