@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-19 22:06",
- "kaynak": "TradingView ekonomik takvimi + TÜİK SDMX teyitli + EVDS(5) + Resmi AB/ABD(24)",
+ "guncelleme": "2026-12-20 22:18",
+ "kaynak": "TradingView ekonomik takvimi + Resmi AB/ABD(24)",
  "gostergeler": [
   {
    "ulke": "Türkiye",
@@ -77,16 +77,14 @@
   {
    "ulke": "Türkiye",
    "ad": "İşsizlik oranı",
-   "deger": 8.1,
+   "deger": 8.3,
    "birim": "%",
-   "donem": "2026-10-01",
+   "donem": "2026-11-30",
    "tahmin": null,
-   "onceki": null,
-   "kaynak_baslik": "DF_ISGUCU_AYLIK_TAMAMLAYICI_GOSTERGE_C",
-   "kaynak_periyot": "2026-10",
-   "frekans": "aylık",
-   "teyit": "TÜİK",
-   "kaynak_durumu": "TÜİK resmi verisi"
+   "onceki": 8.4,
+   "kaynak_baslik": "Unemployment Rate",
+   "kaynak_periyot": "Oct. 2026",
+   "frekans": "aylık"
   },
   {
    "ulke": "Türkiye",
@@ -103,16 +101,14 @@
   {
    "ulke": "Türkiye",
    "ad": "Sanayi Üretimi (yıllık)",
-   "deger": 2.5695,
+   "deger": 2.6,
    "birim": "%",
-   "donem": "2026-10-01",
+   "donem": "2026-12-10",
    "tahmin": null,
-   "onceki": null,
-   "kaynak_baslik": "DF_SANAYI_URETIM_ENDEKS_ANA_C",
-   "kaynak_periyot": "2026-10",
-   "frekans": "aylık",
-   "teyit": "TÜİK",
-   "kaynak_durumu": "TÜİK resmi verisi"
+   "onceki": 2.7,
+   "kaynak_baslik": "Industrial Production YoY",
+   "kaynak_periyot": "Oct. 2026",
+   "frekans": "aylık"
   },
   {
    "ulke": "Türkiye",
@@ -324,7 +320,7 @@
    "deger": -0.1,
    "birim": "%",
    "donem": "2026-11-01",
-   "tahmin": 0.4,
+   "tahmin": 0.6,
    "onceki": 0.4,
    "kaynak_baslik": "BLS CPI-U (aylık, SA)",
    "kaynak_periyot": "2026-11-01",
@@ -338,7 +334,7 @@
    "deger": 2.9,
    "birim": "%",
    "donem": "2026-11-01",
-   "tahmin": 2.4,
+   "tahmin": 2.5,
    "onceki": 2.6,
    "kaynak_baslik": "BLS CPI-U çekirdek (yıllık)",
    "kaynak_periyot": "2026-11-01",
@@ -429,25 +425,25 @@
   {
    "ulke": "ABD",
    "ad": "ÜFE (yıllık)",
-   "deger": 5.5,
+   "deger": 6.3,
    "birim": "%",
-   "donem": "2026-09-10",
+   "donem": "2026-10-15",
    "tahmin": 5.3,
-   "onceki": 4.9,
+   "onceki": 5.5,
    "kaynak_baslik": "PPI YoY",
-   "kaynak_periyot": "Aug. 2026",
+   "kaynak_periyot": "Sep. 2026",
    "frekans": "aylık"
   },
   {
    "ulke": "ABD",
    "ad": "ÜFE (aylık)",
-   "deger": 0.4,
+   "deger": 1.4,
    "birim": "%",
-   "donem": "2026-09-10",
-   "tahmin": 0.4,
-   "onceki": 0.2,
+   "donem": "2026-10-15",
+   "tahmin": 0.5,
+   "onceki": 0.4,
    "kaynak_baslik": "PPI MoM",
-   "kaynak_periyot": "Aug. 2026",
+   "kaynak_periyot": "Sep. 2026",
    "frekans": "aylık"
   },
   {
@@ -531,25 +527,25 @@
   {
    "ulke": "ABD",
    "ad": "Perakende Satış (yıllık)",
-   "deger": 5.72,
+   "deger": 6.56,
    "birim": "%",
-   "donem": "2026-09-16",
+   "donem": "2026-10-15",
    "tahmin": null,
-   "onceki": 4.53,
+   "onceki": 5.72,
    "kaynak_baslik": "Retail Sales YoY",
-   "kaynak_periyot": "Aug. 2026",
+   "kaynak_periyot": "Sep. 2026",
    "frekans": "aylık"
   },
   {
    "ulke": "ABD",
    "ad": "Perakende Satış (aylık)",
-   "deger": 1.5,
+   "deger": 0.8,
    "birim": "%",
-   "donem": "2026-09-16",
-   "tahmin": 0.8,
-   "onceki": -0.4,
+   "donem": "2026-10-15",
+   "tahmin": 0.3,
+   "onceki": 1.5,
    "kaynak_baslik": "Retail Sales MoM",
-   "kaynak_periyot": "Aug. 2026",
+   "kaynak_periyot": "Sep. 2026",
    "frekans": "aylık"
   },
   {
@@ -658,7 +654,7 @@
    "deger": 1683.0,
    "birim": "bin kişi",
    "donem": "2026-12-05",
-   "tahmin": 1708.0,
+   "tahmin": 1710.0,
    "onceki": 1653.0,
    "kaynak_baslik": "FRED haftalık devam eden başvurular (SA)",
    "kaynak_periyot": "2026-12-05",
@@ -1002,6 +998,20 @@
   },
   {
    "ulke": "ABD",
+   "ad": "İşsizlik oranı",
+   "deger": 4.0,
+   "birim": "%",
+   "donem": "2026-11-01",
+   "tahmin": 4.1,
+   "onceki": 4.1,
+   "kaynak_baslik": "BLS işsizlik oranı (SA)",
+   "kaynak_periyot": "2026-11-01",
+   "frekans": "aylık",
+   "teyit": "BLS",
+   "kaynak_durumu": "BLS resmi verisi"
+  },
+  {
+   "ulke": "ABD",
    "ad": "Büyüme (yıllık)",
    "deger": 2.3,
    "birim": "%",
@@ -1030,34 +1040,6 @@
   },
   {
    "ulke": "ABD",
-   "ad": "İşsizlik oranı",
-   "deger": 4.0,
-   "birim": "%",
-   "donem": "2026-11-01",
-   "tahmin": 4.1,
-   "onceki": 4.1,
-   "kaynak_baslik": "BLS işsizlik oranı (SA)",
-   "kaynak_periyot": "2026-11-01",
-   "frekans": "aylık",
-   "teyit": "BLS",
-   "kaynak_durumu": "BLS resmi verisi"
-  },
-  {
-   "ulke": "ABD",
-   "ad": "Politika faizi",
-   "deger": 4.25,
-   "birim": "%",
-   "donem": "2026-12-19",
-   "tahmin": 4.0,
-   "onceki": 4.25,
-   "kaynak_baslik": "FRED Fed fon ust siniri",
-   "kaynak_periyot": "2026-12-19",
-   "frekans": "olay",
-   "teyit": "FRED",
-   "kaynak_durumu": "FRED resmi verisi"
-  },
-  {
-   "ulke": "ABD",
    "ad": "Enflasyon (yıllık)",
    "deger": 3.7,
    "birim": "%",
@@ -1069,6 +1051,20 @@
    "frekans": "aylık",
    "teyit": "BLS",
    "kaynak_durumu": "BLS resmi verisi"
+  },
+  {
+   "ulke": "ABD",
+   "ad": "Politika faizi",
+   "deger": 4.25,
+   "birim": "%",
+   "donem": "2026-12-20",
+   "tahmin": 4.0,
+   "onceki": 4.25,
+   "kaynak_baslik": "FRED Fed fon ust siniri",
+   "kaynak_periyot": "2026-12-20",
+   "frekans": "olay",
+   "teyit": "FRED",
+   "kaynak_durumu": "FRED resmi verisi"
   },
   {
    "ulke": "ABD",
@@ -1097,66 +1093,6 @@
    "frekans": "olay",
    "teyit": "ECB",
    "kaynak_durumu": "ECB resmi verisi"
-  },
-  {
-   "ulke": "Türkiye",
-   "ad": "Mevduat Faizi",
-   "deger": 43.46,
-   "birim": "%",
-   "donem": "2026-12-01",
-   "frekans": "aylık",
-   "onceki": 41.9225,
-   "kaynak_baslik": "TCMB EVDS TP.TRY.MT06 (Toplam (TL Mevduat, Akım, %))",
-   "kaynak_periyot": "2026-12-01",
-   "kaynak_durumu": "TCMB EVDS (akşam snapshot)"
-  },
-  {
-   "ulke": "Türkiye",
-   "ad": "Tüketici Kredisi Faizi",
-   "deger": 66.43,
-   "birim": "%",
-   "donem": "2026-10-01",
-   "frekans": "aylık",
-   "onceki": 66.46,
-   "kaynak_baslik": "TCMB EVDS TP.FKF.TRY.15 (Tüketici Kredisi (TL, Stok, %))",
-   "kaynak_periyot": "2026-10-01",
-   "kaynak_durumu": "TCMB EVDS (akşam snapshot)"
-  },
-  {
-   "ulke": "Türkiye",
-   "ad": "Kredi Büyümesi (yıllık)",
-   "deger": 34.5909,
-   "birim": "%",
-   "donem": "2026-10-01",
-   "frekans": "aylık",
-   "onceki": 35.2891,
-   "kaynak_baslik": "TCMB EVDS TP.KM.B33 (6.TOPLAM)",
-   "kaynak_periyot": "2026-10-01",
-   "kaynak_durumu": "TCMB EVDS (akşam snapshot)"
-  },
-  {
-   "ulke": "Türkiye",
-   "ad": "M3 Para Arzı (yıllık)",
-   "deger": 21.8485,
-   "birim": "%",
-   "donem": "2026-12-01",
-   "frekans": "aylık",
-   "onceki": 26.9533,
-   "kaynak_baslik": "TCMB EVDS TP.HPBITABLO1.18 (3.M3)",
-   "kaynak_periyot": "2026-12-01",
-   "kaynak_durumu": "TCMB EVDS (akşam snapshot)"
-  },
-  {
-   "ulke": "Türkiye",
-   "ad": "Reel Efektif Döviz Kuru",
-   "deger": 107.34,
-   "birim": "endeks",
-   "donem": "2026-11-01",
-   "frekans": "aylık",
-   "onceki": 107.67,
-   "kaynak_baslik": "TCMB EVDS TP.RK.T1.Y (TÜFE Bazlı Reel Efektif Döviz Kuru (2025=100))",
-   "kaynak_periyot": "2026-11-01",
-   "kaynak_durumu": "TCMB EVDS (akşam snapshot)"
   }
  ]
 }
