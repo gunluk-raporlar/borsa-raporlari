@@ -1,7 +1,7 @@
 {
  "meta": {
   "kaynak": "KAP bildirim-sorgu-sonuc (www.kap.org.tr resmi; kuresel sayfa ~son 6 gun + sirket sayfalari gecerli ay)",
-  "tarih": "20.12.2026",
+  "tarih": "21.12.2026",
   "not": "Akis sayfasi basina en fazla 15 oge; tum url'ler resmi kap.org.tr"
  },
  "hisseler": {
@@ -257,6 +257,13 @@
    }
   ],
   "ASTOR": [
+   {
+    "kaynak": "KAP",
+    "tarih": "20 Aralık 20:04",
+    "baslik": "Özel Durum Açıklaması (Genel)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1713977",
+    "genis": false
+   },
    {
     "kaynak": "KAP",
     "tarih": "19 Aralık 00:13",
