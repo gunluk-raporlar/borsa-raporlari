@@ -259,6 +259,13 @@
   "ASTOR": [
    {
     "kaynak": "KAP",
+    "tarih": "21 Aralık 08:16",
+    "baslik": "Yeni İş İlişkisi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1713979",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "20 Aralık 20:04",
     "baslik": "Özel Durum Açıklaması (Genel)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1713977",
@@ -403,6 +410,13 @@
   "EKGYO": [
    {
     "kaynak": "KAP",
+    "tarih": "21 Aralık 11:06",
+    "baslik": "Likidite Sağlayıcılık Kapsamındaki İşlemler",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1714120",
+    "genis": true
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "19 Aralık 00:13",
     "baslik": "BIST Pay Endeksleri",
     "url": "https://www.kap.org.tr/tr/Bildirim/1713970",
@@ -497,13 +511,6 @@
     "tarih": "2 Aralık 20:31",
     "baslik": "Maddi Duran Varlık Alımı",
     "url": "https://www.kap.org.tr/tr/Bildirim/1705721",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "2 Aralık 20:24",
-    "baslik": "Maddi Duran Varlık Alımı",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1705719",
     "genis": false
    }
   ],
@@ -1533,6 +1540,20 @@
   "SAHOL": [
    {
     "kaynak": "KAP",
+    "tarih": "21 Aralık 09:08",
+    "baslik": "Pay Alım Satım Bildirimi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1713991",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "21 Aralık 08:56",
+    "baslik": "Kamuyu Aydınlatma Platformu Duyurusu",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1713981",
+    "genis": true
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "19 Aralık 00:13",
     "baslik": "BIST Pay Endeksleri",
     "url": "https://www.kap.org.tr/tr/Bildirim/1713970",
@@ -1621,20 +1642,6 @@
     "baslik": "Kamuyu Aydınlatma Platformu Duyurusu",
     "url": "https://www.kap.org.tr/tr/Bildirim/1705745",
     "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "2 Aralık 09:03",
-    "baslik": "Kamuyu Aydınlatma Platformu Duyurusu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1704916",
-    "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "2 Aralık 08:58",
-    "baslik": "Pay Alım Satım Bildirimi",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1704913",
-    "genis": false
    }
   ],
   "SASA": [
@@ -1907,6 +1914,13 @@
   "THYAO": [
    {
     "kaynak": "KAP",
+    "tarih": "21 Aralık 09:04",
+    "baslik": "Pay Alım Satım Bildirimi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1713986",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "18 Aralık 08:49",
     "baslik": "Kamuyu Aydınlatma Platformu Duyurusu",
     "url": "https://www.kap.org.tr/tr/Bildirim/1713424",
@@ -1988,13 +2002,6 @@
     "baslik": "VİOP İşlem İptali Duyuruları",
     "url": "https://www.kap.org.tr/tr/Bildirim/1702488",
     "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "19 Kasım 23:33",
-    "baslik": "SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1700461",
-    "genis": true
    }
   ],
   "TOASO": [
