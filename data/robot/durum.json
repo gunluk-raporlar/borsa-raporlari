@@ -1,13 +1,17 @@
 {
   "baslangic": "2026-09-25",
   "braket_versiyonu": 2,
-  "bugun_alinan": [],
-  "bugun_satilan": [],
+  "bugun_alinan": [
+    "ASELS"
+  ],
+  "bugun_satilan": [
+    "THYAO"
+  ],
   "bugun_tarih": "2026-12-21",
-  "gerceklesen_kz": -9999.00203318998,
+  "gerceklesen_kz": -9658.038433189979,
   "kapital0": 100000.0,
-  "kontrol_sayisi": 1,
-  "nakit": 49239.116253386666,
+  "kontrol_sayisi": 2,
+  "nakit": 49365.17262838667,
   "onceki_kapanis_ozkaynak": 93861.65,
   "ozkayit": [
     [
@@ -613,9 +617,20 @@
     [
       "2026-12-21T10:11",
       94243.72
+    ],
+    [
+      "2026-12-21T10:30",
+      94375.37
     ]
   ],
   "pozisyonlar": {
+    "ASELS": {
+      "giris": "2026-12-21",
+      "hedef": 370.15,
+      "lot": 31,
+      "maliyet": 359.3723,
+      "stop": 348.59
+    },
     "BIMAS": {
       "giris": "2026-12-18",
       "hedef": 403.18,
@@ -630,13 +645,6 @@
       "maliyet": 164.484,
       "stop": 159.55
     },
-    "THYAO": {
-      "giris": "2026-12-18",
-      "hedef": 341.01,
-      "lot": 33,
-      "maliyet": 331.0798,
-      "stop": 321.15
-    },
     "TOASO": {
       "giris": "2026-12-18",
       "hedef": 293.8,
@@ -648,39 +656,39 @@
   "rejim": "boga",
   "son_bar_tarihi": "2026-12-21",
   "son_fiyatlar": {
-    "AEFES": 15.14,
-    "AKBNK": 57.45,
-    "ASELS": 357.5,
+    "AEFES": 15.1,
+    "AKBNK": 58.0,
+    "ASELS": 358.75,
     "ASTOR": 145.9,
-    "BIMAS": 395.75,
-    "EKGYO": 15.3,
-    "ENKAI": 78.9,
+    "BIMAS": 397.25,
+    "EKGYO": 15.26,
+    "ENKAI": 79.25,
     "EREGL": 30.36,
-    "FROTO": 63.55,
-    "GARAN": 140.6,
+    "FROTO": 63.75,
+    "GARAN": 141.4,
     "GUBRF": 271.25,
-    "ISCTR": 11.17,
-    "KCHOL": 183.0,
-    "KRDMD": 35.26,
-    "MGROS": 417.5,
-    "PETKM": 14.86,
-    "PGSUS": 168.7,
-    "SAHOL": 74.95,
+    "ISCTR": 11.26,
+    "KCHOL": 182.5,
+    "KRDMD": 35.34,
+    "MGROS": 418.5,
+    "PETKM": 14.85,
+    "PGSUS": 168.9,
+    "SAHOL": 74.8,
     "SASA": 1.3,
-    "SISE": 31.28,
-    "TAVHL": 286.5,
-    "TCELL": 82.85,
-    "THYAO": 340.0,
-    "TOASO": 288.0,
-    "TRALT": 33.4,
-    "TRMET": 101.0,
-    "TTKOM": 42.06,
-    "TUPRS": 349.75,
-    "VAKBN": 26.46,
-    "YKBNK": 31.14
+    "SISE": 31.2,
+    "TAVHL": 289.25,
+    "TCELL": 83.05,
+    "THYAO": 342.0,
+    "TOASO": 289.25,
+    "TRALT": 33.06,
+    "TRMET": 100.3,
+    "TTKOM": 42.0,
+    "TUPRS": 352.25,
+    "VAKBN": 26.66,
+    "YKBNK": 31.36
   },
   "son_repo_tarihi": "2026-12-21",
-  "toplam_kesinti": 904.27,
+  "toplam_kesinti": 931.76,
   "toplam_repo_kazanci": 3470.13,
   "versiyon": 1
 }
