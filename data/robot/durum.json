@@ -1,19 +1,14 @@
 {
   "baslangic": "2026-09-25",
   "braket_versiyonu": 2,
-  "bugun_alinan": [
-    "THYAO",
-    "PGSUS"
-  ],
-  "bugun_satilan": [
-    "PGSUS"
-  ],
-  "bugun_tarih": "2026-12-22",
+  "bugun_alinan": [],
+  "bugun_satilan": [],
+  "bugun_tarih": "2026-12-23",
   "gerceklesen_kz": -9684.056333189978,
   "kapital0": 100000.0,
-  "kontrol_sayisi": 14,
-  "nakit": 49468.80201912965,
-  "onceki_kapanis_ozkaynak": 94472.63,
+  "kontrol_sayisi": 1,
+  "nakit": 49517.737443480015,
+  "onceki_kapanis_ozkaynak": 93993.55,
   "ozkayit": [
     [
       "2026-09-25",
@@ -699,7 +694,7 @@
     }
   },
   "rejim": "boga",
-  "son_bar_tarihi": "2026-12-21",
+  "son_bar_tarihi": "2026-12-22",
   "son_fiyatlar": {
     "AEFES": 14.22,
     "AKBNK": 57.65,
@@ -732,8 +727,8 @@
     "VAKBN": 26.1,
     "YKBNK": 31.42
   },
-  "son_repo_tarihi": "2026-12-22",
+  "son_repo_tarihi": "2026-12-23",
   "toplam_kesinti": 986.72,
-  "toplam_repo_kazanci": 3530.39,
+  "toplam_repo_kazanci": 3579.33,
   "versiyon": 1
 }
