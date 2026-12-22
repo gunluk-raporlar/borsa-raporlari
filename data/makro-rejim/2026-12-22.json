@@ -12,10 +12,10 @@
  "enflasyon_yonu": "yatay",
  "etiket": "yüksek enflasyon + sıkı para politikası (5.92 puan reel faiz) · ılımlı iç talep",
  "global_risk": {
-  "brent": 88.730003,
-  "dxy": 106.146004,
+  "brent": 91.410004,
+  "dxy": 106.125,
   "ust10y": null,
-  "vix": 17.0
+  "vix": 17.42
  },
  "globall": {
   "ABD": {
@@ -29,11 +29,11 @@
  },
  "ic_talep": "ılımlı",
  "issizlik": 8.1,
- "olusturma": "2026-12-22T01:35:24+03:00",
+ "olusturma": "2026-12-22T23:52:28+03:00",
  "para_durusu": "sıkı",
  "piyasa_sinyalleri": {
-  "emtia": -1,
-  "kur": 0
+  "emtia": 1,
+  "kur": 1
  },
  "politika_faizi": 36.0,
  "reel_faiz": 5.92,
