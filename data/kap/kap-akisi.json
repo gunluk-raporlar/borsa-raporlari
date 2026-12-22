@@ -66,6 +66,13 @@
   "AKBNK": [
    {
     "kaynak": "KAP",
+    "tarih": "22 Aralık 11:46",
+    "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1714824",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "18 Aralık 16:42",
     "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1713745",
@@ -161,13 +168,6 @@
     "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1708730",
     "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "8 Aralık 16:53",
-    "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1708728",
-    "genis": false
    }
   ],
   "ASELS": [
@@ -259,6 +259,13 @@
   "ASTOR": [
    {
     "kaynak": "KAP",
+    "tarih": "22 Aralık 10:07",
+    "baslik": "Pay Bazında Devre Kesici Bildirimi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1714684",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "21 Aralık 08:16",
     "baslik": "Yeni İş İlişkisi",
     "url": "https://www.kap.org.tr/tr/Bildirim/1713979",
@@ -267,7 +274,7 @@
    {
     "kaynak": "KAP",
     "tarih": "20 Aralık 20:04",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1713977",
     "genis": false
    },
@@ -302,7 +309,7 @@
    {
     "kaynak": "KAP",
     "tarih": "10 Aralık 20:25",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1710183",
     "genis": false
    },
@@ -354,13 +361,6 @@
     "baslik": "Kredi Derecelendirmesi",
     "url": "https://www.kap.org.tr/tr/Bildirim/1702673",
     "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "23 Kasım 12:51",
-    "baslik": "Pay Bazında Devre Kesici Bildirimi",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1701142",
-    "genis": false
    }
   ],
   "BIMAS": [
@@ -411,7 +411,7 @@
    {
     "kaynak": "KAP",
     "tarih": "21 Aralık 16:22",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1714368",
     "genis": false
    },
@@ -432,7 +432,7 @@
    {
     "kaynak": "KAP",
     "tarih": "18 Aralık 18:20",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1713855",
     "genis": false
    },
@@ -446,7 +446,7 @@
    {
     "kaynak": "KAP",
     "tarih": "15 Aralık 16:37",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1711827",
     "genis": false
    },
@@ -467,7 +467,7 @@
    {
     "kaynak": "KAP",
     "tarih": "11 Aralık 16:21",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1710532",
     "genis": false
    },
@@ -515,6 +515,13 @@
    }
   ],
   "ENKAI": [
+   {
+    "kaynak": "KAP",
+    "tarih": "22 Aralık 09:12",
+    "baslik": "Pay Alım Satım Bildirimi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1714628",
+    "genis": false
+   },
    {
     "kaynak": "KAP",
     "tarih": "17 Aralık 09:05",
@@ -604,20 +611,6 @@
     "tarih": "23 Kasım 08:53",
     "baslik": "Pay Alım Satım Bildirimi",
     "url": "https://www.kap.org.tr/tr/Bildirim/1700903",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "20 Kasım 08:51",
-    "baslik": "Pay Alım Satım Bildirimi",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1700471",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "20 Kasım 08:50",
-    "baslik": "Pay Alım Satım Bildirimi",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1700469",
     "genis": false
    }
   ],
@@ -746,7 +739,7 @@
    {
     "kaynak": "KAP",
     "tarih": "5 Kasım 18:13",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1693300",
     "genis": false
    }
@@ -839,7 +832,7 @@
    {
     "kaynak": "KAP",
     "tarih": "14 Aralık 18:24",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1711324",
     "genis": true
    },
@@ -1062,7 +1055,7 @@
    {
     "kaynak": "KAP",
     "tarih": "10 Aralık 18:15",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1710105",
     "genis": false
    },
@@ -1083,7 +1076,7 @@
    {
     "kaynak": "KAP",
     "tarih": "1 Aralık 19:04",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1704870",
     "genis": false
    },
@@ -1097,14 +1090,14 @@
    {
     "kaynak": "KAP",
     "tarih": "1 Aralık 18:52",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1704852",
     "genis": false
    },
    {
     "kaynak": "KAP",
     "tarih": "30 Kasım 18:15",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1703912",
     "genis": false
    },
@@ -1125,7 +1118,7 @@
    {
     "kaynak": "KAP",
     "tarih": "17 Kasım 18:15",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1699218",
     "genis": false
    },
@@ -1148,14 +1141,14 @@
    {
     "kaynak": "KAP",
     "tarih": "9 Aralık 09:35",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1709020",
     "genis": false
    },
    {
     "kaynak": "KAP",
     "tarih": "7 Aralık 18:11",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1708017",
     "genis": false
    },
@@ -1169,7 +1162,7 @@
    {
     "kaynak": "KAP",
     "tarih": "1 Aralık 17:32",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1704681",
     "genis": false
    },
@@ -1183,7 +1176,7 @@
    {
     "kaynak": "KAP",
     "tarih": "27 Kasım 18:17",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1703396",
     "genis": false
    },
@@ -1269,14 +1262,14 @@
    {
     "kaynak": "KAP",
     "tarih": "5 Kasım 22:14",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1693497",
     "genis": false
    },
    {
     "kaynak": "KAP",
     "tarih": "5 Kasım 22:14",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1693496",
     "genis": false
    },
@@ -1413,7 +1406,7 @@
    {
     "kaynak": "KAP",
     "tarih": "10 Aralık 20:07",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1710181",
     "genis": false
    },
@@ -1484,6 +1477,13 @@
   "SAHOL": [
    {
     "kaynak": "KAP",
+    "tarih": "22 Aralık 09:02",
+    "baslik": "Kamuyu Aydınlatma Platformu Duyurusu",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1714623",
+    "genis": true
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "21 Aralık 09:08",
     "baslik": "Pay Alım Satım Bildirimi",
     "url": "https://www.kap.org.tr/tr/Bildirim/1713991",
@@ -1520,7 +1520,7 @@
    {
     "kaynak": "KAP",
     "tarih": "16 Aralık 19:44",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1712823",
     "genis": false
    },
@@ -1579,13 +1579,6 @@
     "baslik": "SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
     "url": "https://www.kap.org.tr/tr/Bildirim/1705757",
     "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "3 Aralık 09:01",
-    "baslik": "Kamuyu Aydınlatma Platformu Duyurusu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1705745",
-    "genis": true
    }
   ],
   "SASA": [
@@ -1620,7 +1613,7 @@
    {
     "kaynak": "KAP",
     "tarih": "20 Kasım 18:36",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1700837",
     "genis": false
    },
@@ -1650,7 +1643,7 @@
    {
     "kaynak": "KAP",
     "tarih": "18 Aralık 18:18",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1713853",
     "genis": false
    },
@@ -1692,7 +1685,7 @@
    {
     "kaynak": "KAP",
     "tarih": "10 Aralık 18:57",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1710157",
     "genis": false
    },
@@ -1736,7 +1729,7 @@
    {
     "kaynak": "KAP",
     "tarih": "8 Aralık 13:04",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1708408",
     "genis": false
    },
@@ -1766,7 +1759,7 @@
    {
     "kaynak": "KAP",
     "tarih": "18 Aralık 18:45",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1713885",
     "genis": false
    },
@@ -1787,7 +1780,7 @@
    {
     "kaynak": "KAP",
     "tarih": "10 Aralık 18:13",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1710100",
     "genis": false
    },
@@ -1808,7 +1801,7 @@
    {
     "kaynak": "KAP",
     "tarih": "4 Aralık 21:51",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1707036",
     "genis": false
    },
@@ -1843,7 +1836,7 @@
    {
     "kaynak": "KAP",
     "tarih": "25 Kasım 15:57",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1702465",
     "genis": false
    },
@@ -1915,7 +1908,7 @@
    {
     "kaynak": "KAP",
     "tarih": "8 Aralık 17:08",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1708751",
     "genis": false
    },
@@ -1973,7 +1966,7 @@
    {
     "kaynak": "KAP",
     "tarih": "9 Aralık 21:53",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1709598",
     "genis": false
    },
@@ -2015,7 +2008,7 @@
    {
     "kaynak": "KAP",
     "tarih": "20 Kasım 18:16",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1700806",
     "genis": false
    }
@@ -2031,7 +2024,7 @@
    {
     "kaynak": "KAP",
     "tarih": "11 Aralık 18:08",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1710647",
     "genis": false
    },
@@ -2238,7 +2231,7 @@
    {
     "kaynak": "KAP",
     "tarih": "21 Aralık 19:17",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1714577",
     "genis": false
    },
@@ -2259,7 +2252,7 @@
    {
     "kaynak": "KAP",
     "tarih": "15 Aralık 18:20",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1711970",
     "genis": false
    },
@@ -2280,21 +2273,21 @@
    {
     "kaynak": "KAP",
     "tarih": "10 Aralık 18:37",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1710146",
     "genis": false
    },
    {
     "kaynak": "KAP",
     "tarih": "9 Aralık 18:31",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1709524",
     "genis": false
    },
    {
     "kaynak": "KAP",
     "tarih": "9 Aralık 18:31",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1709523",
     "genis": false
    },
@@ -2315,7 +2308,7 @@
    {
     "kaynak": "KAP",
     "tarih": "7 Aralık 19:31",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1708071",
     "genis": false
    },
@@ -2329,7 +2322,7 @@
    {
     "kaynak": "KAP",
     "tarih": "4 Aralık 19:20",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1707022",
     "genis": false
    },
@@ -2545,7 +2538,7 @@
    {
     "kaynak": "KAP",
     "tarih": "16 Aralık 18:16",
-    "baslik": "Özel Durum Açıklaması (Genel)",
+    "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1712673",
     "genis": false
    },
