@@ -471,3 +471,4 @@
 2026-12-22,12:32,derin,NVID,nvidia/nemotron-3-ultra-550b-a55b,1,17626,10799,159.6,6,enflasyon=2;toplam_metin=1;faiz=1;piyasa=2,hayir,NVID/nvidia/nemotron-3-ultra-550b-a55bx1,17626,10799
 2026-12-22,12:46,ceviri,MISTRAL,deepseek-v4-1-flash-1017,684,223139,66256,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x684(223139+66256),223139,66256
 2026-12-22,14:56,ceviri,MISTRAL,deepseek-v4-1-flash-1017,655,186121,42796,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x655(186121+42796),186121,42796
+2026-12-22,15:36,ceviri,MISTRAL,deepseek-v4-1-flash-1017,655,185645,42334,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x655(185645+42334),185645,42334
