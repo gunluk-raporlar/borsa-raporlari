@@ -4,12 +4,14 @@
   "bugun_alinan": [
     "PGSUS"
   ],
-  "bugun_satilan": [],
+  "bugun_satilan": [
+    "TOASO"
+  ],
   "bugun_tarih": "2026-12-23",
-  "gerceklesen_kz": -9684.056333189978,
+  "gerceklesen_kz": -9352.368008189975,
   "kapital0": 100000.0,
-  "kontrol_sayisi": 9,
-  "nakit": 38322.80964348002,
+  "kontrol_sayisi": 10,
+  "nakit": 49779.021768480015,
   "onceki_kapanis_ozkaynak": 93993.55,
   "ozkayit": [
     [
@@ -635,6 +637,10 @@
     [
       "2026-12-23T14:00",
       94506.36
+    ],
+    [
+      "2026-12-23T14:30",
+      94655.87
     ]
   ],
   "pozisyonlar": {
@@ -665,51 +671,44 @@
       "lot": 33,
       "maliyet": 336.8339,
       "stop": 326.73
-    },
-    "TOASO": {
-      "giris": "2026-12-18",
-      "hedef": 293.8,
-      "lot": 39,
-      "maliyet": 285.2442,
-      "stop": 276.69
     }
   },
   "rejim": "boga",
   "son_bar_tarihi": "2026-12-23",
   "son_fiyatlar": {
-    "AEFES": 14.25,
-    "AKBNK": 58.3,
-    "ASELS": 359.0,
-    "ASTOR": 127.8,
-    "BIMAS": 394.25,
-    "EKGYO": 14.7,
-    "ENKAI": 78.4,
+    "AEFES": 14.26,
+    "AKBNK": 58.0,
+    "ASELS": 360.0,
+    "ASTOR": 126.4,
+    "BIMAS": 394.5,
+    "EKGYO": 14.71,
+    "ENKAI": 78.55,
     "EREGL": 30.78,
-    "FROTO": 60.95,
-    "GARAN": 140.7,
+    "FROTO": 61.4,
+    "GARAN": 139.8,
     "GUBRF": 262.0,
-    "ISCTR": 12.17,
+    "ISCTR": 12.15,
     "KCHOL": 179.9,
-    "KRDMD": 34.42,
-    "MGROS": 405.5,
-    "PETKM": 14.53,
-    "PGSUS": 169.4,
-    "SAHOL": 74.2,
+    "KRDMD": 34.4,
+    "MGROS": 405.25,
+    "PETKM": 14.55,
+    "PGSUS": 169.8,
+    "SAHOL": 74.3,
     "SASA": 1.26,
-    "SISE": 31.02,
+    "SISE": 31.0,
     "TAVHL": 285.0,
-    "TCELL": 80.85,
-    "THYAO": 341.75,
-    "TOASO": 292.0,
-    "TRALT": 32.84,
+    "TCELL": 80.55,
+    "THYAO": 342.25,
+    "TOASO": 294.25,
+    "TRALT": 32.82,
     "TRMET": 98.9,
-    "TTKOM": 40.46,
-    "TUPRS": 347.5,
-    "VAKBN": 26.32,
-    "YKBNK": 32.06
+    "TTKOM": 40.44,
+    "TUPRS": 348.0,
+    "VAKBN": 26.24,
+    "YKBNK": 31.9
   },
   "son_repo_tarihi": "2026-12-23",
-  "toplam_kesinti": 1000.46,
+  "toplam_kesinti": 1014.26,
   "toplam_repo_kazanci": 3579.33,
   "versiyon": 1
 }
