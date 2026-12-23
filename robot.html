@@ -16,9 +16,9 @@
 </head>
 <body>
 <header class="topbar"><div class="inner">
-<div class="brand-row"><a class="brand" href="./">BIST 30 Günlük Raporlar</a>
+<div class="brand-row"><a class="brand" href="index.html">BIST 30 Günlük Raporlar</a>
 <button type="button" class="theme-btn" id="tema-btn" onclick="temaDegistir()" title="Açık/Koyu tema" aria-label="Tema değiştir">🌙</button></div>
-<nav><a href="./">Ana Sayfa</a><a href="raporlar">Raporlar</a><a href="hisse/">Hisseler</a><a href="derin-analiz">Derin Analiz</a><a href="makro-analiz">Makro Analiz</a><a href="teknik-analiz">Teknik Tarama</a><a href="sinyal-karnesi">Sinyal Karnesi</a><a href="borsapy-analiz">Borsapy Sinyal</a><a href="haberler">Haberler</a><a href="sirket-haberleri">Şirket Haberleri</a><a href="portfoy">Deneme Portföyü</a><a href="haftasonu">Hafta Sonu</a><a href="haftasonu-egitimi">Borsa Okulu</a><a href="takvim">📅 Takvim</a><a href="sozluk">Sözlük</a><a href="terimler">Terimler</a><a href="muhasebe-terimleri">Muhasebe Terimleri</a><a href="robot" class="active">İşlem Robotu</a></nav>
+<nav><a href="index.html">Ana Sayfa</a><a href="raporlar.html">Raporlar</a><a href="hisse/index.html">Hisseler</a><a href="derin-analiz.html">Derin Analiz</a><a href="makro-analiz.html">Makro Analiz</a><a href="teknik-analiz.html">Teknik Tarama</a><a href="sinyal-karnesi.html">Sinyal Karnesi</a><a href="borsapy-analiz.html">Borsapy Sinyal</a><a href="haberler.html">Haberler</a><a href="sirket-haberleri.html">Şirket Haberleri</a><a href="portfoy.html">Deneme Portföyü</a><a href="haftasonu.html">Hafta Sonu</a><a href="haftasonu-egitimi.html">Borsa Okulu</a><a href="takvim.html">📅 Takvim</a><a href="sozluk.html">Sözlük</a><a href="terimler.html">Terimler</a><a href="muhasebe-terimleri.html">Muhasebe Terimleri</a><a href="robot.html" class="active">İşlem Robotu</a></nav>
 </div></header>
 
 <div class="ticker-bant" id="ticker-bant" style="margin-bottom:16px">
@@ -109,6 +109,9 @@
     setInterval(updateClock, 1000);
     updateClock();
 
+    // Hava durumu: Open-Meteo (anahtarsiz, CORS acik). 5 sn zaman asimi + 10 dk
+    // oturum onbellegi. Hata halinde "—" yazilir; 14.11'e kadar burada SAHTE
+    // "Parçalı Bulutlu" yaziyordu.
     (function () {
         var el = document.getElementById('istanbul-weather');
         if (!el) return;
@@ -225,38 +228,38 @@
 Robot <b>piyasa saatlerinde ~30 dakikada bir</b> canlı fiyattan (TradingView, ~15 dk gecikmeli) kontrol edilir:
 stop-loss ve hedef gün içinde tetiklenebilir, kesişim sinyalleri gün içi fiyattan değerlendirilir ve
 özkaynak eğrisi her kontrolde bir nokta kazanır. <u>Gerçek para kullanılmaz</u>; tüm emirler gerekçesiyle burada yayımlanır.
-<strong>Yatırım tavsiyesi değildir.</strong> Son güncelleme: 23.12.2026 14:30 (İstanbul).</p>
+<strong>Yatırım tavsiyesi değildir.</strong> Son güncelleme: 23.12.2026 15:00 (İstanbul).</p>
 </div>
-<div class='grid' style='grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0'><div class='stat' id='kpi-toplam' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Toplam Değer</div><div style='font-size:21px;font-weight:700' class=''>94.655,87 ₺</div></div><div class='stat' id='kpi-getiri' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Toplam Getiri</div><div style='font-size:21px;font-weight:700' class='neg'>-5,34%</div></div><div class='stat' id='kpi-nakit' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Nakit</div><div style='font-size:21px;font-weight:700' class=''>49.779,02 ₺</div></div><div class='stat' id='kpi-poz' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Açık Pozisyon</div><div style='font-size:21px;font-weight:700' class=''>4 / 8</div></div><div class='stat' id='kpi-kz' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Gerçekleşen K/Z</div><div style='font-size:21px;font-weight:700' class='neg'>-9.352,37 ₺</div></div><div class='stat' id='kpi-oran' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Kazanma Oranı</div><div style='font-size:21px;font-weight:700' class=''>24%</div></div><div class='stat' id='kpi-kesinti' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Ödenen Kesinti</div><div style='font-size:21px;font-weight:700' class='neg'>1.014,26 ₺</div></div></div>
-<h2 class='section-title'>Bugün (23.12.2026)</h2><div class='grid' style='gap:10px'><div class='pano-hucre'><div class='pano-etiket'>Fiyat kontrolü</div><span id='bugun-kontrol'>10</span> kez · piyasa saatlerinde ~30 dakikada bir · 🟢 piyasa açık — canlı takip</div><div class='pano-hucre'><div class='pano-etiket'><span class='pos'>AL</span> · PGSUS · 67 lot · 166,80 ₺ · 10:40</div>SMA10 > SMA30 dizilimi · RSI 63 · fiyat SMA100 üzerinde</div><div class='pano-hucre'><div class='pano-etiket'><span class='neg'>SAT</span> · TOASO · 39 lot · 294,25 ₺ · 14:30</div>hedef fiyat: 293.80 seviyesi canlı fiyatta ulaşıldı (+%3 kural)</div></div>
+<div class='grid' style='grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0'><div class='stat' id='kpi-toplam' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Toplam Değer</div><div style='font-size:21px;font-weight:700' class=''>94.699,27 ₺</div></div><div class='stat' id='kpi-getiri' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Toplam Getiri</div><div style='font-size:21px;font-weight:700' class='neg'>-5,30%</div></div><div class='stat' id='kpi-nakit' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Nakit</div><div style='font-size:21px;font-weight:700' class=''>49.779,02 ₺</div></div><div class='stat' id='kpi-poz' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Açık Pozisyon</div><div style='font-size:21px;font-weight:700' class=''>4 / 8</div></div><div class='stat' id='kpi-kz' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Gerçekleşen K/Z</div><div style='font-size:21px;font-weight:700' class='neg'>-9.352,37 ₺</div></div><div class='stat' id='kpi-oran' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Kazanma Oranı</div><div style='font-size:21px;font-weight:700' class=''>24%</div></div><div class='stat' id='kpi-kesinti' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Ödenen Kesinti</div><div style='font-size:21px;font-weight:700' class='neg'>1.014,26 ₺</div></div></div>
+<h2 class='section-title'>Bugün (23.12.2026)</h2><div class='grid' style='gap:10px'><div class='pano-hucre'><div class='pano-etiket'>Fiyat kontrolü</div><span id='bugun-kontrol'>11</span> kez · piyasa saatlerinde ~30 dakikada bir · 🟢 piyasa açık — canlı takip</div><div class='pano-hucre'><div class='pano-etiket'><span class='pos'>AL</span> · PGSUS · 67 lot · 166,80 ₺ · 10:40</div>SMA10 > SMA30 dizilimi · RSI 63 · fiyat SMA100 üzerinde</div><div class='pano-hucre'><div class='pano-etiket'><span class='neg'>SAT</span> · TOASO · 39 lot · 294,25 ₺ · 14:30</div>hedef fiyat: 293.80 seviyesi canlı fiyatta ulaşıldı (+%3 kural)</div></div>
 <h2 class="section-title">Özkaynak Eğrisi <span style="font-size:13px;color:var(--muted);font-weight:400">— her fiyat kontrolünde bir nokta</span></h2>
 <div class="card" id='sec-egri'><svg viewBox="0 0 720 160" style="width:100%;height:auto" role="img" aria-label="Özkaynak eğrisi">
-<polyline points="14.0,14.0,706.0,113.1" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
-<polyline points="14.0,14.0 18.4,138.4 22.9,138.4 27.3,138.4 31.7,138.4 36.2,138.4 40.6,138.4 45.1,138.4 49.5,138.4 53.9,138.4 58.4,138.4 62.8,138.4 67.2,138.4 71.7,138.4 76.1,138.4 80.5,138.4 85.0,136.2 89.4,136.2 93.8,136.2 98.3,136.2 102.7,136.2 107.2,136.2 111.6,136.2 116.0,136.2 120.5,136.2 124.9,136.2 129.3,136.2 133.8,136.2 138.2,136.2 142.6,136.2 147.1,136.2 151.5,136.2 155.9,135.0 160.4,135.0 164.8,135.0 169.3,135.0 173.7,135.0 178.1,135.0 182.6,135.0 187.0,135.0 191.4,135.0 195.9,135.0 200.3,135.0 204.7,135.0 209.2,135.0 213.6,135.0 218.1,135.0 222.5,135.0 226.9,140.5 231.4,140.5 235.8,140.5 240.2,140.5 244.7,140.5 249.1,140.5 253.5,140.5 258.0,140.5 262.4,140.5 266.8,140.5 271.3,140.5 275.7,139.2 280.2,139.2 284.6,139.2 289.0,139.2 293.5,139.2 297.9,139.2 302.3,139.2 306.8,139.2 311.2,139.2 315.6,139.2 320.1,139.2 324.5,139.2 328.9,139.2 333.4,139.2 337.8,139.2 342.3,139.2 346.7,141.3 351.1,141.3 355.6,141.3 360.0,141.3 364.4,141.3 368.9,141.3 373.3,141.3 377.7,141.3 382.2,141.3 386.6,141.3 391.1,141.3 395.5,141.3 399.9,141.3 404.4,141.3 408.8,141.3 413.2,146.0 417.7,146.0 422.1,146.0 426.5,146.0 431.0,146.0 435.4,146.0 439.8,146.0 444.3,146.0 448.7,146.0 453.2,146.0 457.6,146.0 462.0,146.0 466.5,146.0 470.9,146.0 475.3,146.0 479.8,138.8 484.2,138.5 488.6,137.4 493.1,135.6 497.5,131.7 501.9,132.0 506.4,134.1 510.8,130.6 515.3,125.8 519.7,128.3 524.1,128.2 528.6,126.6 533.0,124.1 537.4,127.2 541.9,127.8 546.3,120.7 550.7,118.3 555.2,121.0 559.6,122.2 564.1,120.9 568.5,119.5 572.9,119.7 577.4,118.0 581.8,116.3 586.2,114.6 590.7,115.2 595.1,117.3 599.5,115.7 604.0,116.0 608.4,115.7 612.8,116.5 617.3,116.1 621.7,115.3 626.2,118.0 630.6,117.4 635.0,117.8 639.5,118.7 643.9,117.2 648.3,119.2 652.8,127.2 657.2,125.2 661.6,126.3 666.1,125.4 670.5,122.8 674.9,127.3 679.4,119.8 683.8,122.4 688.3,121.3 692.7,118.2 697.1,117.0 701.6,115.9 706.0,113.1" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="14.0,14.0,706.0,112.3" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="14.0,14.0 18.4,138.4 22.8,138.4 27.2,138.4 31.6,138.4 36.0,138.4 40.4,138.4 44.9,138.4 49.3,138.4 53.7,138.4 58.1,138.4 62.5,138.4 66.9,138.4 71.3,138.4 75.7,138.4 80.1,138.4 84.5,136.2 88.9,136.2 93.3,136.2 97.7,136.2 102.2,136.2 106.6,136.2 111.0,136.2 115.4,136.2 119.8,136.2 124.2,136.2 128.6,136.2 133.0,136.2 137.4,136.2 141.8,136.2 146.2,136.2 150.6,136.2 155.0,135.0 159.5,135.0 163.9,135.0 168.3,135.0 172.7,135.0 177.1,135.0 181.5,135.0 185.9,135.0 190.3,135.0 194.7,135.0 199.1,135.0 203.5,135.0 207.9,135.0 212.3,135.0 216.8,135.0 221.2,135.0 225.6,140.5 230.0,140.5 234.4,140.5 238.8,140.5 243.2,140.5 247.6,140.5 252.0,140.5 256.4,140.5 260.8,140.5 265.2,140.5 269.6,140.5 274.1,139.2 278.5,139.2 282.9,139.2 287.3,139.2 291.7,139.2 296.1,139.2 300.5,139.2 304.9,139.2 309.3,139.2 313.7,139.2 318.1,139.2 322.5,139.2 326.9,139.2 331.4,139.2 335.8,139.2 340.2,139.2 344.6,141.3 349.0,141.3 353.4,141.3 357.8,141.3 362.2,141.3 366.6,141.3 371.0,141.3 375.4,141.3 379.8,141.3 384.2,141.3 388.6,141.3 393.1,141.3 397.5,141.3 401.9,141.3 406.3,141.3 410.7,146.0 415.1,146.0 419.5,146.0 423.9,146.0 428.3,146.0 432.7,146.0 437.1,146.0 441.5,146.0 445.9,146.0 450.4,146.0 454.8,146.0 459.2,146.0 463.6,146.0 468.0,146.0 472.4,146.0 476.8,138.8 481.2,138.5 485.6,137.4 490.0,135.6 494.4,131.7 498.8,132.0 503.2,134.1 507.7,130.6 512.1,125.8 516.5,128.3 520.9,128.2 525.3,126.6 529.7,124.1 534.1,127.2 538.5,127.8 542.9,120.7 547.3,118.3 551.7,121.0 556.1,122.2 560.5,120.9 565.0,119.5 569.4,119.7 573.8,118.0 578.2,116.3 582.6,114.6 587.0,115.2 591.4,117.3 595.8,115.7 600.2,116.0 604.6,115.7 609.0,116.5 613.4,116.1 617.8,115.3 622.3,118.0 626.7,117.4 631.1,117.8 635.5,118.7 639.9,117.2 644.3,119.2 648.7,127.2 653.1,125.2 657.5,126.3 661.9,125.4 666.3,122.8 670.7,127.3 675.1,119.8 679.6,122.4 684.0,121.3 688.4,118.2 692.8,117.0 697.2,115.9 701.6,113.1 706.0,112.3" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="14" y="158" font-size="10" fill="#64748b">25.09.2026</text>
-<text x="706" y="158" font-size="10" fill="#64748b" text-anchor="end">23.12 14:30</text>
-<text x="706" y="16" font-size="11" fill="#b91c1c" text-anchor="end">94.655,87 TL</text>
+<text x="706" y="158" font-size="10" fill="#64748b" text-anchor="end">23.12 15:00</text>
+<text x="706" y="16" font-size="11" fill="#b91c1c" text-anchor="end">94.699,27 TL</text>
 <text x="14" y="16" font-size="11" fill="#64748b">100.000,00 TL (başlangıç)</text>
 </svg></div>
-<h2 class='section-title'>Açık Pozisyonlar</h2><div class='card' style='padding:8px 24px 16px' id='sec-poz'><div style='overflow-x:auto'><table><tr><th>Hisse</th><th>Lot</th><th>Maliyet</th><th>Son</th><th>Değer ₺</th><th>K/Z ₺</th><th>K/Z %</th><th>Stop</th><th>Hedef</th><th>Giriş</th></tr><tr><td><b>ASELS</b></td><td>31</td><td>359,37</td><td>360,00</td><td>11.160,00</td><td class='pos'>19,46</td><td class='pos'>0,17%</td><td>348,59</td><td>370,15</td><td>2026-12-21</td></tr><tr><td><b>BIMAS</b></td><td>28</td><td>391,43</td><td>394,50</td><td>11.046,00</td><td class='pos'>85,84</td><td class='pos'>0,78%</td><td>379,69</td><td>403,18</td><td>2026-12-18</td></tr><tr><td><b>PGSUS</b></td><td>67</td><td>167,09</td><td>169,80</td><td>11.376,60</td><td class='pos'>181,67</td><td class='pos'>1,62%</td><td>162,08</td><td>172,10</td><td>2026-12-23</td></tr><tr><td><b>THYAO</b></td><td>33</td><td>336,83</td><td>342,25</td><td>11.294,25</td><td class='pos'>178,73</td><td class='pos'>1,61%</td><td>326,73</td><td>346,94</td><td>2026-12-22</td></tr></table></div></div>
+<h2 class='section-title'>Açık Pozisyonlar</h2><div class='card' style='padding:8px 24px 16px' id='sec-poz'><div style='overflow-x:auto'><table><tr><th>Hisse</th><th>Lot</th><th>Maliyet</th><th>Son</th><th>Değer ₺</th><th>K/Z ₺</th><th>K/Z %</th><th>Stop</th><th>Hedef</th><th>Giriş</th></tr><tr><td><b>ASELS</b></td><td>31</td><td>359,37</td><td>360,25</td><td>11.167,75</td><td class='pos'>27,21</td><td class='pos'>0,24%</td><td>348,59</td><td>370,15</td><td>2026-12-21</td></tr><tr><td><b>BIMAS</b></td><td>28</td><td>391,43</td><td>395,00</td><td>11.060,00</td><td class='pos'>99,84</td><td class='pos'>0,91%</td><td>379,69</td><td>403,18</td><td>2026-12-18</td></tr><tr><td><b>PGSUS</b></td><td>67</td><td>167,09</td><td>170,00</td><td>11.390,00</td><td class='pos'>195,07</td><td class='pos'>1,74%</td><td>162,08</td><td>172,10</td><td>2026-12-23</td></tr><tr><td><b>THYAO</b></td><td>33</td><td>336,83</td><td>342,50</td><td>11.302,50</td><td class='pos'>186,98</td><td class='pos'>1,68%</td><td>326,73</td><td>346,94</td><td>2026-12-22</td></tr></table></div></div>
 <h2 class='section-title'>Son İşlemler</h2><div class='card' style='padding:8px 24px 16px' id='sec-islem'><div style='overflow-x:auto'><table><tr><th>Zaman</th><th>Hisse</th><th>Yön</th><th>Lot</th><th>Fiyat</th><th>Tutar ₺</th><th>Kesinti</th><th>K/Z ₺</th><th>Gerekçe</th></tr><tr><td>2026-12-23 14:30</td><td><b>TOASO</b></td><td class='neg'>SAT</td><td>39</td><td>294,25</td><td>11.456,21</td><td>13,80</td><td class='pos'>331,69</td><td style='max-width:340px'>hedef fiyat: 293.80 seviyesi canlı fiyatta ulaşıldı (+%3 kural)</td></tr><tr><td>2026-12-23 10:40</td><td><b>PGSUS</b></td><td class='pos'>AL</td><td>67</td><td>166,80</td><td>11.194,93</td><td>13,74</td><td>—</td><td style='max-width:340px'>SMA10 > SMA30 dizilimi · RSI 63 · fiyat SMA100 üzerinde</td></tr><tr><td>2026-12-22 16:30</td><td><b>PGSUS</b></td><td class='neg'>SAT</td><td>66</td><td>165,30</td><td>10.890,67</td><td>13,68</td><td class='neg'>-388,31</td><td style='max-width:340px'>stop-loss: 165.77 seviyesi canlı fiyatta delindi (%-3 kural)</td></tr><tr><td>2026-12-22 12:47</td><td><b>PGSUS</b></td><td class='pos'>AL</td><td>66</td><td>170,60</td><td>11.278,98</td><td>13,75</td><td>—</td><td style='max-width:340px'>SMA10 > SMA30 dizilimi · RSI 71 · fiyat SMA100 üzerinde</td></tr><tr><td>2026-12-22 12:47</td><td><b>THYAO</b></td><td class='pos'>AL</td><td>33</td><td>336,25</td><td>11.115,52</td><td>13,72</td><td>—</td><td style='max-width:340px'>SMA10 > SMA30 dizilimi · RSI 63 · fiyat SMA100 üzerinde</td></tr><tr><td>2026-12-21 13:30</td><td><b>PGSUS</b></td><td class='neg'>SAT</td><td>68</td><td>170,10</td><td>11.547,21</td><td>13,81</td><td class='pos'>362,29</td><td style='max-width:340px'>hedef fiyat: 169.42 seviyesi canlı fiyatta ulaşıldı (+%3 kural)</td></tr><tr><td>2026-12-21 10:30</td><td><b>ASELS</b></td><td class='pos'>AL</td><td>31</td><td>358,75</td><td>11.140,54</td><td>13,73</td><td>—</td><td style='max-width:340px'>SMA10 > SMA30 dizilimi · RSI 60 · fiyat SMA100 üzerinde</td></tr><tr><td>2026-12-21 10:30</td><td><b>THYAO</b></td><td class='neg'>SAT</td><td>33</td><td>342,00</td><td>11.266,60</td><td>13,76</td><td class='pos'>340,96</td><td style='max-width:340px'>hedef fiyat: 341.01 seviyesi canlı fiyatta ulaşıldı (+%3 kural)</td></tr><tr><td>2026-12-18 11:00</td><td><b>BIMAS</b></td><td class='pos'>AL</td><td>28</td><td>390,75</td><td>10.960,16</td><td>13,69</td><td>—</td><td style='max-width:340px'>SMA10 > SMA30 dizilimi · RSI 59 · fiyat SMA100 üzerinde</td></tr><tr><td>2026-12-18 10:30</td><td><b>TOASO</b></td><td class='pos'>AL</td><td>39</td><td>284,75</td><td>11.124,52</td><td>13,72</td><td>—</td><td style='max-width:340px'>SMA10 > SMA30 dizilimi · RSI 67 · fiyat SMA100 üzerinde</td></tr><tr><td>2026-12-18 10:30</td><td><b>PGSUS</b></td><td class='pos'>AL</td><td>68</td><td>164,20</td><td>11.184,91</td><td>13,73</td><td>—</td><td style='max-width:340px'>SMA10 > SMA30 dizilimi · RSI 67 · fiyat SMA100 üzerinde</td></tr><tr><td>2026-12-18 10:30</td><td><b>THYAO</b></td><td class='pos'>AL</td><td>33</td><td>330,50</td><td>10.925,63</td><td>13,68</td><td>—</td><td style='max-width:340px'>SMA10 > SMA30 dizilimi · RSI 61 · fiyat SMA100 üzerinde</td></tr><tr><td>2026-12-18 10:30</td><td><b>ALTIN</b></td><td class='neg'>SAT</td><td>4.039</td><td>6.094,98</td><td>24.588,90</td><td>16,42</td><td class='pos'>825,64</td><td style='max-width:340px'>boğa modu: altın kolu nakde çevrildi</td></tr><tr><td>2026-11-27 10:39</td><td><b>THYAO</b></td><td class='neg'>SAT</td><td>36</td><td>306,75</td><td>11.023,77</td><td>13,71</td><td class='neg'>-524,80</td><td style='max-width:340px'>stop-loss: 311.17 seviyesi canlı fiyatta delindi (%-3 kural)</td></tr><tr><td>2026-11-27 10:39</td><td><b>TAVHL</b></td><td class='neg'>SAT</td><td>38</td><td>278,00</td><td>10.545,11</td><td>13,61</td><td class='neg'>-361,01</td><td style='max-width:340px'>stop-loss: 278.39 seviyesi canlı fiyatta delindi (%-3 kural)</td></tr><tr><td>2026-11-25 12:00</td><td><b>VAKBN</b></td><td class='neg'>SAT</td><td>346</td><td>31,74</td><td>10.962,85</td><td>13,70</td><td class='neg'>-398,48</td><td style='max-width:340px'>stop-loss: 31.85 seviyesi canlı fiyatta delindi (%-3 kural)</td></tr><tr><td>2026-11-23 13:00</td><td><b>PGSUS</b></td><td class='neg'>SAT</td><td>72</td><td>152,30</td><td>10.946,43</td><td>13,69</td><td class='neg'>-369,78</td><td style='max-width:340px'>stop-loss: 152.45 seviyesi canlı fiyatta delindi (%-3 kural)</td></tr><tr><td>2026-11-23 12:48</td><td><b>ALTIN</b></td><td class='pos'>AL</td><td>4.039</td><td>5.880,51</td><td>23.779,51</td><td>16,25</td><td>—</td><td style='max-width:340px'>ayı modu: boşta nakdin %50'si gram altına alındı (rejim kolu)</td></tr><tr><td>2026-11-20 10:58</td><td><b>TAVHL</b></td><td class='pos'>AL</td><td>38</td><td>286,50</td><td>10.906,12</td><td>13,68</td><td>—</td><td style='max-width:340px'>SMA10 > SMA30 dizilimi · RSI 51 · fiyat SMA100 üzerinde</td></tr><tr><td>2026-11-20 10:58</td><td><b>YKBNK</b></td><td class='neg'>SAT</td><td>305</td><td>36,18</td><td>11.015,67</td><td>13,71</td><td class='neg'>-435,25</td><td style='max-width:340px'>stop-loss: 36.42 seviyesi canlı fiyatta delindi (%-3 kural)</td></tr><tr><td>2026-11-20 10:58</td><td><b>GARAN</b></td><td class='neg'>SAT</td><td>76</td><td>144,50</td><td>10.962,81</td><td>13,70</td><td class='neg'>-456,67</td><td style='max-width:340px'>stop-loss: 145.75 seviyesi canlı fiyatta delindi (%-3 kural)</td></tr><tr><td>2026-11-20 10:58</td><td><b>BIMAS</b></td><td class='neg'>SAT</td><td>28</td><td>377,50</td><td>10.551,10</td><td>13,61</td><td class='neg'>-500,12</td><td style='max-width:340px'>stop-loss: 382.85 seviyesi canlı fiyatta delindi (%-3 kural)</td></tr><tr><td>2026-11-19 12:41</td><td><b>TAVHL</b></td><td class='neg'>SAT</td><td>38</td><td>290,25</td><td>11.010,28</td><td>13,71</td><td class='neg'>-447,23</td><td style='max-width:340px'>stop-loss: 292.47 seviyesi canlı fiyatta delindi (%-3 kural)</td></tr><tr><td>2026-11-18 15:00</td><td><b>ISCTR</b></td><td class='neg'>SAT</td><td>865</td><td>12,86</td><td>11.104,62</td><td>13,72</td><td class='neg'>-367,53</td><td style='max-width:340px'>stop-loss: 12.86 seviyesi canlı fiyatta delindi (%-3 kural)</td></tr><tr><td>2026-11-18 13:30</td><td><b>PGSUS</b></td><td class='pos'>AL</td><td>72</td><td>156,90</td><td>11.316,21</td><td>13,76</td><td>—</td><td style='max-width:340px'>SMA10 > SMA30 dizilimi · RSI 67 · fiyat SMA100 üzerinde</td></tr></table></div></div>
-<h2 class='section-title'>Sinyal Panosu (son kontrol: 2026-12-23)</h2><div class='grid' style='gap:10px'><div class='pano-hucre'><div class='pano-etiket'><span class='pos'>AL</span> · TOASO · 294,25 ₺ · alım adayı</div>SMA10 > SMA30 dizilimi · RSI 70 · fiyat SMA100 üzerinde</div><div class='pano-hucre'>ℹ️ Piyasa rejimi: BOĞA (XU100 ≥ SMA20) — hisse tarafı açık; altın kolu varsa nakde döner.</div></div>
-<div class='grid-iki'><div class='card'><div class='pano-baslik'>Strateji Kuralları</div><ul style='margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.7'><li><b>AL:</b> SMA10, SMA30'un üzerinde dizilim + RSI14 45–75 bandında + fiyat SMA100 üzerinde (taze kesişim beklenmez; dizilim varsa girilir).</li><li><b>SAT:</b> SMA10, SMA30'u aşağı keser, ya da maliyetin <b>%3</b> altına düşer (stop), ya da <b>%3</b> yukarısına çıkar (hedef).</li><li><b>Boyut:</b> özkaynağın en fazla %12'si tek hisseye, en fazla 8 pozisyon.</li><li><b>Günlük fren:</b> özkaynak dünkü kapanışa göre %3 düşerse yeni alım o gün durdurulur.</li><li><b>Saat kuralı:</b> emirler yalnızca BIST işlem oturumunda yürütülür — hafta içi 10:00–18:00 TSİ; resmi tatillerde ve seans dışında (elle tetikleme dahil) işlem açılmaz, sinyaller sonraki seansı bekler.</li><li><b>Maliyetler:</b> komisyon %0.04 (en az 10 ₺) + BSMV %15 + yasal ücret ~%0.020 + kayma %0.05. 12.000 ₺'lik işlemin tur maliyeti ~35–40 ₺ (~%0,3) — scalping'in gerçek bedeli.</li><li><b>Boşta nakit:</b> her işlem günü gecelik ters repoda değerlenir — yıllık oran son açıklanan mevduat faizinden alınır; repo kazancı özkaynağa yansır.</li><li><b>Vergi:</b> BIST hisse satış kazancında stopaj %0; yıllık beyan sınırını aşan kazanç beyan edilir.</li></ul></div><div class='card'><div class='pano-baslik'>Performans Özeti</div><ul style='margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.7'><li>Başlangıç: 2026-09-25 · 100.000,00 ₺</li><li>Toplam işlem: 78 (37 SAT / 41 AL)</li><li>Kazanan SAT oranı: 24%</li><li>Gerçekleşen K/Z: -9.352,37 ₺ · Ödenen kesinti: 1.014,26 ₺</li><li>Açık pozisyon K/Z (gerçekleşmemiş): 4.008,24 ₺</li></ul></div></div>
+<h2 class='section-title'>Sinyal Panosu (son kontrol: 2026-12-23)</h2><div class='grid' style='gap:10px'><div class='pano-hucre'><div class='pano-etiket'><span class='pos'>AL</span> · TOASO · 295,50 ₺ · alım adayı</div>SMA10 > SMA30 dizilimi · RSI 71 · fiyat SMA100 üzerinde</div><div class='pano-hucre'>ℹ️ Piyasa rejimi: BOĞA (XU100 ≥ SMA20) — hisse tarafı açık; altın kolu varsa nakde döner.</div></div>
+<div class='grid-iki'><div class='card'><div class='pano-baslik'>Strateji Kuralları</div><ul style='margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.7'><li><b>AL:</b> SMA10, SMA30'un üzerinde dizilim + RSI14 45–75 bandında + fiyat SMA100 üzerinde (taze kesişim beklenmez; dizilim varsa girilir).</li><li><b>SAT:</b> SMA10, SMA30'u aşağı keser, ya da maliyetin <b>%3</b> altına düşer (stop), ya da <b>%3</b> yukarısına çıkar (hedef).</li><li><b>Boyut:</b> özkaynağın en fazla %12'si tek hisseye, en fazla 8 pozisyon.</li><li><b>Günlük fren:</b> özkaynak dünkü kapanışa göre %3 düşerse yeni alım o gün durdurulur.</li><li><b>Saat kuralı:</b> emirler yalnızca BIST işlem oturumunda yürütülür — hafta içi 10:00–18:00 TSİ; resmi tatillerde ve seans dışında (elle tetikleme dahil) işlem açılmaz, sinyaller sonraki seansı bekler.</li><li><b>Maliyetler:</b> komisyon %0.04 (en az 10 ₺) + BSMV %15 + yasal ücret ~%0.020 + kayma %0.05. 12.000 ₺'lik işlemin tur maliyeti ~35–40 ₺ (~%0,3) — scalping'in gerçek bedeli.</li><li><b>Boşta nakit:</b> her işlem günü gecelik ters repoda değerlenir — yıllık oran son açıklanan mevduat faizinden alınır; repo kazancı özkaynağa yansır.</li><li><b>Vergi:</b> BIST hisse satış kazancında stopaj %0; yıllık beyan sınırını aşan kazanç beyan edilir.</li></ul></div><div class='card'><div class='pano-baslik'>Performans Özeti</div><ul style='margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.7'><li>Başlangıç: 2026-09-25 · 100.000,00 ₺</li><li>Toplam işlem: 78 (37 SAT / 41 AL)</li><li>Kazanan SAT oranı: 24%</li><li>Gerçekleşen K/Z: -9.352,37 ₺ · Ödenen kesinti: 1.014,26 ₺</li><li>Açık pozisyon K/Z (gerçekleşmemiş): 4.051,64 ₺</li></ul></div></div>
 <p style="color:var(--muted);font-size:12px;margin:26px 0 4px">Bu sayfa bağımsız bir simülasyondur: hiçbir gerçek emir gönderilmez, hiçbir gerçek para risk edilmez.
 Veri: İş Yatırım (EOD) + TradingView (gün içi, ~15 dk gecikmeli) · Komisyon ve kayma payı varsayımsaldır.
-Son güncelleme: 23.12.2026 14:30 (İstanbul) · Burada yer alan hiçbir içerik yatırım tavsiyesi değildir.</p>
+Son güncelleme: 23.12.2026 15:00 (İstanbul) · Burada yer alan hiçbir içerik yatırım tavsiyesi değildir.</p>
 </main>
 <nav class="altbar" aria-label="Hızlı menü">
-<a href="./"><span class="i" aria-hidden="true">📊</span>Raporlar</a>
-<a href="teknik-analiz"><span class="i" aria-hidden="true">📈</span>Teknik</a>
-<a href="hisse/"><span class="i" aria-hidden="true">🏦</span>Hisseler</a>
-<a href="portfoy"><span class="i" aria-hidden="true">💼</span>Portföy</a>
-<a href="robot" class="active"><span class="i" aria-hidden="true">🤖</span>Robot</a>
-<a href="haberler"><span class="i" aria-hidden="true">📰</span>Haberler</a>
-<a href="takvim"><span class="i" aria-hidden="true">📅</span>Takvim</a>
+<a href="index.html"><span class="i" aria-hidden="true">📊</span>Raporlar</a>
+<a href="teknik-analiz.html"><span class="i" aria-hidden="true">📈</span>Teknik</a>
+<a href="hisse/index.html"><span class="i" aria-hidden="true">🏦</span>Hisseler</a>
+<a href="portfoy.html"><span class="i" aria-hidden="true">💼</span>Portföy</a>
+<a href="robot.html" class="active"><span class="i" aria-hidden="true">🤖</span>Robot</a>
+<a href="haberler.html"><span class="i" aria-hidden="true">📰</span>Haberler</a>
+<a href="takvim.html"><span class="i" aria-hidden="true">📅</span>Takvim</a>
 </nav>
 <footer class="footer">Burada yer alan bilgi, yorum ve öneriler bilgilendirme amaçlıdır; yatırım danışmanlığı kapsamında değildir, yatırım tavsiyesi değildir.
-Simülasyon sonuçları geçmiş performansın gelecek getiri göstergesi değildir. Veri kaynakları: İş Yatırım, RSS haber akışları &bull; Analiz: yapay zeka (çok ajanlı sistem)<br><a href="gizlilik" style="color:inherit">Gizlilik &amp; KVKK</a></footer>
+Simülasyon sonuçları geçmiş performansın gelecek getiri göstergesi değildir. Veri kaynakları: İş Yatırım, RSS haber akışları &bull; Analiz: yapay zeka (çok ajanlı sistem)<br><a href="gizlilik.html" style="color:inherit">Gizlilik &amp; KVKK</a></footer>
 <script>
 function temaDegistir() {
   var kok = document.documentElement;
@@ -272,6 +275,9 @@ function temaDegistir() {
 })();
 </script>
 <script>
+/* Canlı katman: /api/robot (son commit'lenen durum + canlı fiyat) — üst şerit,
+   KPI kartları, pozisyonlar, işlem defteri ve özkaynak eğrisi tarayıcıda
+   yeniden render edilir; 19:30/10:30 statik yayını beklemeden güncel kalır. */
 (function() {
   var kutu = document.getElementById('robot-canli');
   function tr(x, h) {
@@ -391,6 +397,8 @@ function temaDegistir() {
   var isaretli = null, bekleyen = null, planlandi = false;
   var onbellek = new WeakMap();
 
+  /* En yakin yatay kaydirilabilir ust oge. Sonuc WeakMap'te tutulur: fare bir
+     tablonun uzerinde gezerken her karede yeniden yerlesim olcumu yapilmasin. */
   function kaydirilabilir(el) {
     var yol = [], bulunan = null;
     while (el && el.nodeType === 1 && el !== document.body && el !== document.documentElement) {
@@ -406,6 +414,8 @@ function temaDegistir() {
     return bulunan;
   }
 
+  /* Imlec ipucu: fare kaydirilabilir bir alana girdiginde grab imleci.
+     Kare basina en fazla bir tarama yapilir. */
   function imlec(e) {
     bekleyen = e.target;
     if (planlandi) return;
@@ -460,6 +470,7 @@ function temaDegistir() {
   document.addEventListener('pointerup', bitir);
   document.addEventListener('pointercancel', bitir);
 
+  /* Surukleme sonrasi baglanti tiklamasi sayilmasin. */
   document.addEventListener('click', function (e) {
     if (!yut) return;
     yut = false;
@@ -467,12 +478,14 @@ function temaDegistir() {
     e.stopPropagation();
   }, true);
 
+  /* Baglantinin native suruklenmesi (hayalet gorsel) tut-sur'u bozmasin. */
   document.addEventListener('dragstart', function (e) {
     if (k) e.preventDefault();
   });
 
   document.addEventListener('pointerover', imlec);
 
+  /* Yerlesim degisince olcum onbellegi gecersiz. */
   function tazele() { onbellek = new WeakMap(); }
   window.addEventListener('resize', tazele);
   window.addEventListener('load', tazele);
@@ -492,6 +505,7 @@ function temaDegistir() {
     if (!iz) return null;
     kilit++;   // kendi DOM yazimlarimiz gozcuya yakalanmasin
     try {
+      // Onceki cogaltmalarimizi at; periyot her zaman sunucudan gelen icerik olsun.
       var ekler = iz.querySelectorAll('.ticker-ek');
       for (var i = 0; i < ekler.length; i++) ekler[i].parentNode.removeChild(ekler[i]);
       var tek = iz.innerHTML;
@@ -549,6 +563,8 @@ function temaDegistir() {
     requestAnimationFrame(adim);
   }
 
+  // Guvenlik agi: konum her karede yazildigi icin normalde tetiklenmez. Yine de
+  // serit bandi kapatmiyorsa (tarayici kaymasi) yeniden kurulur.
   var sonKur = 0;
   function denetle() {
     for (var i = 0; i < kayitlar.length; i++) {
@@ -572,6 +588,8 @@ function temaDegistir() {
   window.addEventListener('orientationchange', yeniden);
   window.addEventListener('load', yeniden);
 
+  // Serit icerigi fetch ile sonradan yenileniyor (5 dk). Icerik degisince
+  // periyot yeniden olculmeli.
   if (window.MutationObserver) {
     var gozcu = new window.MutationObserver(function () {
       if (kilit) return;
