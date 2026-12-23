@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22 23:50",
+ "guncelleme": "2026-12-23 23:37",
  "kaynak": "TradingView ekonomik takvimi + TÜİK SDMX teyitli + EVDS(5) + Resmi AB/ABD(25)",
  "gostergeler": [
   {
@@ -351,11 +351,11 @@
    "ad": "PCE Enflasyon (yıllık)",
    "deger": 3.8,
    "birim": "%",
-   "donem": "2026-10-01",
+   "donem": "2026-11-01",
    "tahmin": 3.7,
-   "onceki": 3.7,
+   "onceki": 3.9,
    "kaynak_baslik": "FRED PCE fiyat endeksi (yıllık)",
-   "kaynak_periyot": "2026-10-01",
+   "kaynak_periyot": "2026-11-01",
    "frekans": "aylık",
    "teyit": "FRED",
    "kaynak_durumu": "FRED resmi verisi"
@@ -363,13 +363,13 @@
   {
    "ulke": "ABD",
    "ad": "PCE Enflasyon (aylık)",
-   "deger": 0.3,
+   "deger": 0.1,
    "birim": "%",
-   "donem": "2026-10-01",
+   "donem": "2026-11-01",
    "tahmin": 0.4,
-   "onceki": 0.5,
+   "onceki": 0.3,
    "kaynak_baslik": "FRED PCE fiyat endeksi (aylık)",
-   "kaynak_periyot": "2026-10-01",
+   "kaynak_periyot": "2026-11-01",
    "frekans": "aylık",
    "teyit": "FRED",
    "kaynak_durumu": "FRED resmi verisi"
@@ -377,13 +377,13 @@
   {
    "ulke": "ABD",
    "ad": "Çekirdek PCE (yıllık)",
-   "deger": 3.3,
+   "deger": 3.4,
    "birim": "%",
-   "donem": "2026-10-01",
+   "donem": "2026-11-01",
    "tahmin": 3.3,
-   "onceki": 3.1,
+   "onceki": 3.3,
    "kaynak_baslik": "FRED çekirdek PCE (yıllık)",
-   "kaynak_periyot": "2026-10-01",
+   "kaynak_periyot": "2026-11-01",
    "frekans": "aylık",
    "teyit": "FRED",
    "kaynak_durumu": "FRED resmi verisi"
@@ -391,13 +391,13 @@
   {
    "ulke": "ABD",
    "ad": "Çekirdek PCE (aylık)",
-   "deger": 0.3,
+   "deger": 0.2,
    "birim": "%",
-   "donem": "2026-10-01",
+   "donem": "2026-11-01",
    "tahmin": 0.3,
    "onceki": 0.3,
    "kaynak_baslik": "FRED çekirdek PCE (aylık)",
-   "kaynak_periyot": "2026-10-01",
+   "kaynak_periyot": "2026-11-01",
    "frekans": "aylık",
    "teyit": "FRED",
    "kaynak_durumu": "FRED resmi verisi"
@@ -1004,34 +1004,6 @@
   },
   {
    "ulke": "ABD",
-   "ad": "İşsizlik oranı",
-   "deger": 4.0,
-   "birim": "%",
-   "donem": "2026-11-01",
-   "tahmin": 4.1,
-   "onceki": 4.1,
-   "kaynak_baslik": "BLS işsizlik oranı (SA)",
-   "kaynak_periyot": "2026-11-01",
-   "frekans": "aylık",
-   "teyit": "BLS",
-   "kaynak_durumu": "BLS resmi verisi"
-  },
-  {
-   "ulke": "ABD",
-   "ad": "Politika faizi",
-   "deger": 4.25,
-   "birim": "%",
-   "donem": "2026-12-22",
-   "tahmin": 4.0,
-   "onceki": 4.25,
-   "kaynak_baslik": "FRED Fed fon ust siniri",
-   "kaynak_periyot": "2026-12-22",
-   "frekans": "olay",
-   "teyit": "FRED",
-   "kaynak_durumu": "FRED resmi verisi"
-  },
-  {
-   "ulke": "ABD",
    "ad": "Enflasyon (yıllık)",
    "deger": 3.7,
    "birim": "%",
@@ -1046,6 +1018,20 @@
   },
   {
    "ulke": "ABD",
+   "ad": "Politika faizi",
+   "deger": 4.25,
+   "birim": "%",
+   "donem": "2026-12-23",
+   "tahmin": 4.0,
+   "onceki": 4.25,
+   "kaynak_baslik": "FRED Fed fon ust siniri",
+   "kaynak_periyot": "2026-12-23",
+   "frekans": "olay",
+   "teyit": "FRED",
+   "kaynak_durumu": "FRED resmi verisi"
+  },
+  {
+   "ulke": "ABD",
    "ad": "Büyüme (yıllık)",
    "deger": 2.3,
    "birim": "%",
@@ -1057,6 +1043,20 @@
    "kaynak_periyot": "2026-09-30",
    "frekans": "üç aylık",
    "teyit": "FRED"
+  },
+  {
+   "ulke": "ABD",
+   "ad": "İşsizlik oranı",
+   "deger": 4.0,
+   "birim": "%",
+   "donem": "2026-11-01",
+   "tahmin": 4.1,
+   "onceki": 4.1,
+   "kaynak_baslik": "BLS işsizlik oranı (SA)",
+   "kaynak_periyot": "2026-11-01",
+   "frekans": "aylık",
+   "teyit": "BLS",
+   "kaynak_durumu": "BLS resmi verisi"
   },
   {
    "ulke": "ABD",
@@ -1089,13 +1089,13 @@
   {
    "ulke": "Euro Bölgesi",
    "ad": "Politika faizi",
-   "deger": 2.65,
+   "deger": 2.9,
    "birim": "%",
-   "donem": "2026-12-22",
+   "donem": "2026-12-23",
    "tahmin": 2.9,
    "onceki": 2.65,
    "kaynak_baslik": "ECB MRO ana refinansman faizi",
-   "kaynak_periyot": "2026-12-22",
+   "kaynak_periyot": "2026-12-23",
    "frekans": "olay",
    "teyit": "ECB",
    "kaynak_durumu": "ECB resmi verisi"
