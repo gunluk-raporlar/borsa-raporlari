@@ -290,20 +290,20 @@
   },
   {
     "hisse": "SISE",
-    "son": 31.38,
-    "deg60": -20.03,
-    "gunluk": 1.95,
+    "son": 30.32,
+    "deg60": -21.0,
+    "gunluk": -3.38,
     "sektor": "Cam & Seramik",
     "kisa": "BEKLE",
     "orta": "SAT",
     "uzun": "SAT",
     "wt": "AL",
-    "wt1": -29.2,
-    "konum": 90.0,
+    "wt1": -28.7,
+    "konum": 67.0,
     "r": -0.92,
     "puan": 1,
     "genel": "SAT",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "PETKM",
