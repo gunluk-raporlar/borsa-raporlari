@@ -6,7 +6,7 @@
   "bugun_tarih": "2026-12-24",
   "gerceklesen_kz": -9352.368008189975,
   "kapital0": 100000.0,
-  "kontrol_sayisi": 1,
+  "kontrol_sayisi": 2,
   "nakit": 49828.26406775875,
   "onceki_kapanis_ozkaynak": 94271.42,
   "ozkayit": [
@@ -698,7 +698,7 @@
     }
   },
   "rejim": "boga",
-  "son_bar_tarihi": "2026-12-23",
+  "son_bar_tarihi": "2026-12-24",
   "son_fiyatlar": {
     "AEFES": 14.09,
     "AKBNK": 57.85,
