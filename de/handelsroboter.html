@@ -22,9 +22,9 @@
 </head>
 <body>
 <header class="topbar"><div class="inner">
-<div class="brand-row"><a class="brand" href="./">BIST 30 Tagesberichte</a>
+<div class="brand-row"><a class="brand" href="index.html">BIST 30 Tagesberichte</a>
 <button type="button" class="theme-btn" id="tema-btn" onclick="temaDegistir()" title="Helles/dunkles Design" aria-label="Design wechseln">🌙</button></div>
-<nav><a href="./">Startseite</a><a href="berichte">Berichte</a><a href="aktien/">Aktien</a><a href="tiefenanalyse">Tiefenanalyse</a><a href="makroanalyse">Makroanalyse</a><a href="technischer-scan">Technischer Scan</a><a href="signal-bilanz">Signal-Bilanz</a><a href="borsapy-signale">Borsapy-Signale</a><a href="nachrichten">Nachrichten</a><a href="unternehmensnachrichten">Unternehmensnachrichten</a><a href="portfolio">Demo-Portfolio</a><a href="wochenende">Wochenende</a><a href="boersenschule">Börsenschule</a><a href="kalender">📅 Kalender</a><a href="glossar">Glossar</a><a href="begriffe">Begriffe</a><a href="rechnungslegungsbegriffe">Rechnungslegungsbegriffe</a><a href="handelsroboter" class="active">Handelsroboter</a></nav>
+<nav><a href="index.html">Startseite</a><a href="berichte.html">Berichte</a><a href="aktien/index.html">Aktien</a><a href="tiefenanalyse.html">Tiefenanalyse</a><a href="makroanalyse.html">Makroanalyse</a><a href="technischer-scan.html">Technischer Scan</a><a href="signal-bilanz.html">Signal-Bilanz</a><a href="borsapy-signale.html">Borsapy-Signale</a><a href="nachrichten.html">Nachrichten</a><a href="unternehmensnachrichten.html">Unternehmensnachrichten</a><a href="portfolio.html">Demo-Portfolio</a><a href="wochenende.html">Wochenende</a><a href="boersenschule.html">Börsenschule</a><a href="kalender.html">📅 Kalender</a><a href="glossar.html">Glossar</a><a href="begriffe.html">Begriffe</a><a href="rechnungslegungsbegriffe.html">Rechnungslegungsbegriffe</a><a href="handelsroboter.html" class="active">Handelsroboter</a></nav>
 </div></header>
 
 <div class="ticker-bant" id="ticker-bant" style="margin-bottom:16px">
@@ -115,6 +115,9 @@
     setInterval(updateClock, 1000);
     updateClock();
 
+    // Hava durumu: Open-Meteo (anahtarsiz, CORS acik). 5 sn zaman asimi + 10 dk
+    // oturum onbellegi. Hata halinde "—" yazilir; 14.11'e kadar burada SAHTE
+    // "Parçalı Bulutlu" yaziyordu.
     (function () {
         var el = document.getElementById('istanbul-weather');
         if (!el) return;
@@ -231,10 +234,10 @@
 Der Roboter <b>während der Marktzeiten etwa alle 30 Minuten</b> wird zum Live-Preis (TradingView, ~15 Min. Verzögerung) geprüft:
 Stop-Loss und Ziel können innerhalb des Tages ausgelöst werden, Kreuzungssignale werden anhand des Tagespreises bewertet und
 die Eigenkapitalkurve gewinnt bei jeder Prüfung einen Punkt.<u>Es wird kein echtes Geld verwendet</u>; werden alle Order hier mit ihrer Begründung veröffentlicht.
-<strong>Keine Anlageberatung.</strong> Son güncelleme: 24.12.2026 18:00 (İstanbul).</p>
+<strong>Keine Anlageberatung.</strong> Son güncelleme: 24.12.2026 23:34 (İstanbul).</p>
 </div>
-<div class='grid' style='grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0'><div class='stat' id='kpi-toplam' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Gesamtwert</div><div style='font-size:21px;font-weight:700' class=''>94,408.91 ₺</div></div><div class='stat' id='kpi-getiri' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Gesamtrendite</div><div style='font-size:21px;font-weight:700' class='neg'>-5.59%</div></div><div class='stat' id='kpi-nakit' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Bargeld</div><div style='font-size:21px;font-weight:700' class=''>38,732.01 ₺</div></div><div class='stat' id='kpi-poz' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Offene Position</div><div style='font-size:21px;font-weight:700' class=''>5 / 8</div></div><div class='stat' id='kpi-kz' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Realisierter G/V</div><div style='font-size:21px;font-weight:700' class='neg'>-9,352.37 ₺</div></div><div class='stat' id='kpi-oran' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Trefferquote</div><div style='font-size:21px;font-weight:700' class=''>24%</div></div><div class='stat' id='kpi-kesinti' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Abgeführte Abzüge</div><div style='font-size:21px;font-weight:700' class='neg'>1,027.98 ₺</div></div></div>
-<h2 class='section-title'>Bugün (24.12.2026)</h2><div class='grid' style='gap:10px'><div class='pano-hucre'><div class='pano-etiket'>Preiskontrolle</div><span id='bugun-kontrol'>18</span> Mal · etwa alle ~30 Minuten während der Handelszeiten · 🟢 Markt geöffnet — Live-Verfolgung</div><div class='pano-hucre'><div class='pano-etiket'><span class='pos'>KAUFEN</span> · TOASO · 38 lot · 291.50 ₺ · 10:30</div>SMA10 &gt; SMA30-Anordnung · RSI 69 · Kurs über SMA100</div></div>
+<div class='grid' style='grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0'><div class='stat' id='kpi-toplam' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Gesamtwert</div><div style='font-size:21px;font-weight:700' class=''>94,452.91 ₺</div></div><div class='stat' id='kpi-getiri' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Gesamtrendite</div><div style='font-size:21px;font-weight:700' class='neg'>-5.55%</div></div><div class='stat' id='kpi-nakit' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Bargeld</div><div style='font-size:21px;font-weight:700' class=''>38,732.01 ₺</div></div><div class='stat' id='kpi-poz' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Offene Position</div><div style='font-size:21px;font-weight:700' class=''>5 / 8</div></div><div class='stat' id='kpi-kz' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Realisierter G/V</div><div style='font-size:21px;font-weight:700' class='neg'>-9,352.37 ₺</div></div><div class='stat' id='kpi-oran' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Trefferquote</div><div style='font-size:21px;font-weight:700' class=''>24%</div></div><div class='stat' id='kpi-kesinti' style='background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px'><div class='label'>Abgeführte Abzüge</div><div style='font-size:21px;font-weight:700' class='neg'>1,027.98 ₺</div></div></div>
+<h2 class='section-title'>Bugün (24.12.2026)</h2><div class='grid' style='gap:10px'><div class='pano-hucre'><div class='pano-etiket'>Preiskontrolle</div><span id='bugun-kontrol'>19</span> Mal · während der Marktzeiten etwa alle 30 Minuten · 🔴 Markt geschlossen — letzte Schlussdaten</div><div class='pano-hucre'><div class='pano-etiket'><span class='pos'>KAUFEN</span> · TOASO · 38 lot · 291.50 ₺ · 10:30</div>SMA10 &gt; SMA30-Anordnung · RSI 69 · Kurs über SMA100</div></div>
 <h2 class="section-title">Eigenkapitalkurve<span style="font-size:13px;color:var(--muted);font-weight:400">— ein Punkt pro Preiskontrolle</span></h2>
 <div class="card" id='sec-egri'><svg viewBox="0 0 720 160" style="width:100%;height:auto" role="img" aria-label="Eigenkapitalkurve">
 <polyline points="14.0,14.0,706.0,117.7" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
@@ -244,25 +247,25 @@ die Eigenkapitalkurve gewinnt bei jeder Prüfung einen Punkt.<u>Es wird kein ech
 <text x="706" y="16" font-size="11" fill="#b91c1c" text-anchor="end">94,408.91 TL</text>
 <text x="14" y="16" font-size="11" fill="#64748b">100,000.00 TL (Start)</text>
 </svg></div>
-<h2 class='section-title'>Offene Positionen</h2><div class='card' style='padding:8px 24px 16px' id='sec-poz'><div style='overflow-x:auto'><table><tr><th>Aktie</th><th>Los</th><th>Kosten</th><th>Letzte</th><th>Wert ₺</th><th>G/V ₺</th><th>G/V %</th><th>Stop</th><th>Ziel</th><th>Einstieg</th></tr><tr><td><b>ASELS</b></td><td>31</td><td>359.37</td><td>366.00</td><td>11,346.00</td><td class='pos'>205.46</td><td class='pos'>1.84%</td><td>348.59</td><td>370.15</td><td>2026-12-21</td></tr><tr><td><b>BIMAS</b></td><td>28</td><td>391.43</td><td>394.00</td><td>11,032.00</td><td class='pos'>71.84</td><td class='pos'>0.66%</td><td>379.69</td><td>403.18</td><td>2026-12-18</td></tr><tr><td><b>PGSUS</b></td><td>67</td><td>167.09</td><td>164.70</td><td>11,034.90</td><td class='neg'>-160.03</td><td class='neg'>-1.43%</td><td>162.08</td><td>172.10</td><td>2026-12-23</td></tr><tr><td><b>THYAO</b></td><td>33</td><td>336.83</td><td>339.00</td><td>11,187.00</td><td class='pos'>71.48</td><td class='pos'>0.64%</td><td>326.73</td><td>346.94</td><td>2026-12-22</td></tr><tr><td><b>TOASO</b></td><td>38</td><td>292.01</td><td>291.50</td><td>11,077.00</td><td class='neg'>-19.26</td><td class='neg'>-0.17%</td><td>283.25</td><td>300.77</td><td>2026-12-24</td></tr></table></div></div>
+<h2 class='section-title'>Offene Positionen</h2><div class='card' style='padding:8px 24px 16px' id='sec-poz'><div style='overflow-x:auto'><table><tr><th>Aktie</th><th>Los</th><th>Kosten</th><th>Letzte</th><th>Wert ₺</th><th>G/V ₺</th><th>G/V %</th><th>Stop</th><th>Ziel</th><th>Einstieg</th></tr><tr><td><b>ASELS</b></td><td>31</td><td>359.37</td><td>365.25</td><td>11,322.75</td><td class='pos'>182.21</td><td class='pos'>1.64%</td><td>348.59</td><td>370.15</td><td>2026-12-21</td></tr><tr><td><b>BIMAS</b></td><td>28</td><td>391.43</td><td>394.75</td><td>11,053.00</td><td class='pos'>92.84</td><td class='pos'>0.85%</td><td>379.69</td><td>403.18</td><td>2026-12-18</td></tr><tr><td><b>PGSUS</b></td><td>67</td><td>167.09</td><td>165.20</td><td>11,068.40</td><td class='neg'>-126.53</td><td class='neg'>-1.13%</td><td>162.08</td><td>172.10</td><td>2026-12-23</td></tr><tr><td><b>THYAO</b></td><td>33</td><td>336.83</td><td>340.25</td><td>11,228.25</td><td class='pos'>112.73</td><td class='pos'>1.01%</td><td>326.73</td><td>346.94</td><td>2026-12-22</td></tr><tr><td><b>TOASO</b></td><td>38</td><td>292.01</td><td>290.75</td><td>11,048.50</td><td class='neg'>-47.76</td><td class='neg'>-0.43%</td><td>283.25</td><td>300.77</td><td>2026-12-24</td></tr></table></div></div>
 <h2 class='section-title'>Letzte Trades</h2><div class='card' style='padding:8px 24px 16px' id='sec-islem'><div style='overflow-x:auto'><table><tr><th>Zeit</th><th>Aktie</th><th>Richtung</th><th>Los</th><th>Preis</th><th>Betrag ₺</th><th>Abzüge</th><th>G/V ₺</th><th>Grund</th></tr><tr><td>2026-12-24 10:30</td><td><b>TOASO</b></td><td class='pos'>KAUFEN</td><td>38</td><td>291.50</td><td>11,096.26</td><td>13.72</td><td>—</td><td style='max-width:340px'>SMA10 &gt; SMA30-Anordnung · RSI 69 · Kurs über SMA100</td></tr><tr><td>2026-12-23 14:30</td><td><b>TOASO</b></td><td class='neg'>VERKAUFEN</td><td>39</td><td>294.25</td><td>11,456.21</td><td>13.80</td><td class='pos'>331.69</td><td style='max-width:340px'>hedef fiyat: 293.80 seviyesi canlı fiyatta ulaşıldı (+3% kural)</td></tr><tr><td>2026-12-23 10:40</td><td><b>PGSUS</b></td><td class='pos'>KAUFEN</td><td>67</td><td>166.80</td><td>11,194.93</td><td>13.74</td><td>—</td><td style='max-width:340px'>SMA10 &gt; SMA30-Anordnung · RSI 63 · Preis über SMA100</td></tr><tr><td>2026-12-22 16:30</td><td><b>PGSUS</b></td><td class='neg'>VERKAUFEN</td><td>66</td><td>165.30</td><td>10,890.67</td><td>13.68</td><td class='neg'>-388.31</td><td style='max-width:340px'>stop-loss: 165.77 seviyesi canlı fiyatta delindi (%-3 kural)</td></tr><tr><td>2026-12-22 12:47</td><td><b>PGSUS</b></td><td class='pos'>KAUFEN</td><td>66</td><td>170.60</td><td>11,278.98</td><td>13.75</td><td>—</td><td style='max-width:340px'>SMA10 &gt; SMA30-Anordnung · RSI 71 · Preis über SMA100</td></tr><tr><td>2026-12-22 12:47</td><td><b>THYAO</b></td><td class='pos'>KAUFEN</td><td>33</td><td>336.25</td><td>11,115.52</td><td>13.72</td><td>—</td><td style='max-width:340px'>SMA10 &gt; SMA30-Anordnung · RSI 63 · Preis über SMA100</td></tr><tr><td>2026-12-21 13:30</td><td><b>PGSUS</b></td><td class='neg'>VERKAUFEN</td><td>68</td><td>170.10</td><td>11,547.21</td><td>13.81</td><td class='pos'>362.29</td><td style='max-width:340px'>Zielfpreis: Niveau 169.42 beim Live-Preis erreicht (+3%-Regel)</td></tr><tr><td>2026-12-21 10:30</td><td><b>ASELS</b></td><td class='pos'>KAUFEN</td><td>31</td><td>358.75</td><td>11,140.54</td><td>13.73</td><td>—</td><td style='max-width:340px'>SMA10 &gt; SMA30-Anordnung · RSI 60 · Preis über SMA100</td></tr><tr><td>2026-12-21 10:30</td><td><b>THYAO</b></td><td class='neg'>VERKAUFEN</td><td>33</td><td>342.00</td><td>11,266.60</td><td>13.76</td><td class='pos'>340.96</td><td style='max-width:340px'>Zielfpreis: Niveau 341.01 beim Live-Preis erreicht (+3%-Regel)</td></tr><tr><td>2026-12-18 11:00</td><td><b>BIMAS</b></td><td class='pos'>KAUFEN</td><td>28</td><td>390.75</td><td>10,960.16</td><td>13.69</td><td>—</td><td style='max-width:340px'>SMA10 &gt; SMA30-Anordnung · RSI 59 · Preis über SMA100</td></tr><tr><td>2026-12-18 10:30</td><td><b>TOASO</b></td><td class='pos'>KAUFEN</td><td>39</td><td>284.75</td><td>11,124.52</td><td>13.72</td><td>—</td><td style='max-width:340px'>SMA10 &gt; SMA30-Anordnung · RSI 67 · Preis über SMA100</td></tr><tr><td>2026-12-18 10:30</td><td><b>PGSUS</b></td><td class='pos'>KAUFEN</td><td>68</td><td>164.20</td><td>11,184.91</td><td>13.73</td><td>—</td><td style='max-width:340px'>SMA10 &gt; SMA30-Anordnung · RSI 67 · Preis über SMA100</td></tr><tr><td>2026-12-18 10:30</td><td><b>THYAO</b></td><td class='pos'>KAUFEN</td><td>33</td><td>330.50</td><td>10,925.63</td><td>13.68</td><td>—</td><td style='max-width:340px'>SMA10 &gt; SMA30-Anordnung · RSI 61 · Preis über SMA100</td></tr><tr><td>2026-12-18 10:30</td><td><b>ALTIN</b></td><td class='neg'>VERKAUFEN</td><td>4,039</td><td>6,094.98</td><td>24,588.90</td><td>16.42</td><td class='pos'>825.64</td><td style='max-width:340px'>Bullenmodus: Gold-Zweig in Bargeld umgewandelt</td></tr><tr><td>2026-11-27 10:39</td><td><b>THYAO</b></td><td class='neg'>VERKAUFEN</td><td>36</td><td>306.75</td><td>11,023.77</td><td>13.71</td><td class='neg'>-524.80</td><td style='max-width:340px'>stop-loss: Das Niveau 311.17 wurde beim Live-Preis durchbrochen (%-3-Regel)</td></tr><tr><td>2026-11-27 10:39</td><td><b>TAVHL</b></td><td class='neg'>VERKAUFEN</td><td>38</td><td>278.00</td><td>10,545.11</td><td>13.61</td><td class='neg'>-361.01</td><td style='max-width:340px'>stop-loss: Das Niveau 278.39 wurde beim Live-Preis durchbrochen (%-3-Regel)</td></tr><tr><td>2026-11-25 12:00</td><td><b>VAKBN</b></td><td class='neg'>VERKAUFEN</td><td>346</td><td>31.74</td><td>10,962.85</td><td>13.70</td><td class='neg'>-398.48</td><td style='max-width:340px'>stop-loss: Das Niveau 31.85 wurde beim Live-Preis durchbrochen (%-3-Regel)</td></tr><tr><td>2026-11-23 13:00</td><td><b>PGSUS</b></td><td class='neg'>VERKAUFEN</td><td>72</td><td>152.30</td><td>10,946.43</td><td>13.69</td><td class='neg'>-369.78</td><td style='max-width:340px'>stop-loss: Das Niveau 152.45 wurde beim Live-Preis durchbrochen (%-3-Regel)</td></tr><tr><td>2026-11-23 12:48</td><td><b>ALTIN</b></td><td class='pos'>KAUFEN</td><td>4,039</td><td>5,880.51</td><td>23,779.51</td><td>16.25</td><td>—</td><td style='max-width:340px'>Bärenmodus: 50 % des freien Bargelds in Gramm-Gold umgeschichtet (Regime-Hebel)</td></tr><tr><td>2026-11-20 10:58</td><td><b>TAVHL</b></td><td class='pos'>KAUFEN</td><td>38</td><td>286.50</td><td>10,906.12</td><td>13.68</td><td>—</td><td style='max-width:340px'>SMA10 &gt; SMA30-Anordnung · RSI 51 · Preis über SMA100</td></tr><tr><td>2026-11-20 10:58</td><td><b>YKBNK</b></td><td class='neg'>VERKAUFEN</td><td>305</td><td>36.18</td><td>11,015.67</td><td>13.71</td><td class='neg'>-435.25</td><td style='max-width:340px'>stop-loss: Niveau 36.42 wurde beim Live-Preis durchbrochen (%-3-Regel)</td></tr><tr><td>2026-11-20 10:58</td><td><b>GARAN</b></td><td class='neg'>VERKAUFEN</td><td>76</td><td>144.50</td><td>10,962.81</td><td>13.70</td><td class='neg'>-456.67</td><td style='max-width:340px'>stop-loss: Niveau 145.75 wurde beim Live-Preis durchbrochen (%-3-Regel)</td></tr><tr><td>2026-11-20 10:58</td><td><b>BIMAS</b></td><td class='neg'>VERKAUFEN</td><td>28</td><td>377.50</td><td>10,551.10</td><td>13.61</td><td class='neg'>-500.12</td><td style='max-width:340px'>stop-loss: Niveau 382.85 wurde beim Live-Preis durchbrochen (%-3-Regel)</td></tr><tr><td>2026-11-19 12:41</td><td><b>TAVHL</b></td><td class='neg'>VERKAUFEN</td><td>38</td><td>290.25</td><td>11,010.28</td><td>13.71</td><td class='neg'>-447.23</td><td style='max-width:340px'>stop-loss: Das Niveau 292.47 wurde beim Live-Preis durchbrochen (%-3-Regel)</td></tr><tr><td>2026-11-18 15:00</td><td><b>ISCTR</b></td><td class='neg'>VERKAUFEN</td><td>865</td><td>12.86</td><td>11,104.62</td><td>13.72</td><td class='neg'>-367.53</td><td style='max-width:340px'>stop-loss: Das Niveau 12.86 wurde beim Live-Preis durchbrochen (%-3-Regel)</td></tr></table></div></div>
-<h2 class='section-title'>Sinyal Panosu (son kontrol: 2026-12-24)</h2><div class='grid' style='gap:10px'><div class='pano-hucre'>ℹ️ Marktregime: BULLE (XU100 ≥ SMA20) — Aktienseite offen; der Gold-Zweig wechselt gegebenenfalls in Bargeld.</div><div class='pano-hucre'>ℹ️ Markt geschlossen (Zeitregel): Aufträge werden ausschließlich während der BIST-Handelssitzung ausgeführt — werktags 10:00–18:00 TSİ, außer an offiziellen Feiertagen. Signale warten auf die nächste Sitzung; unabhängig vom Preis werden außerhalb der Sitzung keine Positionen eröffnet.</div></div>
-<div class='grid-iki'><div class='card'><div class='pano-baslik'>Strategieregeln</div><ul style='margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.7'><li><b>KAUFEN:</b> SMA10 liegt über SMA30 + RSI14 im Bereich 45-75 + Preis über SMA100 (kein neuer Kreuzpunkt erwartet; Handel bei vorhandenem Setup)</li><li><b>VERKAUFEN:</b> Der Kurs kreuzt SMA10 bzw. SMA30 nach unten, oder fällt <b>3%</b> unter den Einstandskurs fällt (Stop), oder <b>3%</b> darüber steigt (Ziel).</li><li><b>Größe:</b> höchstens 12% des Eigenkapitals auf eine einzelne Aktie, höchstens 8 Positionen.</li><li><b>Tägliche Bremse:</b> fällt das Eigenkapital um 3 % unter den Schlusskurs des Vortages, werden neue Käufe an diesem Tag ausgesetzt.</li><li><b>Zeitregel:</b> Orders werden nur in der BIST-Handelssession ausgeführt — werktags 10:00–18:00 TSİ; an offiziellen Feiertagen und außerhalb der Sitzung (einschließlich manueller Auslösung) werden keine Trades eröffnet, Signale warten auf die nächste Sitzung.</li><li><b>Kosten:</b> Provision 0%.04 (mindestens 10 ₺) + BSMV 15% + gesetzliche Gebühr ~0,020% + Slippage 0%.05. Gesamtkosten für 12,000 ₺ Transaktion ~35–40 ₺ (~0.3%) — die wahre Kosten des Scalpings.</li><li><b>Freie Barmittel:</b> verzinst sich an jedem Handelstag im Overnight-Reverse-Repo — der Jahreszins wird vom zuletzt verkündeten Einlagenzins genommen; der Repo-Ertrag wird dem Eigenkapital zugeschrieben.</li><li><b>Steuern:</b> Keine Abgeltungsteuer auf BIST Aktienerträge; Einkünfte über dem jährlichen Freibetrag müssen deklariert werden.</li></ul></div><div class='card'><div class='pano-baslik'>Leistungsübersicht</div><ul style='margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.7'><li>Start: 2026-09-25 · 100,000.00 ₺</li><li>Toplam işlem: 79 (37 SAT / 42 AL)</li><li>Gewinnquote der VERKAUF-Trades: 24%</li><li>Gerçekleşen K/Z: -9,352.37 ₺ · Ödenen kesinti: 1,027.98 ₺</li><li>Açık pozisyon K/Z (gerçekleşmemiş): 3,761.27 ₺</li></ul></div></div>
+<h2 class='section-title'>Sinyal Panosu (son kontrol: 2026-12-23)</h2><div class='grid' style='gap:10px'><div class='pano-hucre'>ℹ️ Marktregime: BULLE (XU100 ≥ SMA20) — Aktienseite offen; der Gold-Zweig wechselt gegebenenfalls in Bargeld.</div><div class='pano-hucre'>ℹ️ Markt geschlossen (Zeitregel): Aufträge werden ausschließlich während der BIST-Handelssitzung ausgeführt — werktags 10:00–18:00 TSİ, außer an offiziellen Feiertagen. Signale warten auf die nächste Sitzung; unabhängig vom Preis werden außerhalb der Sitzung keine Positionen eröffnet.</div></div>
+<div class='grid-iki'><div class='card'><div class='pano-baslik'>Strategieregeln</div><ul style='margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.7'><li><b>KAUFEN:</b> SMA10 liegt über SMA30 + RSI14 im Bereich 45-75 + Preis über SMA100 (kein neuer Kreuzpunkt erwartet; Handel bei vorhandenem Setup)</li><li><b>VERKAUFEN:</b> Der Kurs kreuzt SMA10 bzw. SMA30 nach unten, oder fällt <b>3%</b> unter den Einstandskurs fällt (Stop), oder <b>3%</b> darüber steigt (Ziel).</li><li><b>Größe:</b> höchstens 12% des Eigenkapitals auf eine einzelne Aktie, höchstens 8 Positionen.</li><li><b>Tägliche Bremse:</b> fällt das Eigenkapital um 3 % unter den Schlusskurs des Vortages, werden neue Käufe an diesem Tag ausgesetzt.</li><li><b>Zeitregel:</b> Orders werden nur in der BIST-Handelssession ausgeführt — werktags 10:00–18:00 TSİ; an offiziellen Feiertagen und außerhalb der Sitzung (einschließlich manueller Auslösung) werden keine Trades eröffnet, Signale warten auf die nächste Sitzung.</li><li><b>Kosten:</b> Provision 0%.04 (mindestens 10 ₺) + BSMV 15% + gesetzliche Gebühr ~0,020% + Slippage 0%.05. Gesamtkosten für 12,000 ₺ Transaktion ~35–40 ₺ (~0.3%) — die wahre Kosten des Scalpings.</li><li><b>Freie Barmittel:</b> verzinst sich an jedem Handelstag im Overnight-Reverse-Repo — der Jahreszins wird vom zuletzt verkündeten Einlagenzins genommen; der Repo-Ertrag wird dem Eigenkapital zugeschrieben.</li><li><b>Steuern:</b> Keine Abgeltungsteuer auf BIST Aktienerträge; Einkünfte über dem jährlichen Freibetrag müssen deklariert werden.</li></ul></div><div class='card'><div class='pano-baslik'>Leistungsübersicht</div><ul style='margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.7'><li>Start: 2026-09-25 · 100,000.00 ₺</li><li>Toplam işlem: 79 (37 SAT / 42 AL)</li><li>Gewinnquote der VERKAUF-Trades: 24%</li><li>Gerçekleşen K/Z: -9,352.37 ₺ · Ödenen kesinti: 1,027.98 ₺</li><li>Açık pozisyon K/Z (gerçekleşmemiş): 3,805.27 ₺</li></ul></div></div>
 <p style="color:var(--muted);font-size:12px;margin:26px 0 4px">Bu sayfa bağımsız bir simülasyondur: hiçbir gerçek emir gönderilmez, hiçbir gerçek para risk edilmez.
 Veri: İş Yatırım (EOD) + TradingView (gün içi, ~15 dk gecikmeli) · Komisyon ve kayma payı varsayımsaldır.
-Son güncelleme: 24.12.2026 18:00 (İstanbul) · Burada yer alan hiçbir içerik yatırım tavsiyesi değildir.</p>
+Son güncelleme: 24.12.2026 23:34 (İstanbul) · Burada yer alan hiçbir içerik yatırım tavsiyesi değildir.</p>
 </main>
 <nav class="altbar" aria-label="Schnellmenü">
-<a href="./"><span class="i" aria-hidden="true">📊</span>Berichte</a>
-<a href="technischer-scan"><span class="i" aria-hidden="true">📈</span>Technik</a>
-<a href="aktien/"><span class="i" aria-hidden="true">🏦</span>Aktien</a>
-<a href="portfolio"><span class="i" aria-hidden="true">💼</span>Portfolio</a>
-<a href="handelsroboter" class="active"><span class="i" aria-hidden="true">🤖</span>Robot</a>
-<a href="nachrichten"><span class="i" aria-hidden="true">📰</span>Nachrichten</a>
-<a href="kalender"><span class="i" aria-hidden="true">📅</span>Kalender</a>
+<a href="index.html"><span class="i" aria-hidden="true">📊</span>Berichte</a>
+<a href="technischer-scan.html"><span class="i" aria-hidden="true">📈</span>Technik</a>
+<a href="aktien/index.html"><span class="i" aria-hidden="true">🏦</span>Aktien</a>
+<a href="portfolio.html"><span class="i" aria-hidden="true">💼</span>Portfolio</a>
+<a href="handelsroboter.html" class="active"><span class="i" aria-hidden="true">🤖</span>Robot</a>
+<a href="nachrichten.html"><span class="i" aria-hidden="true">📰</span>Nachrichten</a>
+<a href="kalender.html"><span class="i" aria-hidden="true">📅</span>Kalender</a>
 </nav>
 <footer class="footer">Die hier enthaltenen Informationen, Kommentare und Empfehlungen dienen der Information; sie sind keine Anlageberatung, keine Anlageempfehlung.
-Simulierte Ergebnisse sind kein Indikator für die zukünftige Rendite der Vergangenheit. Datenquellen: İş Yatırım, RSS-Nachrichtenströme • Analyse: künstliche Intelligenz (Multi-Agent-System)<br><a href="datenschutz" style="color:inherit">Datenschutz</a></footer>
+Simulierte Ergebnisse sind kein Indikator für die zukünftige Rendite der Vergangenheit. Datenquellen: İş Yatırım, RSS-Nachrichtenströme • Analyse: künstliche Intelligenz (Multi-Agent-System)<br><a href="datenschutz.html" style="color:inherit">Datenschutz</a></footer>
 <script>
 function temaDegistir() {
   var kok = document.documentElement;
@@ -278,6 +281,9 @@ function temaDegistir() {
 })();
 </script>
 <script>
+/* Canlı katman: /api/robot (son commit'lenen durum + canlı fiyat) — üst şerit,
+   KPI kartları, pozisyonlar, işlem defteri ve özkaynak eğrisi tarayıcıda
+   yeniden render edilir; 19:30/10:30 statik yayını beklemeden güncel kalır. */
 (function() {
   var kutu = document.getElementById('robot-canli');
   function tr(x, h) {
@@ -397,6 +403,8 @@ function temaDegistir() {
   var isaretli = null, bekleyen = null, planlandi = false;
   var onbellek = new WeakMap();
 
+  /* En yakin yatay kaydirilabilir ust oge. Sonuc WeakMap'te tutulur: fare bir
+     tablonun uzerinde gezerken her karede yeniden yerlesim olcumu yapilmasin. */
   function kaydirilabilir(el) {
     var yol = [], bulunan = null;
     while (el && el.nodeType === 1 && el !== document.body && el !== document.documentElement) {
@@ -412,6 +420,8 @@ function temaDegistir() {
     return bulunan;
   }
 
+  /* Imlec ipucu: fare kaydirilabilir bir alana girdiginde grab imleci.
+     Kare basina en fazla bir tarama yapilir. */
   function imlec(e) {
     bekleyen = e.target;
     if (planlandi) return;
@@ -466,6 +476,7 @@ function temaDegistir() {
   document.addEventListener('pointerup', bitir);
   document.addEventListener('pointercancel', bitir);
 
+  /* Surukleme sonrasi baglanti tiklamasi sayilmasin. */
   document.addEventListener('click', function (e) {
     if (!yut) return;
     yut = false;
@@ -473,12 +484,14 @@ function temaDegistir() {
     e.stopPropagation();
   }, true);
 
+  /* Baglantinin native suruklenmesi (hayalet gorsel) tut-sur'u bozmasin. */
   document.addEventListener('dragstart', function (e) {
     if (k) e.preventDefault();
   });
 
   document.addEventListener('pointerover', imlec);
 
+  /* Yerlesim degisince olcum onbellegi gecersiz. */
   function tazele() { onbellek = new WeakMap(); }
   window.addEventListener('resize', tazele);
   window.addEventListener('load', tazele);
@@ -498,6 +511,7 @@ function temaDegistir() {
     if (!iz) return null;
     kilit++;   // kendi DOM yazimlarimiz gozcuya yakalanmasin
     try {
+      // Onceki cogaltmalarimizi at; periyot her zaman sunucudan gelen icerik olsun.
       var ekler = iz.querySelectorAll('.ticker-ek');
       for (var i = 0; i < ekler.length; i++) ekler[i].parentNode.removeChild(ekler[i]);
       var tek = iz.innerHTML;
@@ -555,6 +569,8 @@ function temaDegistir() {
     requestAnimationFrame(adim);
   }
 
+  // Guvenlik agi: konum her karede yazildigi icin normalde tetiklenmez. Yine de
+  // serit bandi kapatmiyorsa (tarayici kaymasi) yeniden kurulur.
   var sonKur = 0;
   function denetle() {
     for (var i = 0; i < kayitlar.length; i++) {
@@ -578,6 +594,8 @@ function temaDegistir() {
   window.addEventListener('orientationchange', yeniden);
   window.addEventListener('load', yeniden);
 
+  // Serit icerigi fetch ile sonradan yenileniyor (5 dk). Icerik degisince
+  // periyot yeniden olculmeli.
   if (window.MutationObserver) {
     var gozcu = new window.MutationObserver(function () {
       if (kilit) return;
