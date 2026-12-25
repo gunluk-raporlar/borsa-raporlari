@@ -431,6 +431,34 @@
   "EKGYO": [
    {
     "kaynak": "KAP",
+    "tarih": "25 Aralık 13:41",
+    "baslik": "Özel Durum Açıklaması",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1717136",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "25 Aralık 13:40",
+    "baslik": "Özel Durum Açıklaması",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1717135",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "25 Aralık 13:39",
+    "baslik": "Özel Durum Açıklaması",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1717132",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "25 Aralık 13:38",
+    "baslik": "Özel Durum Açıklaması",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1717131",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "24 Aralık 09:45",
     "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1716286",
@@ -504,34 +532,6 @@
     "tarih": "15 Aralık 11:24",
     "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1711546",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "14 Aralık 18:19",
-    "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1711315",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "11 Aralık 16:21",
-    "baslik": "Özel Durum Açıklaması",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710532",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "7 Aralık 14:56",
-    "baslik": "Likidite Sağlayıcılık Kapsamındaki İşlemler",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1707461",
-    "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "4 Aralık 20:15",
-    "baslik": "Payların Geri Alınmasına İlişkin Bildirim",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1707028",
     "genis": false
    }
   ],
@@ -668,6 +668,13 @@
   "FROTO": [
    {
     "kaynak": "KAP",
+    "tarih": "25 Aralık 11:19",
+    "baslik": "Genel Kurul İşlemlerine İlişkin Bildirim",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1717052",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "22 Aralık 22:41",
     "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1715464",
@@ -713,20 +720,6 @@
     "tarih": "25 Kasım 16:49",
     "baslik": "Hak Kullanımı",
     "url": "https://www.kap.org.tr/tr/Bildirim/1702526",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "24 Kasım 15:12",
-    "baslik": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1701842",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "24 Kasım 15:01",
-    "baslik": "Genel Kurul İşlemlerine İlişkin Bildirim",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1701829",
     "genis": false
    }
   ],
@@ -1024,6 +1017,13 @@
    }
   ],
   "KCHOL": [
+   {
+    "kaynak": "KAP",
+    "tarih": "25 Aralık 14:15",
+    "baslik": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1717199",
+    "genis": false
+   },
    {
     "kaynak": "KAP",
     "tarih": "24 Aralık 09:21",
