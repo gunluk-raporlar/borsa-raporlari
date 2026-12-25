@@ -1,2 +1,2 @@
-langgraph==1.2.11
+langgraph==1.2.14
 requests>=2.31
