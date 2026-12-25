@@ -18,7 +18,7 @@
   },
   "devDependencies": {
     "@cloudflare/next-on-pages": "^1.13.16",
-    "vercel": "47.0.4",
+    "vercel": "69.10.0",
     "wrangler": "^3.114.0"
   }
 }
