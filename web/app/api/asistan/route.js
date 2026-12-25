@@ -5,7 +5,6 @@
 // sitedeki /api/asistan-veri güncel hisse verisi (teknik satırı + 1 haftalık
 // değişim). LLM: OpenRouter (OPENROUTER_API_KEY runtime secret — web-deploy
 // secret-put adımı; build env'e KONMAZ, architect notu 2026-11-01).
-export const runtime = "edge";
 
 import { sbConf, sbRest } from "../../../lib/data";
 import { grafYap } from "../../../lib/asistan-graf";

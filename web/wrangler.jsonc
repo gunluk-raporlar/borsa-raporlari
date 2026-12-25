@@ -1,0 +1,22 @@
+{
+  // OpenNext Cloudflare derlemesinin Workers'a dağıtılacak giriş noktası.
+  // name alanı Worker adıdır; Pages projesi borsa-raporlari-web ile karışmaz.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "main": ".open-next/worker.js",
+  "name": "borsa-raporlari-web",
+  "compatibility_date": "2024-12-30",
+  "compatibility_flags": [
+    "nodejs_compat",
+    "global_fetch_strictly_public"
+  ],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "borsa-raporlari-web"
+    }
+  ]
+}
