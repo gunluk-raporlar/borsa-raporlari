@@ -5,17 +5,17 @@
   "sure_sn": 72.3,
   "son_guncelleme": "2026-12-24T12:46:41+03:00"
  },
- "guncelleme": "2026-12-24T12:46:41+03:00",
+ "guncelleme": "2026-12-25T10:42:28+03:00",
  "llm": {
   "adet": 8,
-  "ortalama_sn": 78.332,
-  "p95_sn": 43.98,
-  "maks_sn": 445.699,
+  "ortalama_sn": 20.038,
+  "p95_sn": 48.29,
+  "maks_sn": 49.808,
   "basari_orani": 1.0,
-  "son_guncelleme": "2026-12-24T07:44:02+03:00"
+  "son_guncelleme": "2026-12-25T10:42:28+03:00"
  },
  "dogrulama": {
-  "isim": 1,
+  "isim": 0,
   "enflasyon": 0,
   "toplam_metin": 1,
   "endeks": 0,
@@ -33,9 +33,9 @@
   "evren_disi_isim": 0,
   "sinyal": 0,
   "adx": 0,
-  "yetim_sayi": 66,
+  "yetim_sayi": 73,
   "yetim_sayi_metin": 1,
   "sayi_bicim": 0,
-  "son_guncelleme": "2026-12-24T07:44:02+03:00"
+  "son_guncelleme": "2026-12-25T10:42:28+03:00"
  }
 }
