@@ -1,7 +1,6 @@
 import { raporListesi } from "../lib/data";
 import ArsivListesi from "../components/ArsivListesi";
 
-export const runtime = "edge";
 export const revalidate = 300;
 
 export default async function Home() {

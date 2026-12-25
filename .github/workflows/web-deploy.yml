@@ -1,8 +1,15 @@
 name: Web (Next.js) Deploy
 
-# web/ altindaki Next.js uygulamasini Cloudflare Pages'e deploy eder.
-# Hedef: AYRI bir Pages projesi (borsa-raporlari-web.pages.dev) — mevcut
-# statik sitemiz (borsa-raporlari.pages.dev) bu workflow'dan ETKILENMEZ.
+# web/ altindaki Next.js uygulamasini Cloudflare Workers'a deploy eder
+# (@opennextjs/cloudflare adaptoru). Hedef: borsa-raporlari-web adli Worker;
+# mevcut statik sitemiz (borsa-raporlari.pages.dev) bu workflow'dan ETKILENMEZ.
+#
+# 2026-12-25: next-on-pages (Pages) -> OpenNext (Workers) gecisi. Eski adaptor
+# next <=15.5.2 ile sinirliydi; OpenNext next 15.5.31'i destekliyor.
+# Gecis tamamlanana kadar Pages projesi (borsa-raporlari-web.pages.dev)
+# yayinda kalir; Worker adresi <hesap>.workers.dev uzerinden gelir.
+# Secret'lar ilk deploy'dan sonra bu akista yazilir (wrangler secret put),
+# boylece ayri bir elle kurulum adimi gerekmez.
 
 on:
   push:
@@ -33,28 +40,19 @@ jobs:
       - name: Bagimliliklar
         run: npm ci
 
-      - name: Vercel build ayarlari (linksiz derleme)
-        run: |
-          mkdir -p .vercel
-          echo '{"projectId":"_","orgId":"_","settings":{"framework":"nextjs"}}' > .vercel/project.json
-
-      - name: Vercel + next-on-pages build
-        run: |
-          npx vercel build --prod
-          npx next-on-pages --skip-build
+      - name: OpenNext derlemesi
+        run: npx opennextjs-cloudflare build
         env:
           SUPABASE_URL: https://ttmdhdoxhbrjnzrxttmr.supabase.co
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
 
-      - name: Pages projesi yoksa olustur
+      - name: Deploy (Workers)
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          npx wrangler@3 pages project create borsa-raporlari-web --production-branch=main \
-            || echo "Proje zaten var, devam ediliyor."
+        run: npx wrangler deploy
 
-      - name: Pages environment secret'larini guncelle
+      - name: Secret'lari guncelle
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -62,20 +60,14 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: |
           set -e
-          printf '%s' "https://ttmdhdoxhbrjnzrxttmr.supabase.co" | npx wrangler@3 pages secret put SUPABASE_URL --project-name=borsa-raporlari-web
+          printf '%s' "https://ttmdhdoxhbrjnzrxttmr.supabase.co" | npx wrangler secret put SUPABASE_URL
           if [ -n "$SUPABASE_SERVICE_KEY" ]; then
-            printf '%s' "$SUPABASE_SERVICE_KEY" | npx wrangler@3 pages secret put SUPABASE_SERVICE_KEY --project-name=borsa-raporlari-web
+            printf '%s' "$SUPABASE_SERVICE_KEY" | npx wrangler secret put SUPABASE_SERVICE_KEY
           fi
-          printf '%s' "$CLOUDFLARE_API_TOKEN" | npx wrangler@3 pages secret put CF_API_KEY --project-name=borsa-raporlari-web
-          printf '%s' "$CLOUDFLARE_ACCOUNT_ID" | npx wrangler@3 pages secret put CF_ACCOUNT_ID --project-name=borsa-raporlari-web
+          printf '%s' "$CLOUDFLARE_API_TOKEN" | npx wrangler secret put CF_API_KEY
+          printf '%s' "$CLOUDFLARE_ACCOUNT_ID" | npx wrangler secret put CF_ACCOUNT_ID
           # Asistan LLM anahtari (runtime secret; build env'e konmaz —
           # architect notu 2026-11-01: bundle'a değme riski).
           if [ -n "$OPENROUTER_API_KEY" ]; then
-            printf '%s' "$OPENROUTER_API_KEY" | npx wrangler@3 pages secret put OPENROUTER_API_KEY --project-name=borsa-raporlari-web
+            printf '%s' "$OPENROUTER_API_KEY" | npx wrangler secret put OPENROUTER_API_KEY
           fi
-
-      - name: Deploy
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: npx wrangler@3 pages deploy .vercel/output/static --project-name=borsa-raporlari-web --branch=main --commit-dirty=true

@@ -1,4 +1,3 @@
-export const runtime = "edge";
 
 import { sbConf, sbRest } from "../../../lib/data";
 

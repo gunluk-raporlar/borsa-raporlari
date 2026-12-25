@@ -1,4 +1,3 @@
-export const runtime = "edge";
 
 import { raporListesi } from "../../../lib/data";
 
