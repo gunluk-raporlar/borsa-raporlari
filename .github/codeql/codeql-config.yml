@@ -1,0 +1,27 @@
+name: "borsa-raporlari CodeQL yapilandirmasi"
+
+# Uretilen icerik tarama disi: bot.py'nin urettigi rapor sayfalari, dil
+# agaclari ve HTML dosyalari. Boylece CodeQL yalnizca kaynak kodu tarar
+# (web/ uygulamasi + kokteki *.py betikleri) ve gercek bulgular gurultude
+# kaybolmaz. 2026-12-25: varsayilan kurulumda ~1.900 uyarinin ~1.885'i
+# js/incomplete-html-attribute-sanitization olarak uretilen sayfalardan
+# geliyordu.
+paths-ignore:
+  - "**/*.html"
+  - "**/*.md"
+  - "raporlar/**"
+  - "derin-analiz/**"
+  - "makro-analiz/**"
+  - "haftasonu/**"
+  - "haftasonu-egitimi/**"
+  - "hisse/**"
+  - "terimler/**"
+  - "muhasebe-terimleri/**"
+  - "temettu-veri/**"
+  - "seri/**"
+  - "radyo/**"
+  - "en/**"
+  - "de/**"
+  - "ru/**"
+  - "zh/**"
+  - "dist/**"
