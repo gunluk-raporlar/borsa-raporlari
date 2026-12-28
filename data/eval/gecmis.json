@@ -224,6 +224,23 @@
     "genisletme": 0
    },
    "kota": 0.0
+  },
+  {
+   "tarih": "2026-12-28",
+   "ndcg_normal": 0.9404,
+   "ndcg_ham": 0.9404,
+   "ndcg_rerank": 0.9404,
+   "mrr_normal": 0.9062,
+   "bos_normal": 0,
+   "karar": "olcum",
+   "ayarlar": {
+    "min_skor": 0.3,
+    "taze_boost": 0.12,
+    "taze_gun": 60,
+    "rerank_top_k": 0,
+    "genisletme": 0
+   },
+   "kota": 0.008596703
   }
  ]
 }

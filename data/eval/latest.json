@@ -1,18 +1,18 @@
 {
- "tarih": "2026-12-21",
+ "tarih": "2026-12-28",
  "sorgu_sayisi": 16,
  "metrikler": {
   "normal": {
-   "ndcg": 0.9523,
-   "mrr": 0.9375
+   "ndcg": 0.9404,
+   "mrr": 0.9062
   },
   "ham": {
-   "ndcg": 0.9523,
-   "mrr": 0.9375
+   "ndcg": 0.9404,
+   "mrr": 0.9062
   },
   "rerank": {
-   "ndcg": 0.9523,
-   "mrr": 0.9375
+   "ndcg": 0.9404,
+   "mrr": 0.9062
   }
  },
  "bos": {
@@ -24,7 +24,7 @@
  "yargic_yok": false,
  "yargic_atlandi": "",
  "kota": {
-  "bugun": 0.0,
+  "bugun": 0.008596703,
   "kaynak": "ok",
   "limit": 9000,
   "maliyet": 4000
