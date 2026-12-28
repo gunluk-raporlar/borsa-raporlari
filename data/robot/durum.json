@@ -5,13 +5,14 @@
     "ISCTR"
   ],
   "bugun_satilan": [
-    "PGSUS"
+    "PGSUS",
+    "ISCTR"
   ],
   "bugun_tarih": "2026-12-28",
-  "gerceklesen_kz": -9886.477408189972,
+  "gerceklesen_kz": -9563.80069318997,
   "kapital0": 100000.0,
-  "kontrol_sayisi": 4,
-  "nakit": 38308.62479995348,
+  "kontrol_sayisi": 5,
+  "nakit": 49869.58451495349,
   "onceki_kapanis_ozkaynak": 93934.42,
   "ozkayit": [
     [
@@ -629,6 +630,10 @@
     [
       "2026-12-28T12:00",
       94090.5
+    ],
+    [
+      "2026-12-28T12:30",
+      94420.33
     ]
   ],
   "pozisyonlar": {
@@ -645,13 +650,6 @@
       "lot": 28,
       "maliyet": 391.4343,
       "stop": 379.69
-    },
-    "ISCTR": {
-      "giris": "2026-12-28",
-      "hedef": 13.76,
-      "lot": 841,
-      "maliyet": 13.363,
-      "stop": 12.96
     },
     "THYAO": {
       "giris": "2026-12-22",
@@ -671,39 +669,39 @@
   "rejim": "boga",
   "son_bar_tarihi": "2026-12-28",
   "son_fiyatlar": {
-    "AEFES": 14.13,
-    "AKBNK": 58.9,
-    "ASELS": 365.75,
-    "ASTOR": 132.0,
-    "BIMAS": 391.25,
-    "EKGYO": 14.58,
-    "ENKAI": 78.65,
-    "EREGL": 30.98,
-    "FROTO": 60.9,
-    "GARAN": 139.5,
-    "GUBRF": 259.0,
-    "ISCTR": 13.68,
-    "KCHOL": 179.8,
-    "KRDMD": 31.9,
-    "MGROS": 401.25,
-    "PETKM": 15.04,
-    "PGSUS": 162.8,
-    "SAHOL": 74.25,
+    "AEFES": 14.16,
+    "AKBNK": 59.0,
+    "ASELS": 367.5,
+    "ASTOR": 132.9,
+    "BIMAS": 393.0,
+    "EKGYO": 14.59,
+    "ENKAI": 79.0,
+    "EREGL": 31.06,
+    "FROTO": 60.95,
+    "GARAN": 139.6,
+    "GUBRF": 259.25,
+    "ISCTR": 13.77,
+    "KCHOL": 180.3,
+    "KRDMD": 32.0,
+    "MGROS": 401.75,
+    "PETKM": 14.97,
+    "PGSUS": 163.8,
+    "SAHOL": 74.45,
     "SASA": 1.25,
-    "SISE": 31.28,
-    "TAVHL": 278.5,
-    "TCELL": 80.7,
-    "THYAO": 334.25,
-    "TOASO": 288.25,
-    "TRALT": 32.52,
-    "TRMET": 100.2,
-    "TTKOM": 41.04,
-    "TUPRS": 350.25,
+    "SISE": 31.56,
+    "TAVHL": 280.25,
+    "TCELL": 80.9,
+    "THYAO": 336.25,
+    "TOASO": 291.0,
+    "TRALT": 32.5,
+    "TRMET": 100.1,
+    "TTKOM": 41.08,
+    "TUPRS": 353.0,
     "VAKBN": 26.68,
-    "YKBNK": 33.04
+    "YKBNK": 33.14
   },
   "son_repo_tarihi": "2026-12-28",
-  "toplam_kesinti": 1055.36,
+  "toplam_kesinti": 1069.18,
   "toplam_repo_kazanci": 3782.65,
   "versiyon": 1
 }
