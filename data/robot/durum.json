@@ -1,62 +1,23 @@
 {
   "baslangic": "2026-09-25",
   "braket_versiyonu": 2,
-  "bugun_alinan": [],
-  "bugun_satilan": [],
+  "bugun_alinan": [
+    "PGSUS",
+    "ISCTR"
+  ],
+  "bugun_satilan": [
+    "ASELS"
+  ],
   "bugun_tarih": "2026-12-29",
-  "gerceklesen_kz": -9563.80069318997,
+  "gerceklesen_kz": -9199.65411818997,
   "kapital0": 100000.0,
-  "kontrol_sayisi": 1,
-  "nakit": 49919.1100748855,
+  "kontrol_sayisi": 2,
+  "nakit": 38785.88840988551,
   "onceki_kapanis_ozkaynak": 94024.08,
   "ozkayit": [
     [
       "2026-09-25",
       100000.0
-    ],
-    [
-      "2026-12-14T12:58",
-      93175.86
-    ],
-    [
-      "2026-12-14T13:00",
-      93175.86
-    ],
-    [
-      "2026-12-14T13:30",
-      93175.86
-    ],
-    [
-      "2026-12-14T14:00",
-      93175.86
-    ],
-    [
-      "2026-12-14T14:30",
-      93175.86
-    ],
-    [
-      "2026-12-14T15:00",
-      93175.86
-    ],
-    [
-      "2026-12-14T15:30",
-      93175.86
-    ],
-    [
-      "2026-12-14T16:00",
-      93175.86
-    ],
-    [
-      "2026-12-14T16:30",
-      93175.86
-    ],
-    [
-      "2026-12-14T17:00",
-      93175.86
-    ],
-    [
-      "2026-12-14T17:30",
-      93175.86
     ],
     [
       "2026-12-15T10:29",
@@ -669,22 +630,33 @@
     [
       "2026-12-28T17:30",
       94024.08
+    ],
+    [
+      "2026-12-29T10:40",
+      94393.72
     ]
   ],
   "pozisyonlar": {
-    "ASELS": {
-      "giris": "2026-12-21",
-      "hedef": 370.15,
-      "lot": 31,
-      "maliyet": 359.3723,
-      "stop": 348.59
-    },
     "BIMAS": {
       "giris": "2026-12-18",
       "hedef": 403.18,
       "lot": 28,
       "maliyet": 391.4343,
       "stop": 379.69
+    },
+    "ISCTR": {
+      "giris": "2026-12-29",
+      "hedef": 14.2,
+      "lot": 823,
+      "maliyet": 13.7836,
+      "stop": 13.37
+    },
+    "PGSUS": {
+      "giris": "2026-12-29",
+      "hedef": 168.59,
+      "lot": 69,
+      "maliyet": 163.6811,
+      "stop": 158.77
     },
     "THYAO": {
       "giris": "2026-12-22",
@@ -702,41 +674,41 @@
     }
   },
   "rejim": "boga",
-  "son_bar_tarihi": "2026-12-28",
+  "son_bar_tarihi": "2026-12-29",
   "son_fiyatlar": {
-    "AEFES": 13.92,
-    "AKBNK": 58.0,
-    "ASELS": 365.0,
-    "ASTOR": 140.3,
-    "BIMAS": 389.0,
-    "EKGYO": 14.73,
-    "ENKAI": 77.95,
-    "EREGL": 30.9,
-    "FROTO": 59.75,
-    "GARAN": 138.3,
-    "GUBRF": 258.25,
-    "ISCTR": 13.53,
-    "KCHOL": 177.5,
-    "KRDMD": 31.48,
-    "MGROS": 399.0,
-    "PETKM": 14.72,
-    "PGSUS": 162.5,
-    "SAHOL": 72.65,
-    "SASA": 1.23,
-    "SISE": 30.8,
-    "TAVHL": 273.75,
-    "TCELL": 80.85,
-    "THYAO": 333.5,
-    "TOASO": 287.0,
-    "TRALT": 32.44,
-    "TRMET": 100.3,
-    "TTKOM": 40.58,
-    "TUPRS": 351.0,
-    "VAKBN": 26.58,
-    "YKBNK": 33.22
+    "AEFES": 14.03,
+    "AKBNK": 58.85,
+    "ASELS": 371.75,
+    "ASTOR": 143.5,
+    "BIMAS": 393.5,
+    "EKGYO": 14.87,
+    "ENKAI": 80.15,
+    "EREGL": 31.3,
+    "FROTO": 60.2,
+    "GARAN": 141.4,
+    "GUBRF": 264.25,
+    "ISCTR": 13.76,
+    "KCHOL": 179.7,
+    "KRDMD": 31.98,
+    "MGROS": 401.0,
+    "PETKM": 14.84,
+    "PGSUS": 163.4,
+    "SAHOL": 73.6,
+    "SASA": 1.25,
+    "SISE": 31.1,
+    "TAVHL": 273.0,
+    "TCELL": 81.45,
+    "THYAO": 334.75,
+    "TOASO": 288.0,
+    "TRALT": 32.98,
+    "TRMET": 102.3,
+    "TTKOM": 40.94,
+    "TUPRS": 351.5,
+    "VAKBN": 27.18,
+    "YKBNK": 33.7
   },
   "son_repo_tarihi": "2026-12-29",
-  "toplam_kesinti": 1069.18,
+  "toplam_kesinti": 1110.51,
   "toplam_repo_kazanci": 3832.18,
   "versiyon": 1
 }
