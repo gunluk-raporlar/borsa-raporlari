@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27 22:40",
+ "guncelleme": "2026-12-29 03:12",
  "kaynak": "TradingView ekonomik takvimi + TÜİK SDMX teyitli + EVDS(5) + Resmi AB/ABD(25)",
  "gostergeler": [
   {
@@ -177,13 +177,13 @@
   {
    "ulke": "Türkiye",
    "ad": "Ekonomik Beklenti Endeksi",
-   "deger": 98.4,
+   "deger": 95.9,
    "birim": "puan",
-   "donem": "2026-11-27",
+   "donem": "2026-12-28",
    "tahmin": null,
-   "onceki": 97.3,
+   "onceki": 98.4,
    "kaynak_baslik": "Economic Confidence Index",
-   "kaynak_periyot": "Nov. 2026",
+   "kaynak_periyot": "Dec. 2026",
    "frekans": "aylık"
   },
   {
@@ -1018,20 +1018,6 @@
   },
   {
    "ulke": "ABD",
-   "ad": "İşsizlik oranı",
-   "deger": 4.0,
-   "birim": "%",
-   "donem": "2026-11-01",
-   "tahmin": 4.1,
-   "onceki": 4.1,
-   "kaynak_baslik": "BLS işsizlik oranı (SA)",
-   "kaynak_periyot": "2026-11-01",
-   "frekans": "aylık",
-   "teyit": "BLS",
-   "kaynak_durumu": "BLS resmi verisi"
-  },
-  {
-   "ulke": "ABD",
    "ad": "Enflasyon (yıllık)",
    "deger": 3.7,
    "birim": "%",
@@ -1043,6 +1029,20 @@
    "frekans": "aylık",
    "teyit": "BLS",
    "kaynak_durumu": "BLS resmi verisi"
+  },
+  {
+   "ulke": "ABD",
+   "ad": "Politika faizi",
+   "deger": 4.25,
+   "birim": "%",
+   "donem": "2026-12-28",
+   "tahmin": 4.0,
+   "onceki": 4.25,
+   "kaynak_baslik": "FRED Fed fon ust siniri",
+   "kaynak_periyot": "2026-12-28",
+   "frekans": "olay",
+   "teyit": "FRED",
+   "kaynak_durumu": "FRED resmi verisi"
   },
   {
    "ulke": "ABD",
@@ -1060,17 +1060,17 @@
   },
   {
    "ulke": "ABD",
-   "ad": "Politika faizi",
-   "deger": 4.25,
+   "ad": "İşsizlik oranı",
+   "deger": 4.0,
    "birim": "%",
-   "donem": "2026-12-27",
-   "tahmin": 4.0,
-   "onceki": 4.25,
-   "kaynak_baslik": "FRED Fed fon ust siniri",
-   "kaynak_periyot": "2026-12-27",
-   "frekans": "olay",
-   "teyit": "FRED",
-   "kaynak_durumu": "FRED resmi verisi"
+   "donem": "2026-11-01",
+   "tahmin": 4.1,
+   "onceki": 4.1,
+   "kaynak_baslik": "BLS işsizlik oranı (SA)",
+   "kaynak_periyot": "2026-11-01",
+   "frekans": "aylık",
+   "teyit": "BLS",
+   "kaynak_durumu": "BLS resmi verisi"
   },
   {
    "ulke": "ABD",
@@ -1091,11 +1091,11 @@
    "ad": "Politika faizi",
    "deger": 2.9,
    "birim": "%",
-   "donem": "2026-12-27",
+   "donem": "2026-12-28",
    "tahmin": 2.9,
    "onceki": 2.9,
    "kaynak_baslik": "ECB MRO ana refinansman faizi",
-   "kaynak_periyot": "2026-12-27",
+   "kaynak_periyot": "2026-12-28",
    "frekans": "olay",
    "teyit": "ECB",
    "kaynak_durumu": "ECB resmi verisi"
