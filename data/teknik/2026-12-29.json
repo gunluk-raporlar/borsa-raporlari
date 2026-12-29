@@ -184,7 +184,7 @@
     "r": -0.58,
     "puan": 1,
     "genel": "SAT",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "ASTOR",
@@ -422,7 +422,7 @@
     "r": -0.9,
     "puan": 1,
     "genel": "SAT",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "AEFES",
