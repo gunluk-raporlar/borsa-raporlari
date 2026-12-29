@@ -371,7 +371,7 @@
     "r": -0.89,
     "puan": 1,
     "genel": "SAT",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "SISE",
@@ -405,7 +405,7 @@
     "r": -0.89,
     "puan": 1,
     "genel": "SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "KCHOL",
