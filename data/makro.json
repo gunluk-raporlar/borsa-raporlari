@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29 03:12",
+ "guncelleme": "2026-12-30 00:51",
  "kaynak": "TradingView ekonomik takvimi + TÜİK SDMX teyitli + EVDS(5) + Resmi AB/ABD(25)",
  "gostergeler": [
   {
@@ -1004,17 +1004,17 @@
   },
   {
    "ulke": "ABD",
-   "ad": "Büyüme (yıllık)",
-   "deger": 2.3,
+   "ad": "Politika faizi",
+   "deger": 4.25,
    "birim": "%",
-   "donem": "2026-09-30",
-   "kaynak_durumu": "FRED resmi verisi",
-   "tahmin": null,
-   "onceki": 2.2,
-   "kaynak_baslik": "FRED reel GSYH (yıllık)",
-   "kaynak_periyot": "2026-09-30",
-   "frekans": "üç aylık",
-   "teyit": "FRED"
+   "donem": "2026-12-29",
+   "tahmin": 4.0,
+   "onceki": 4.25,
+   "kaynak_baslik": "FRED Fed fon ust siniri",
+   "kaynak_periyot": "2026-12-29",
+   "frekans": "olay",
+   "teyit": "FRED",
+   "kaynak_durumu": "FRED resmi verisi"
   },
   {
    "ulke": "ABD",
@@ -1032,20 +1032,6 @@
   },
   {
    "ulke": "ABD",
-   "ad": "Politika faizi",
-   "deger": 4.25,
-   "birim": "%",
-   "donem": "2026-12-28",
-   "tahmin": 4.0,
-   "onceki": 4.25,
-   "kaynak_baslik": "FRED Fed fon ust siniri",
-   "kaynak_periyot": "2026-12-28",
-   "frekans": "olay",
-   "teyit": "FRED",
-   "kaynak_durumu": "FRED resmi verisi"
-  },
-  {
-   "ulke": "ABD",
    "ad": "Cari denge",
    "deger": -361.4,
    "birim": "milyar $",
@@ -1057,6 +1043,20 @@
    "frekans": "üç aylık",
    "teyit": "BEA",
    "kaynak_durumu": "BEA resmi verisi"
+  },
+  {
+   "ulke": "ABD",
+   "ad": "Büyüme (yıllık)",
+   "deger": 2.3,
+   "birim": "%",
+   "donem": "2026-09-30",
+   "kaynak_durumu": "FRED resmi verisi",
+   "tahmin": null,
+   "onceki": 2.2,
+   "kaynak_baslik": "FRED reel GSYH (yıllık)",
+   "kaynak_periyot": "2026-09-30",
+   "frekans": "üç aylık",
+   "teyit": "FRED"
   },
   {
    "ulke": "ABD",
@@ -1091,11 +1091,11 @@
    "ad": "Politika faizi",
    "deger": 2.9,
    "birim": "%",
-   "donem": "2026-12-28",
+   "donem": "2026-12-29",
    "tahmin": 2.9,
    "onceki": 2.9,
    "kaynak_baslik": "ECB MRO ana refinansman faizi",
-   "kaynak_periyot": "2026-12-28",
+   "kaynak_periyot": "2026-12-29",
    "frekans": "olay",
    "teyit": "ECB",
    "kaynak_durumu": "ECB resmi verisi"
