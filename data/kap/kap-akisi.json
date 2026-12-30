@@ -94,6 +94,13 @@
   "AKBNK": [
    {
     "kaynak": "KAP",
+    "tarih": "30 Aralık 09:38",
+    "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1719057",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "29 Aralık 19:41",
     "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1718963",
@@ -189,16 +196,16 @@
     "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1711778",
     "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "14 Aralık 16:38",
-    "baslik": "Şirket Genel Bilgi Formu",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1711183",
-    "genis": false
    }
   ],
   "ASELS": [
+   {
+    "kaynak": "KAP",
+    "tarih": "30 Aralık 09:01",
+    "baslik": "Yeni İş İlişkisi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1719019",
+    "genis": false
+   },
    {
     "kaynak": "KAP",
     "tarih": "29 Aralık 12:29",
@@ -403,6 +410,27 @@
   "EKGYO": [
    {
     "kaynak": "KAP",
+    "tarih": "30 Aralık 12:37",
+    "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1719235",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "30 Aralık 08:35",
+    "baslik": "Özel Durum Açıklaması",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1719011",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
+    "tarih": "30 Aralık 08:34",
+    "baslik": "Özel Durum Açıklaması",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1719010",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "29 Aralık 19:37",
     "baslik": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
     "url": "https://www.kap.org.tr/tr/Bildirim/1718960",
@@ -484,30 +512,16 @@
     "baslik": "Özel Durum Açıklaması",
     "url": "https://www.kap.org.tr/tr/Bildirim/1716284",
     "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "23 Aralık 16:44",
-    "baslik": "Pay Alım Satım Bildirimi",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1715915",
-    "genis": true
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "21 Aralık 16:22",
-    "baslik": "Özel Durum Açıklaması",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1714368",
-    "genis": false
-   },
-   {
-    "kaynak": "KAP",
-    "tarih": "21 Aralık 11:06",
-    "baslik": "Likidite Sağlayıcılık Kapsamındaki İşlemler",
-    "url": "https://www.kap.org.tr/tr/Bildirim/1714120",
-    "genis": true
    }
   ],
   "ENKAI": [
+   {
+    "kaynak": "KAP",
+    "tarih": "30 Aralık 08:52",
+    "baslik": "Pay Alım Satım Bildirimi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1719013",
+    "genis": false
+   },
    {
     "kaynak": "KAP",
     "tarih": "29 Aralık 13:17",
@@ -601,6 +615,13 @@
    }
   ],
   "EREGL": [
+   {
+    "kaynak": "KAP",
+    "tarih": "30 Aralık 08:54",
+    "baslik": "Pay Alım Satım Bildirimi",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1719014",
+    "genis": false
+   },
    {
     "kaynak": "KAP",
     "tarih": "29 Aralık 18:13",
@@ -1184,6 +1205,13 @@
   "MGROS": [
    {
     "kaynak": "KAP",
+    "tarih": "30 Aralık 08:59",
+    "baslik": "Finansal Takvim",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1719017",
+    "genis": false
+   },
+   {
+    "kaynak": "KAP",
     "tarih": "29 Aralık 14:30",
     "baslik": "Pay Alım Satım Bildirimi",
     "url": "https://www.kap.org.tr/tr/Bildirim/1718604",
@@ -1233,6 +1261,13 @@
    }
   ],
   "PETKM": [
+   {
+    "kaynak": "KAP",
+    "tarih": "30 Aralık 09:12",
+    "baslik": "Kamuyu Aydınlatma Platformu Duyurusu",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1719034",
+    "genis": true
+   },
    {
     "kaynak": "KAP",
     "tarih": "29 Aralık 12:26",
