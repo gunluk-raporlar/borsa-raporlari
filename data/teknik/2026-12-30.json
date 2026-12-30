@@ -218,7 +218,7 @@
     "r": -0.71,
     "puan": 1,
     "genel": "SAT",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "TRMET",
@@ -473,7 +473,7 @@
     "r": -0.94,
     "puan": 1,
     "genel": "SAT",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "TAVHL",
@@ -507,6 +507,6 @@
     "r": -0.89,
     "puan": 0,
     "genel": "GÜÇLÜ SAT",
-    "stale": true
+    "stale": false
   }
 ]
