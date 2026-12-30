@@ -34,23 +34,6 @@
     "stale": false
   },
   {
-    "hisse": "ASELS",
-    "son": 394.75,
-    "deg60": 5.12,
-    "gunluk": -0.69,
-    "sektor": "Savunma",
-    "kisa": "AL",
-    "orta": "AL",
-    "uzun": "AL",
-    "wt": "AL",
-    "wt1": 66.0,
-    "konum": 124.0,
-    "r": 0.35,
-    "puan": 4,
-    "genel": "GÜÇLÜ AL",
-    "stale": true
-  },
-  {
     "hisse": "BIMAS",
     "son": 408.75,
     "deg60": 0.51,
@@ -102,6 +85,23 @@
     "stale": false
   },
   {
+    "hisse": "ASELS",
+    "son": 394.75,
+    "deg60": 5.12,
+    "gunluk": -0.69,
+    "sektor": "Savunma",
+    "kisa": "AL",
+    "orta": "AL",
+    "uzun": "BEKLE",
+    "wt": "AL",
+    "wt1": 66.0,
+    "konum": 124.0,
+    "r": 0.35,
+    "puan": 3,
+    "genel": "AL",
+    "stale": false
+  },
+  {
     "hisse": "TUPRS",
     "son": 357.75,
     "deg60": -5.67,
@@ -133,7 +133,7 @@
     "r": -0.05,
     "puan": 2,
     "genel": "NÖTR",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "ISCTR",
@@ -337,7 +337,7 @@
     "r": -0.81,
     "puan": 1,
     "genel": "SAT",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "TCELL",
