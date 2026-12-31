@@ -1,11 +1,11 @@
 {
  "embedding": {
-  "belge_sayisi": 78,
-  "embed_edilen_parca": 1250,
-  "sure_sn": 70.1,
-  "son_guncelleme": "2026-12-30T13:07:22+03:00"
+  "belge_sayisi": 77,
+  "embed_edilen_parca": 1254,
+  "sure_sn": 80.4,
+  "son_guncelleme": "2026-12-31T13:27:54+03:00"
  },
- "guncelleme": "2026-12-31T07:35:43+03:00",
+ "guncelleme": "2026-12-31T13:27:54+03:00",
  "llm": {
   "adet": 8,
   "ortalama_sn": 10.539,
