@@ -35,20 +35,20 @@
   },
   {
     "hisse": "BIMAS",
-    "son": 408.75,
-    "deg60": 0.51,
-    "gunluk": -0.06,
+    "son": 417.0,
+    "deg60": 6.44,
+    "gunluk": 2.02,
     "sektor": "Perakende",
     "kisa": "AL",
     "orta": "AL",
     "uzun": "AL",
     "wt": "AL",
-    "wt1": 54.4,
-    "konum": 94.0,
-    "r": 0.12,
+    "wt1": 60.0,
+    "konum": 102.0,
+    "r": 0.2,
     "puan": 4,
     "genel": "GÜÇLÜ AL",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "PGSUS",
