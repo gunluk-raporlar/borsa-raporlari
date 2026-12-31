@@ -102,23 +102,6 @@
     "stale": false
   },
   {
-    "hisse": "TAVHL",
-    "son": 288.5,
-    "deg60": 4.81,
-    "gunluk": 2.49,
-    "sektor": "Havacılık & Ulaştırma",
-    "kisa": "BEKLE",
-    "orta": "AL",
-    "uzun": "AL",
-    "wt": "AL",
-    "wt1": -20.4,
-    "konum": 47.0,
-    "r": 0.35,
-    "puan": 3,
-    "genel": "AL",
-    "stale": false
-  },
-  {
     "hisse": "TUPRS",
     "son": 374.5,
     "deg60": -1.38,
@@ -204,6 +187,23 @@
     "stale": false
   },
   {
+    "hisse": "TAVHL",
+    "son": 281.5,
+    "deg60": 2.18,
+    "gunluk": 0.9,
+    "sektor": "Havacılık & Ulaştırma",
+    "kisa": "BEKLE",
+    "orta": "BEKLE",
+    "uzun": "AL",
+    "wt": "SAT",
+    "wt1": -34.5,
+    "konum": 32.0,
+    "r": 0.35,
+    "puan": 1,
+    "genel": "SAT",
+    "stale": true
+  },
+  {
     "hisse": "FROTO",
     "son": 63.25,
     "deg60": -10.23,
@@ -239,20 +239,20 @@
   },
   {
     "hisse": "ASTOR",
-    "son": 142.6,
-    "deg60": -25.88,
-    "gunluk": 0.49,
+    "son": 151.0,
+    "deg60": -17.4,
+    "gunluk": 5.89,
     "sektor": "Enerji & Petrokimya",
     "kisa": "BEKLE",
     "orta": "SAT",
     "uzun": "SAT",
     "wt": "AL",
-    "wt1": -34.6,
-    "konum": 56.0,
-    "r": -0.7,
+    "wt1": -24.0,
+    "konum": 74.0,
+    "r": -0.69,
     "puan": 1,
     "genel": "SAT",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "MGROS",
@@ -324,20 +324,20 @@
   },
   {
     "hisse": "VAKBN",
-    "son": 27.52,
-    "deg60": -18.39,
+    "son": 27.68,
+    "deg60": -17.81,
     "gunluk": 0.58,
     "sektor": "Bankacılık",
     "kisa": "BEKLE",
     "orta": "SAT",
     "uzun": "SAT",
     "wt": "AL",
-    "wt1": -36.6,
-    "konum": 57.0,
+    "wt1": -28.8,
+    "konum": 61.0,
     "r": -0.81,
     "puan": 1,
     "genel": "SAT",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "TCELL",
