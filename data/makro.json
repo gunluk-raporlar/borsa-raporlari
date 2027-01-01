@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01 00:22",
+ "guncelleme": "2027-01-02 00:43",
  "kaynak": "TradingView ekonomik takvimi + TÜİK SDMX teyitli + EVDS(5) + Resmi AB/ABD(25)",
  "gostergeler": [
   {
@@ -579,13 +579,13 @@
   {
    "ulke": "ABD",
    "ad": "Tüketici Güveni",
-   "deger": 84.2,
+   "deger": 91.9,
    "birim": "puan",
-   "donem": "2026-09-29",
-   "tahmin": 89.2,
-   "onceki": 88.6,
+   "donem": "2026-10-27",
+   "tahmin": 81.0,
+   "onceki": 84.2,
    "kaynak_baslik": "CB Consumer Confidence",
-   "kaynak_periyot": "Sep. 2026",
+   "kaynak_periyot": "Oct. 2026",
    "frekans": "aylık"
   },
   {
@@ -693,13 +693,13 @@
   {
    "ulke": "ABD",
    "ad": "Dayanıklı Mal Siparişleri (aylık)",
-   "deger": 1.1,
+   "deger": 1.8,
    "birim": "%",
-   "donem": "2026-08-26",
-   "tahmin": 0.5,
-   "onceki": 0.3,
+   "donem": "2026-10-27",
+   "tahmin": 1.5,
+   "onceki": 0.0,
    "kaynak_baslik": "Durable Goods Orders MoM",
-   "kaynak_periyot": "Jul. 2026",
+   "kaynak_periyot": "Sep. 2026",
    "frekans": "aylık"
   },
   {
@@ -1018,6 +1018,20 @@
   },
   {
    "ulke": "ABD",
+   "ad": "Politika faizi",
+   "deger": 4.25,
+   "birim": "%",
+   "donem": "2027-01-01",
+   "tahmin": 4.0,
+   "onceki": 4.25,
+   "kaynak_baslik": "FRED Fed fon ust siniri",
+   "kaynak_periyot": "2027-01-01",
+   "frekans": "olay",
+   "teyit": "FRED",
+   "kaynak_durumu": "FRED resmi verisi"
+  },
+  {
+   "ulke": "ABD",
    "ad": "Cari denge",
    "deger": -361.4,
    "birim": "milyar $",
@@ -1029,20 +1043,6 @@
    "frekans": "üç aylık",
    "teyit": "BEA",
    "kaynak_durumu": "BEA resmi verisi"
-  },
-  {
-   "ulke": "ABD",
-   "ad": "Büyüme (yıllık)",
-   "deger": 2.3,
-   "birim": "%",
-   "donem": "2026-09-30",
-   "kaynak_durumu": "FRED resmi verisi",
-   "tahmin": null,
-   "onceki": 2.2,
-   "kaynak_baslik": "FRED reel GSYH (yıllık)",
-   "kaynak_periyot": "2026-09-30",
-   "frekans": "üç aylık",
-   "teyit": "FRED"
   },
   {
    "ulke": "ABD",
@@ -1060,17 +1060,17 @@
   },
   {
    "ulke": "ABD",
-   "ad": "Politika faizi",
-   "deger": 4.25,
+   "ad": "Büyüme (yıllık)",
+   "deger": 2.3,
    "birim": "%",
-   "donem": "2026-12-31",
-   "tahmin": 4.0,
-   "onceki": 4.25,
-   "kaynak_baslik": "FRED Fed fon ust siniri",
-   "kaynak_periyot": "2026-12-31",
-   "frekans": "olay",
-   "teyit": "FRED",
-   "kaynak_durumu": "FRED resmi verisi"
+   "donem": "2026-09-30",
+   "kaynak_durumu": "FRED resmi verisi",
+   "tahmin": null,
+   "onceki": 2.2,
+   "kaynak_baslik": "FRED reel GSYH (yıllık)",
+   "kaynak_periyot": "2026-09-30",
+   "frekans": "üç aylık",
+   "teyit": "FRED"
   },
   {
    "ulke": "ABD",
@@ -1091,11 +1091,11 @@
    "ad": "Politika faizi",
    "deger": 2.9,
    "birim": "%",
-   "donem": "2026-12-31",
+   "donem": "2027-01-01",
    "tahmin": 2.9,
    "onceki": 2.9,
    "kaynak_baslik": "ECB MRO ana refinansman faizi",
-   "kaynak_periyot": "2026-12-31",
+   "kaynak_periyot": "2027-01-01",
    "frekans": "olay",
    "teyit": "ECB",
    "kaynak_durumu": "ECB resmi verisi"
