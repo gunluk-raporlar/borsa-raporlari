@@ -201,7 +201,7 @@
     "r": -0.67,
     "puan": 2,
     "genel": "NÖTR",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "FROTO",
@@ -218,7 +218,7 @@
     "r": -0.56,
     "puan": 1,
     "genel": "SAT",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "TRMET",
@@ -490,7 +490,7 @@
     "r": -0.9,
     "puan": 1,
     "genel": "SAT",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "SASA",
