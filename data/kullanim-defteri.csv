@@ -592,3 +592,4 @@
 2027-01-01,15:54,gunluk,-,-,-,-,-,-,0,,hayir,,0,0
 2027-01-01,16:12,ceviri,MISTRAL,deepseek-v4-1-flash-1017,719,234904,70082,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x719(234904+70082),234904,70082
 2027-01-01,16:36,ceviri,MISTRAL,deepseek-v4-1-flash-1017,636,180052,40018,-,0,,hayir,MISTRAL/deepseek-v4-1-flash-1017x636(180052+40018),180052,40018
+2027-01-01,16:57,makro,MISTRAL,deepseek-v4-1-flash-1017,1,11945,6588,27.7,2,toplam_metin=1;faiz=1,hayir,MISTRAL/deepseek-v4-1-flash-1017x1,11945,6588
