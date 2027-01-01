@@ -82,7 +82,7 @@
     "r": 0.73,
     "puan": 3,
     "genel": "AL",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "ASELS",
@@ -405,7 +405,7 @@
     "r": -0.87,
     "puan": 1,
     "genel": "SAT",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "KCHOL",
@@ -456,7 +456,7 @@
     "r": -0.88,
     "puan": 1,
     "genel": "SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "KRDMD",
@@ -490,7 +490,7 @@
     "r": -0.9,
     "puan": 1,
     "genel": "SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "SASA",
