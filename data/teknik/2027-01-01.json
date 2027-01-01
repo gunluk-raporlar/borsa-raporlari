@@ -82,7 +82,7 @@
     "r": 0.73,
     "puan": 3,
     "genel": "AL",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "ASELS",
@@ -201,7 +201,7 @@
     "r": -0.67,
     "puan": 2,
     "genel": "NÖTR",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "FROTO",
@@ -218,7 +218,7 @@
     "r": -0.56,
     "puan": 1,
     "genel": "SAT",
-    "stale": false
+    "stale": true
   },
   {
     "hisse": "TRMET",
@@ -456,7 +456,7 @@
     "r": -0.88,
     "puan": 1,
     "genel": "SAT",
-    "stale": true
+    "stale": false
   },
   {
     "hisse": "KRDMD",
