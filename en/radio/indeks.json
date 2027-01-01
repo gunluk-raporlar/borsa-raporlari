@@ -1,6 +1,14 @@
 {
- "guncelleme": "31.12 21:03",
+ "guncelleme": "01.01 00:16",
  "bolumler": [
+  {
+   "id": "2027-01-01-acilis",
+   "tarih": "2027-01-01",
+   "bolum": "acilis",
+   "baslik": "2027-01-01 — Açılış Yayını",
+   "dosya": "radyo/2027-01-01-acilis.mp3",
+   "sure_sn": 847
+  },
   {
    "id": "2026-12-31-acilis",
    "tarih": "2026-12-31",
@@ -152,14 +160,6 @@
    "baslik": "2026-12-15 — Açılış Yayını",
    "dosya": "radyo/2026-12-15-acilis.mp3",
    "sure_sn": 483
-  },
-  {
-   "id": "2026-12-15-ogle",
-   "tarih": "2026-12-15",
-   "bolum": "ogle",
-   "baslik": "2026-12-15 — Öğle Yayını",
-   "dosya": "radyo/2026-12-15-ogle.mp3",
-   "sure_sn": 526
   }
  ]
 }
